@@ -1,6 +1,6 @@
 # When Trust Is Gone, Do Words Still Matter? Central Bank Communication in Argentina, 2016–2025
 
-Master's thesis by **Elizaveta Buriak** (Vienna University of Economics and Business). Supervisor: Prof. Klaus Prettner.
+Bs's thesis by **Elizaveta Buriak** (Vienna University of Economics and Business). Supervisor: Prof. Klaus Prettner.
 
 This repository contains the full thesis (`paper.pdf`), the defence presentation (`presentation.pdf`), and the code and data needed to reproduce every empirical result in the paper.
 
