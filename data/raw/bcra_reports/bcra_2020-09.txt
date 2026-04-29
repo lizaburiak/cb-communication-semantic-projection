@@ -1,0 +1,704 @@
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 1 Contenidos   
+ 
+ 
+ 
+          Pág. 2 | 1. Síntesis  
+          Pág. 3 | 2. Agregados monetarios  
+          Pág. 5 | 3. Préstamos al sector privado  
+  Pág.  8  | 4. Liquidez de las entidades financieras  
+  Pág. 9 | 5. Tasas de interés  
+  Pág. 10 | 6. Reservas internacionales  
+Pág. 12 | 7. Indicadores Monetarios y Financieros  
+Pág. 16 | Glosario  
+   
+   
+   
+   
+   
+   
+ 
+ 
+ 
+El cierre estadístico de este informe fue el  6 de octu bre de 2020. Todas las cifras son provisorias y están sujetas a revisión.  
+ 
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar  
+El contenido de este informe puede citarse libremente siemp re que se aclare la fuente: Informe Monetario – BCRA.  
+ 
+  
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 2 1. Síntesis  
+ 
+ 
+En septiembre, el agregado monetario amplio M3 privado presentó, en términos nominales y sin 
+estacionalidad, un aumento de 2,5%, que resultó el más bajo desde diciembre de 2019. Esto implic a 
+que a precios constantes continuaría manteniéndose  relativamente estable . Al interior del mismo, 
+los depósitos a la vista realizaron  un aporte negativo al crecimiento del mes, a diferencia de los 
+depósitos a plazo, los cuales completaron cinco mese s consecutivos de expansión. En tanto, la 
+contribución del circulante en poder del público habría sido nula.  
+ 
+El crecimiento promedio mensual de las colocaciones a plazo del sector privado fue de 6%, acu-
+mulando en los últimos 12 meses un aumento superior al 80%. En términos reales, el incremento 
+del mes se ubicaría en 3,5%, mientras que la tasa de variación interanual registró un máximo his-
+tórico al situarse an torno a 30%.  
+ 
+El directorio del BCRA decidió subir, a partir de octubre, la tasa de interés con la que remunera los 
+pases pasivos de 1 día en 5 p.p. llevándola a 24%. Así, busca incrementar el atractivo de los instru-
+mentos financieros en moneda local de corto plazo.  En el marco de la actualización de los linea-
+mientos de la Política Monetaria, el BCR A sostuvo que administrará el stock de LELIQ a fin de mi-
+nimizar el impacto de la suba de la tasa de pases pasivos sobre el costo de esterilización. En este 
+contexto, la autoridad monetaria dispuso que a partir de octubre las entidades financieras deberán 
+reducir en 20 p.p. su posición neta excedente en LELIQ con respecto a la registrada en septiembre . 
+ 
+Los préstamos en pesos al sector privado registraron una expansión mensual de 2, 5% en términos 
+nominales y sin estacionalidad, impulsados fundamentalmente por las líneas con destino mayor-
+mente comercial. En términos reales, se habrían mantenido estables .  
+ 
+Entre las líneas impulsadas por el BCRA en el marco de la emergencia sanitaria, se destaca la línea 
+para capital de trabajo a MiPyMEs y Prestadores de Servicios de Salud, que al término de septiem-
+bre acumuló desembolsos por $48 3.084 millones. Esto implicó un crecimiento de 1 9% promedio 
+mensual en los montos desembolsados. Así, los préstamos en pesos al sector privado acumularon 
+entre marzo y septiembre un crecimiento de 3 3% nominal s.e. (1 2,7% real).  
+ 
+Complementando las medidas ya adoptadas para aliviar la  carga financiera a las familias en el 
+contexto de la pandemia, el BCRA extendió hasta diciembre que las cuotas impagas de financia-
+ciones (excluyendo las tarjetas de crédito) deberán ser incorporadas al final de la vida del crédito, 
+sólo pudiendo cobrarse el interés compensatorio a la tasa contractual.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 3 2. Agregados monetarios   
+ 
+En septiembre , el agregado monetario amplio M3 privado1 continu ó moderando su ritmo de crecimiento. En 
+términos nominales y sin estacionalidad, present ó un aumento de 2,5 %, que resultó el más bajo desde  di-
+ciembre de 2019. Esto implica  que a precios con stantes continuar ía mant enéndose estable2. Al interior del 
+mismo,  la contribución del circula nte en poder del público habría sido nula . Por su parte, los depósitos a la 
+vista re alizaron un aporte negativo al crecimiento del mes , a diferencia  de los depósitos a plazo, los cuales 
+completaron  cinco meses consecutivos de expansión . (ver Gráfico 2.1). En efecto, las colocaciones a plazo 
+exhibieron un aumento promedio mensual de 6% en términos nominales, acumulando en los últimos 12 
+meses un crecimiento superior al 80%. En términos reales, el incremento del m es se ubicaría en 3,5%, mien-
+tras que la tasa de variación interanual alcanzaría  un máximo histórico al situarse en torno a 30 % (ver Gráfico 
+2.2).  
+ 
+El aumento de los depósitos a plazo estuvo compuesto  tanto  por las colocaciones  de menos de $1 millón  
+como por las de más de $1 millón . En cuanto a los depósitos  a plazo  denominados en UVA, en la segunda 
+parte del mes se observó c ierta recomposición en el saldo . De este modo, tras presentar una tendencia des-
+cendente desde comienzos de junio , registraron entre el 30 de septiembre y e l 31 de agosto un aumento de 
+5,5% (ver G ráfico 2.3) . 
+ 
+En relación a los depósitos a tasa variable  según la cotización del dólar  (DIVA) , cabe señalar que el BCRA 
+busca alentar su captación para destinar al prefinanciamiento  de exportaciones sin que se genere un des-
+calce entre las monedas. Es por ello que modificó la forma en la que se determina la “Posición Global Neta 
+en Moneda Extranjera”, al disponer que deberá deducirse el importe de las prefinanciaciones de exportacio-
+nes cuyo fondeo en moneda extranjera se impute a pasivos vinculados con la evolución de la cotización del 
+dólar3. 
+ 
+Por su parte, el M2 privado presentó un leve aumento (0,6%) en términos nominales y sin estacionalidad, en 
+tanto, en términos reales habría disminu ido 1,7%. Entre sus componentes, el circulante en poder del público 
+se mantuvo relativamente estable a lo largo del mes, mientras que los depósitos transaccionales mostra ron 
+                                                 
+1 Incluye el circulante en poder del público y depósitos en pesos del sector privado no financiero.  
+2 El Indec publicará el dato de inflación de septiembre el 14 de octubre.  
+3 Comunicación  “A” 7101.  Gráfico 2.1 | M3 Privado. Real sin estacionalidad                                    Gráfico 2.2 | Depósitos a plazo del sector privado . Real  
+(variación mensual y contribución por componente al crecimiento)              (variación de l saldo promedio mensual ) 
+  
+ 
+-6-4-20246810
+sep-18 ene-19 may-19 sep-19 ene-20 may-20 sep-20%, p.p.
+Plazo Fijo y Otros (p.p.)
+Depósitos a la Vista (p.p.)
+Circulante en poder del público (p.p.)
+M3 privado (variación mensual)
+Fuente: BCRA
+-40-30-20-10010203040
+-15-10-5051015
+sep-17 mar-18 sep-18 mar-19 sep-19 mar-20 sep-20% %
+Variación mensual
+Variación i.a. (eje der.)
+Fuente: BCRA
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 4 una ligera tendencia a la baja (ver Gráfico 2.4). Considerando  las series d esestacionalizadas, el primero ex-
+hibió un aumento nominal de 2, 3%, lo que implic aría que, a precios constantes , se habría mantenido en el 
+nivel de agosto ( -0,1%).  Por su parte, los depósitos a la vista presentaron en septiembre una variaci ón de  -
+0,2% s.e. a precios corrientes , lo que implicaría una disminución de 2 ,5% s.e. a precios constantes.  
+ 
+ 
+En el segmen to en dólares, el saldo de depósitos del sector privado  comenzó a mostrar una tendencia des-
+cendente desde  mediados de septiembre . Así, finalizaron el mes en U$S16. 147 millones, disminuyendo 
+U$S1.01 8 millones respecto al cierre de agosto. Esto se dio en un contexto en el que se introdujeron nuevas 
+modificaciones normativas que afectan al mercado de cambio s4 (ver Sección Reservas Internacio nales) . 
+Vale señalar que la elevada liquidez en moneda extranjera de las entidades financieras , les ha permitido 
+afrontar el retiro de depósitos sin dificultades (ver Sección Liquidez) .  
+ 
+Por último, la Base Monetaria presentó, en promedio y a precios corrientes , una disminución mensual de 0,7% 
+($16.050  millones ), equivalente a un descenso de alrededor de  3% en términos reales (ver Gráfico 2.5 ). Las 
+ventas netas de divisas al sector privado pasaron a ser el principal factor de absorción y más que compensaron 
+la expansión de la liquidez asociada al sector público , fundamentalmente a través de la transferencia de u tili-
+dades y adelantos transitorios . Desde el lado de la demanda, el aumento se concentró en el circulante en poder 
+del público, mientras q ue las reservas bancarias (cuenta corriente de las entidades en el BCRA y efectivo en 
+bancos) registraron una disminución.  
+                                                 
+4 Comunicaciones  “A”: 7105, 7106.  Gráfico 2.3 | Depósitos a plazo del sector privado                                Gráfico 2.4 | M2 privado y componentes  
+ (Evolución diaria Indice 19 -mar=1 )                                                                 (Evolución diaria Indice 19 -mar=1)  
+ 
+   
+0,60,70,80,91,01,11,21,31,41,51,6
+19-mar 18-abr 18-may 17-jun 17-jul 16-ago 15-sep19-mar=1
+Plazo Fijo en Pesos
+Plazo Fijo UVA
+Fuente: BCRA
+1,01,11,21,31,41,51,6
+19-mar 18-abr 18-may 17-jun 17-jul 16-ago 15-sep19-mar=1
+Depósitos a la Vista
+M2 Privado
+Circulante en poder del público
+Fuente: BCRA
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 5  
+ 
+3. Préstamos al sector privado   
+ 
+En septiembre, los préstamos en pesos al sector privado registraron una expansión mensual de 2,5% térmi-
+nos nominales y sin estacionalidad ( ver Gráfico 3.1). Todas las líneas, con excepción de los adelantos, apor-
+taron positivamente a la expansión del mes (ver Gráfico 3.2). En términos reales  los préstamos al sector 
+privado se habrían mantenido estables . Así, los préstamos en pesos al sector privado acumularon entre  
+marzo y septiembre  un crecimiento de 3 3% nominal s.e. (1 2,7% real) y de 51 ,3% (9,3% real) respecto a igual 
+período del año previo.   
+ 
+Las líneas comerciales fueron las que presentaron el mayor dinamismo al expandirse 2,2% nominal sin es-
+tacionalidad. Así, se ubicaron 1 15,1% por encima del valor registrado en igual mes del año previo (5 5,3% a 
+precios constantes). Al interior de este tipo de financiaciones , los d ocumentos descontados pasaron a ser 
+la línea con mayor crecimiento , al presentar un incremento promedio mensual 8,5% s.e., seguidos por los 
+Documentos a Sola Firma (1,7 % s.e.). En tanto, los Adelantos en cuenta corriente registraron una contrac-
+ción de 1,9% s.e. en el mes ( ver Gráfico 3.3).   
+ Gráfico 2.5  | Base Monetaria                    
+(variación de saldo promedio mensual)      
+   
+Gráfico 3.1 | Préstamos en pesos al sector privado                           Gráfico 3.2 | Préstamos en Pesos al Sector Privado  
+(sin estacionalidad; variación del saldo promedio mensual)                     (sin estacionalidad; contribución al crecimiento  mensual)  
+  
+-120-80-4004080120
+Sector
+externoSector
+públicoPases/
+LELIQOtros BM Circ. en
+Púb.CC
+BCRAEfec-
+tivomiles de
+millones de $
+Fuente: BCRA
+-30-20-1001020304050607080
+-3-2-1012345678
+sep-17 mar-18 sep-18 mar-19 sep-19 mar-20 sep-20% %
+Var. mensual
+Var. i.a. (eje der.)
+Fuente: BCRA
+-2-1012345678
+sep-18 dic-18 mar-19 jun-19 sep-19 dic-19 mar-20 jun-20 sep-20%
+Documentos Personales
+Adelantos Tarjetas
+Garantía Real Otros préstamos
+Fuente: BCRA
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 6 Asimismo,  contin uaron destacándose  las impulsadas por el BCRA en el marco de la emergencia sanitaria. 
+La línea para capital de trabajo a MiPyMEs y Prestadores de Servicios de Salud acumuló al último día de 
+septiembre  desembolsos por $4 83.084 millones.  Esto implicó  un crecimiento de 1 9% pro medio mensual en 
+los montos desembolsad os. Los destinos que acumula ron los mayores desembolsos sigu ieron siendo para 
+capital de trabajo (excluyendo sueldos y cobertura de cheques) y para la cobertura de cheques diferidos (ver 
+Gráfico 3.4).   
+ 
+ 
+ 
+Por otra parte, mediante la línea MiPyME Plus, destinada a empresas sin financiamiento bancario, se otor-
+garon, al término de septiembre , $2.553 millones (además $ 313 millones están aprobados, pero aún no des-
+embolsados). La cantidad de empresas que accedieron a esta línea ascendió a 5. 791, de las cuales 4. 382 lo 
+hicieron con garantías del FOGAR.  
+ 
+Paralelamente, continuaron otorg ándose las líneas de financiamiento a ta sas subsidiadas incluidas dentro del 
+“Programa de Asistencia de Emergencia al Trabajo y la Producción” (ATP). En septiembre , estas líneas est uvie-
+ron destinadas al pago de sueldos para empresas de hasta 800 empleados, cuya facturación h ubiera  tenido un 
+crecimiento interanual entre 0% y 40% al mes de julio (a una única tasa de  interés de  15% n.a.). En el mes  se 
+otorgaron casi $1. 618 millones, que alcanzaron a 7 9.991 trabajadores. Recientemente, con el sexto tramo del 
+ATP, se determinó que el cr édito seguirá disponible para empresas cuya facturación haya presentado un cre-
+cimiento interanual de entre 0% y 40% a agosto, mantenié ndose la tasa en 15% n.a. El crédito seguirá siendo 
+convertible en un subsidio  para aquellas empresas  que mantuvieron o in crementaron la cantidad de trabajado-
+res respecto de los niveles previos a la pandemia5.  
+ 
+Entre los préstamos destinados al consumo,  los personales mostraron una expansión nominal de 1,6% s.e. 
+en el mes , la mayor suba en los últimos 2 años , aunque en términos reales implicaría  una caída cercana de  
+0,8% s.e. (ver Gráfico 3.5). En tanto, l as financiaciones con tarjetas de crédito suavizaron su ritmo de creci-
+miento , al registrar una expansión de 1,3% s.e. (que equival dría a un a caída  de 1,0% real).  
+                                                 
+5 Las condiciones para acceder al subsidio se mantuvieron  en relación al quinto tramo del ATP.  Gráfico 3.3 | Préstamos  comerciales en pesos al sec. priv.    Gráfico 3.4 | Financiaciones MiPyMEs y servicios de salud  
+(saldo diario  por línea de crédito )                                                  a tasas menores al 24% (montos desembolsados; acum . a Sep -20) 
+ 
+   
+050100150200250300
+170220270320370420470Miles de 
+millones de $
+Adelantos
+Documentos a sola firma
+Documentos descontados (eje der.)Miles de 
+millones de $
+452,7
+212,0106,
+Fuente: BCRA
+9,021,769,2160,7222,5
+0 50 100 150 200 250Servicio SaludOtras*Pago sueldosCobertura cheques diferidosOtros capital de trabajo
+Miles de millones de $
+*A MiPyMEs no incluidas en líneas con al menos 50% de capital de trabajo.
+Fuente: BCRA
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 7 Complementando las medidas ya adoptadas para aliviar la carga financiera a las familias en el contexto de 
+la pandemia, el BCRA extendió hasta diciembre la medida que establece  que las cuotas  impagas de  finan-
+ciaciones (excluyendo las  tarjetas de crédito ) deberán ser incorporadas al final de la vida del crédito, sólo 
+pudiendo cobrarse el interés compensatorio a la tasa cont ractual6.  
+ 
+En lo que se refiere a las líneas con garantía real, los préstamos prendarios presentaron en septiembre  una 
+suba mensual de 5,4% en términos nominales y sin estacionalidad, con cierta desaceleración respecto del mes 
+previo,  pero todavía por encima de los v alores de los últimos años (ver Gráfico 3.6). En términos interanuales, 
+también se verificó un crecimiento (2, 6% i.a.) . En términos reales, la expansión habría  sido de 3,0%, con una 
+caída de 26,0% en términos interanuales. El crecimiento de los créditos prendarios está vinculado a cierta re-
+cuperación en los niveles de patentamientos  (+13,3% en septiembre) . Por otra parte, las financiaciones hipote-
+carias mantuvieron un crecimiento nulo, tanto en té rminos mensuales como interanuales. A diferencia de lo 
+ocurrido con los automotores, este mercado permanece con muy poca cantidad de operaciones.   
+ 
+Finalmente, los préstamos en moneda extranjera al sector privado continuaron disminuyendo. La caída men-
+sual fue de 5,1% (US$ 331 millones), acumulando una contracción de 57,3 % respecto  en los últimos doce 
+meses .  
+                                                 
+6 Ver Comunicación “A”7107.  Gráfico 3.5 | Personales  en pesos sin estacionalidad  
+ 
+Gráfico 3. 6 | Prendarios en pesos sin estacionalidad  
+ 
+-20-10010203040506070
+-2-101234567
+sep-17 mar-18 sep-18 mar-19 sep-19 mar-20 sep-20% %
+Var. Mensual
+Var. i.a. (eje der.)
+Fuente: BCRA
+-60-40-20020406080
+-6-4-202468
+sep-17 mar-18 sep-18 mar-19 sep-19 mar-20 sep-20% %
+Var. Mensual
+Var. i.a. (eje der.)
+Fuente: BCRA
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 8  
+Cabe señalar que el BCRA se propone reducir  la participación de grandes empresas en las líneas de finan-
+ciamiento que las entidades financieras ofrecen para la prefinanciación de exportaciones , de manera que 
+aquellas grandes empresas con acceso a los mercados de crédito internacional, aprovechen las nuevas con-
+diciones generadas por la normalización de la deuda soberana, liberando margen de financiaciones para el 
+crédito local de MiPyMEs. Es así que, recienteme nte, dispuso que las entidades financieras sólo podrán acor-
+dar y desembolsar nuevas financiaciones en moneda extranjera al conjunto de empresas alcanzados por la 
+definición “Grandes Exportadoras” previa conformidad de la autoridad monetaria7. 
+ 
+ 
+4. Liquidez de  las entidades financieras  
+ 
+Durante septiembre, la liquidez bancaria amplia en moneda local8 registró un ligero descenso, ubicándose en 
+un promedio de 63,7% de los depósitos. De este modo , continúa en niveles históricamente elevados (ver gráfico 
+4.1).  
+ 
+En cuanto a la  composición de la liquidez, el stock de LELIQ  utilizadas para la integración de efectivo mínimo  
+como porcentaje de los depósitos se incrementó 0,6 p.p., reflejando el  mayor crecimiento de los depósitos a 
+plazo por sobre aquellos a la vista . En tanto, las LELIQ excedentes disminuyeron su participación , al igual que  
+las cuentas corrientes en el BCRA (en 1,1 p.p y en 0, 7 p.p., respectivamente). Por su parte, los pases netos con 
+el BCRA se incrementaron en 0,4 p.p. Por último , el efectivo en bancos  continuó  el proceso de reducción gradual 
+luego del pico observado en abril.   
+ 
+ 
+ 
+En términos de la composición de la liquidez,  en el marco de la actualización de los lineamientos de la Polí tica 
+Monetaria, el BCRA sostuvo  que administrará el stock de LELIQ a fin de minimizar el impacto de la suba de 
+la tasa de pases pasivos sobre el costo de esterilización. En este contexto, la autoridad monetaria dispuso 
+                                                 
+7 Ver Comunicación “A” 7104  
+8 incluye las cuentas corrientes en el BCRA, el efectivo en bancos, los saldos de pases concertados con el BCRA, las tenencias de 
+LELIQ, los bonos elegibles para integrar encajes y las NOCOM . Gráfico 4.1 | Liquidez en pesos de las entidades financieras            Gráfico 4.2 | Liquidez en dólares de las entidades fi nancieras  
+    
+3,1 3,1 2,47,711,68,213,111,7 13,0 12,1 12,525,422,3
+20,016,421,9
+31,8 32,222,921,0 25,0 23,5 24,1 23,010,8
+11,3
+6,46,25,75,6 5,95,56,18,0 8,6 9,1 9,713,9
+14,7
+20,620,515,6 19,1 18,919,416,212,6 12,6 12,0 11,34,24,2
+4,33,93,63,5 3,73,5 3,43,6 3,6 4,03,83,53,7
+3,64,03,83,53,74,4 4,03,7 3,8 3,63,460,859,3
+57,258,862,264,064,863,9 63,9 64,5 65,1 64,963,7
+010203040506070
+sep-19 oct-19 nov-19 dic-19 ene-20 feb-20 mar-20 abr-20 may-20 jun-20 jul-20 ago-20 sep-20% de los 
+depósitosPases Netos Leliq - Resto Leliq - Exigencia Encajes
+CC BCRA $ BOTES para Integración Efectivo en Bancos $
+NOCOM Liquidez
+Fuente: BCRA
+17,4 15,919,2 17,6 18,115,1 15,517,513,0 14,817,8 17,615,333,138,337,2 40,443,6 48,449,850,256,355,053,956,9 61,250,554,256,458,161,663,565,367,769,3 69,871,874,476,5
+01020304050607080
+sep-19 oct-19 nov-19 dic-19 ene-20 feb-20 mar-20 abr-20 may-20 jun-20 jul-20 ago-20 sep-20% de los 
+depósitosEfectivo en Bancos USD CC BCRA USD Liquidez USD
+Fuente: BCRA
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 9 que a partir de octubre las entidades financieras deberán reducir en 20 p.p. su posición neta excedente en 
+LELIQ con respecto a la registrada en septiembre9. 
+ 
+Cabe mencionar o tros cambio s normativos que t endrán impacto en la liquidez bancaria , como el incremento 
+de 35 a 50%  del porcentaje a deducir sobre la exigencia de efectivo mínimo por las nuevas financiaciones 
+correspondientes al Programa de “Ahora 12” , con vigencia desde octubre10. Por  otro lado , se d ispuso la divi-
+sión de los bancos en tres grupos (A, B y C) en función del tamaño de sus activos, modificándose las alícuo-
+tas de efectivo mínimo sobre los depósitos a plazo correspondientes a las entidades del grupo C (confor-
+mado por las de menor tamaño)11. Por último, cabe señalar que desde septiembre  las entidades financieras 
+que capten depósitos constituidos por personas humanas por un monto de hasta $1 millón a la tasa de 
+interés mínima vigente desde agosto, tienen la posibilidad  de ampliar su posición neta excedente de LELIQ 
+en un 13% del saldo promedio mensual de esos depósitos del mes anterior12.  
+ 
+Por su parte, l a liquidez bancaria en moneda extranjera continuó incrementándose y en septiembre promedió 
+76,5% de los depósitos, 2 ,1 p.p. más que en agosto . El aumento de la liquidez se concentró en las cuentas 
+corrientes en el BCRA, mientras que el efectivo en bancos, en término de los depósitos, presentó un ligero 
+descenso (ver gráfico 4.2).  
+ 
+ 
+5. Tasas de interés 13 
+ 
+El directorio del BCRA decidió subir , a partir de octubre,  la tasa  de interés  con la que remunera los pases 
+pasivos de 1 día en 5 p.p. llevándola a  24%. Así, busca incrementar el atractivo de los instrumentos financie-
+ros en moneda local de corto plazo . 
+En septiembre, l as tasas de interés pasivas  se mantuvieron en torno a los niveles de las tasas mínimas  fija-
+das por el BCRA . Cabe recordar que la tasa de interés mínima para los depósitos a plazo fijo en pesos de 
+personas humanas por un monto de hasta $1 millón se encuentra en 33,06% n.a. (38,57% e.a.), mientras que 
+la del resto de los depósitos del sector privado se sitúa en 30,02%, (34,52% e.a.). De esta forma, la retribución 
+mínima cobrada por los y las ahorristas minoristas continuó ubicándose por encima de la correspondiente 
+al segmento mayori sta (ver Gráfico 5.1). En cuanto a l as tasas de interés del mercado interbancario , tanto l a 
+tasa de Call a 1 día  como la  de repo entre terceros se mantuvieron relativamente estables a lo largo del mes, 
+con un promedio de 15,4 % y 18,7%, respectivamente.  
+                                                 
+9 Comunic ación “A” 71 22. 
+10 Comunicación “A” 7114 . 
+11 Comunicación “A” 7108 . 
+12 Comunicación “A” 7078.  
+13 Todas las tasas de interés están expresadas en términos nominales anuales, salvo indicación contraria.   
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 10  
+Por su parte, la mayoría de la s tasas de interés activas  aplicadas a los créditos c omerciales  registraron des-
+censos en el mes  (ver Gráfico 5.2) . La correspondiente  al descuento de documentos siguió con la tendencia a 
+la baja  iniciada  el mes pa sado  y, de esta forma, promedi ó 22,7 %, 1,4 p.p. menos que en agosto . Cabe señalar 
+que esta línea concentra gran parte  de las operaciones efectuadas con MiPyMEs a la tasa de interés máxima 
+de 24%. En tanto , la tasa  cobrada por documentos a sola firma se mantuvo relativamente estable a lo largo del 
+mes, más allá de la volatilidad  propia de la línea . En promedi o se ubicó en  29,1%, disminuyendo 0 ,5 p.p. respecto 
+a agosto . Por su parte, la tasa aplicada a los adelantos continu ó con la tendencia descendente observada desde 
+mayo  y se ubicó, en promedio , en 30,9%, 1,4 p.p. por debajo de la del mes anterior. Por último, la tasa de interés 
+de los préstamos personales promedió 51,6 %, registr ando  un leve aumento respecto a l mes previo  (0,5 p.p.) .   
+ 
+ 
+6. Reservas internacionales  
+ 
+El saldo de reservas internacionales del Banco Central se ubicó  en US$4 1.379 millones a fin de septiembre , 
+lo que implicó una caída de US$ 1.463 millones respecto al cierre del mes previo (ver Gráfico 6. 1). Dicha 
+disminución se explicó, f undamentalmente , por las ventas netas de divisas del BCRA  (US$1.618 millones) .  
+ 
+El tipo de cambio nominal peso/dólar estadounidense se incrementó 2,7 % entre fin de agosto  y fin de septiem-
+bre, concluyendo el mes en 7 6,2. El tipo de cambio real multilateral, por su parte, experimentó una ligera  aprecia-
+ción hasta ce rrar el mes en un valo r de 118,4 , deshaciendo parcialmente la suba observada desde mediados de 
+mayo. De este modo, el TCRM continúa ubicándose en un nivel competitivo, con valores similares a los de co-
+mienzo de año (ver Gráfico 6.2).   
+ 
+ Gráfico 5.1 | Tasas de interés pasivas e interbancarias                      Gráfico 5.2 | Tasas de interés activas   
+  
+0102030405060708090100
+sep-19 nov-19 ene-20 mar-20 may-20 jul-20 sep-20TNA; %
+Tasa de LELIQ
+Pases Pasivos BCRA
+PF de Personas Físicas hasta $100 mil (hasta 35 días)
+CALL a 1 día
+TM20 Bcos. Priv
+BADLAR Bcos. Privados
+Pases entre terceros 1 día
+Fuente BCRA
+2030405060708090
+sep-19 nov-19 ene-20 mar-20 may-20 jul-20 sep-20Documentos Descontados
+Préstamos Personales
+Documentos a Sola Firma
+Total AdelantosTNA; % 
+Fuente: BCRA
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 11  
+Cabe destacar que, con vigencia desde el 16 de septiembre,  el BCRA adoptó  nuevas regulaciones sobre el 
+mercado de cambios14. Con el fin de  promover una asignación más eficiente de las divisas , en coordinación 
+con la AFIP, se est ableció un mecanismo de percepción a cuenta del pago de los impuestos a las Ganancias 
+y sobre los Bienes Personales del 35% para las operaciones de formación de activos externos  de personas 
+humanas y las compras con tarjetas (débito y crédito) en moneda extranjera.  Así, se busca desalentar la 
+demanda de moneda extranjera que realizan las personas human as con fines de atesoramiento y gastos 
+con tarjeta , manteniéndose el cupo de U$S200 mensuales.  
+ 
+Por otra parte, la normativa se complementa con otras regulaciones orientadas a evitar operaciones disrup-
+tivas de inversores no residentes sobre los mercados f inancieros; favorecer el desarrollo del mercado de 
+capitales local; sentar los lineamientos para una renegociación de la deuda privada externa compatible con 
+el normal funcionamiento del mercado de cambios, y priorizar a las pequeñas y medianas empresas en  la 
+asignación de créditos para la prefinanciación de exportaciones.  
+ 
+De este modo, tal como se ha anunciado en los lineamientos de Política Monetaria  actualizados al inicio de 
+octubre , las regulaciones cambiarias buscan  evitar desequilibrios temporales qu e pudieran afectar la posi-
+ción de reservas internacionales15.   
+ 
+ 
+ 
+ 
+ 
+                                                 
+14 Ver Comunicaciones “A” 7105 y “A” 7106.  
+15 Los Lineamientos de Política Monetaria fueron actualizados al inicio del mes de octubre y se pueden consultar en: 
+https://www.bcra.gob.ar/Noticias/actualiza cion -lineamientos -politica -monetaria.asp .  Gráfico 6.1 | Reservas internacionales                                                    Gráfico 6 .2 | Índice de tipo de cambio real multilateral  
+(datos diarios)                     
+   
+0102030405060708090
+ene-03 ene-05 ene-07 ene-09 ene-11 ene-13 ene-15 ene-17 ene-19miles de
+millones de u$s
+FFuente: BCRA
+118,4
+60708090100110120130140150160170
+ago-07 dic-08 abr-10 ago-11 dic-12 abr-14 ago-15 dic-16 abr-18 ago-1917-dic-15=100
+Fuente: BCRA en base a datos de INDEC, DPECSL, DEGCBA y Datastream             
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 12 7. Indicadores Monetarios y Financieros  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Cifras en millones, expresadas en la moneda de origen.
+sep-20 ago-20 jul-20 sep-19 MensualUltimos 12 
+meses
+Base monetaria 2.313.178 2.329.228 2.303.560 1.342.100 -0,7% 72,4%
+   Circulación monetaria 1.673.118 1.667.700 1.635.051 919.829 0,3% 81,9%
+     Billetes y Monedas en poder del público 1.481.140 1.467.063 1.430.674 814.434 1,0% 81,9%
+     Billetes y Monedas en entidades financieras 191.978 200.636 204.377 105.396 -4,3% 82,2%
+     Cheques Cancelatorios 0,3 0,4 0,3 0,3 -38,0% 0,0%
+   Cuenta corriente en el BCRA 640.059 661.528 668.508 422.270 -3,2% 51,6%
+Stock de Pases del BCRA
+Pasivos 710.509 664.164 693.249 127.686 7,0% 456,4%
+Activos 3 0 0 0
+Stock de LELIQ (en valor nominal) 1.855.325 1.829.682 1.708.401 1.103.580 1,4% 68,1%
+Reservas internacionales del BCRA 42.350 43.152 43.313 50.273 -1,9% -15,8%
+Depósitos del sector privado y del sector público en pesos (1)5.587.716 5.436.827 5.253.848 3.000.138 2,8% 86,2%
+Depósitos del sector privado 4.524.152 4.434.127 4.329.836 2.395.349 2,0% 88,9%
+Cuenta corriente (2)1.082.463 1.062.131 1.070.082 546.186 1,9% 98,2%
+Caja de ahorro 1.172.314 1.223.935 1.261.204 583.099 -4,2% 101,0%
+Plazo fijo no ajustable por CER / UVA 2.139.996 2.015.860 1.856.101 1.180.244 6,2% 81,3%
+Plazo fijo ajustable por CER / UVA 34.595 35.266 43.324 13.891 -1,9% 149,0%
+Otros depósitos (3)94.784 96.935 99.125 71.928 -2,2% 31,8%
+Depósitos del sector público 1.063.564 1.002.700 924.013 604.788 6,1% 75,9%
+Depósitos del sector privado y del sector público en dólares (1)19.411 19.504 19.299 25.189 -0,5% -22,9%
+Préstamos al sector privado y al sector público en pesos (1)2.468.408 2.403.743 2.307.421 1.632.486 2,7% 51,2%
+Préstamos al sector privado 2.433.337 2.366.801 2.270.441 1.608.361 2,8% 51,3%
+Adelantos 272.506 267.344 276.774 187.765 1,9% 45,1%
+Documentos 590.130 567.004 531.172 239.437 4,1% 146,5%
+Hipotecarios 212.024 211.651 211.559 213.019 0,2% -0,5%
+Prendarios 87.127 82.017 76.268 84.955 6,2% 2,6%
+Personales 411.135 403.682 399.852 408.460 1,8% 0,7%
+Tarjetas de crédito 699.300 679.921 629.807 424.885 2,9% 64,6%
+Otros 161.114 155.182 145.010 49.840 3,8% 223,3%
+Préstamos al sector público 35.070 36.942 36.980 24.125 -5,1% 45,4%
+Préstamos al sector privado y al sector público en dólares (1)6.237 6.568 7.074 14.378 -5,0% -56,6%
+Agregados monetarios totales (1)
+     M 1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos ) 2.924.960 2.884.567 2.798.147 1.547.218 1,4% 89,0%
+M2 (M1 + caja de ahorro en pesos) 4.135.097 4.151.294 4.113.768 2.171.915 -0,4% 90,4%
+    M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + depósitos totales en 
+pesos)7.068.856 6.903.891 6.684.523 3.814.571 2,4% 85,3%
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext .+ CEDIN ) 8.530.663 8.335.032 8.064.554 5.242.562 2,3% 62,7%
+Agregados monetarios privados
+    M1 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta. cte. priv. en 
+pesos)2.563.603 2.529.195 2.500.756 1.360.620 1,4% 88,4%
+M2 (M1 + caja de ahorro privada en pesos) 3.735.917 3.753.130 3.761.960 1.943.719 -0,5% 92,2%
+    M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos + depósitos totales 
+priv. en pesos)6.005.292 5.901.191 5.760.510 3.209.783 1,8% 87,1%
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext .+ CEDIN ) 7.294.035 7.164.651 6.976.279 4.493.007 1,8% 62,3%Variaciones porcentuales 
+promedioPrincipales variables monetarias y del sistema financieroPromedios mensuales
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 13  
+ 
+ 
+ 
+Nominal Contribución (4)Nominal Contribución (4)Nominal Contribución (4)Nominal Contribución (4)
+Base monetaria -16.050 -0,7% 164.055 7,6% 579.105 33,4% 971.078 72,4%
+Compra de divisas al sector privado y otros -118.204 -5,1% -199.935 -9,3% -174.634 -10,1% -290.544 -21,6%
+Compra de divisas al Tesoro Nacional -17.951 -0,8% -49.070 -2,3% -67.990 -3,9% 61 0,0%
+Adelantos Transitorios y Transferencia de Utilidades 83.425 3,6% 437.017 20,3% 1.711.232 98,7% 1.937.683 144,4%
+Otras operaciones de sector público 42.308 1,8% 95.534 4,4% -20.588 -1,2% -56.558 -4,2%
+Esterilización (Pases y LELIQ ) -3.418 -0,1% -117.207 -5,5% -866.849 -50,0% -620.273 -46,2%
+Otros -2.211 -0,1% -2.283 -0,1% -2.066 -0,1% 709 0,1%
+Reservas Internacionales del BCRA -802 -1,9% -701 -1,6% -2.003 -4,5% -7.923 -15,8%
+Intervención en el mercado cambiario -1.591 -3,7% -2.718 -6,3% -2.226 -5,0% -4.257 -8,5%
+Pago a organismos internacionales -169 -0,4% -184 -0,4% -1.689 -3,8% -2.672 -5,3%
+Otras operaciones del sector público -94 -0,2% -488 -1,1% 583 1,3% -3.801 -7,6%
+Efectivo mínimo 791 1,8% 1.386 3,2% 3.553 8,0% 3.611 7,2%
+Resto (incl. valuación tipo de cambio ) 261 0,6% 1.303 3,0% -2.223 -5,0% -805 -1,6%
+1 No incluye sector financiero ni residentes en el exterior . Las cifras de préstamos corresponden a información estadística , sin ajustar por fideicomisos financieros . Cifras provisorias , sujetas a revisión .
+2 Neto de la utilización de fondos unificados .
+3 Neto de BODEN contabilizado.
+4 El campo "Contribución " se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación .Variaciones promedio
+Factores de variación Mensual Trimestral Acumulado 2020 Ultimos 12 meses
+Requerimiento e Integración de Efectivo Mínimo
+sep-20 ago-20 jul-20
+Moneda Nacional
+Exigencia 24,5 24,7 24,3
+Integración en cuentas corrientes 11,3 12,0 12,6
+Integración Leliq 23,0 22,9 22,4
+Integración BOTE 3,8 4,0 3,6
+Estructura de plazo residual de los depósitos a plazo fijo 
+utilizado para el cálculo de la exigencia (1)
+Hasta 29 días 74,9 74,9 74,9
+30 a 59 días 18,2 18,2 18,2
+60 a 89 días 3,8 3,8 3,8
+90 a 179 días 2,6 2,6 2,6
+más de 180 días 0,6 0,6 0,6
+Moneda Extranjera
+Exigencia 24,0 24,0 24,0
+Integración (incluye defecto de aplicación de recursos) 15,3 17,6 17,8
+Estructura de plazo residual de los depósitos a plazo fijo 
+utilizada para el cálculo de la exigencia (1)
+Hasta 29 días 62,1 62,1 62,1
+30 a 59 días 20,8 20,8 20,8
+60 a 89 días 6,9 6,9 6,9
+90 a 179 días 7,4 7,4 7,4
+180 a 365 días 2,6 2,6 2,6
+más de 365 días 0,1 0,1 0,1
+(1) Excluye depósitos a plazo fijo judiciales.
+* Los datos son provisorios.
+Fuente: BCRA %% de depósitos totales en pesos
+% de depósitos totales en moneda extranjera
+%
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 14  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés de Referencia sep-20 ago-20 jul-20 dic-19 sep-19
+Tasas de pases BCRA
+Pasivos 1 día 19,00 19,00 19,00 53,70 71,41
+Tasas de pases entre terceros rueda REPO 
+1 día 18,69 17,61 13,40 42,02 66,12
+Monto operado de pases entre terceros rueda REPO (promedio diario) 7.689 6.602 5.231 3.792 4.640
+Tasa LELIQ 38,00 38,00 38,00 61,37 83,51
+Mercado Cambiario sep-20 ago-20 jul-20 dic-19 sep-19
+Dólar Spot
+Mayorista 75,20 73,29 71,47 59,87 56,44
+Minorista 76,94 75,01 72,86 60,53 56,64
+Dólar Futuro
+NDF 1 mes 80,43 77,22 74,54 64,26 62,68
+ROFEX 1 mes 77,53 75,48 73,78 63,75 60,51
+Monto operado (total de plazos, millones de pesos) 54.208 47.327 33.190 15.870 20.114
+Real (Pesos x Real) 13,94 13,42 13,57 14,57 13,70
+Euro (Pesos x Euro) 88,65 86,70 82,17 66,51 62,17
+Mercado de Capitales sep-20 ago-20 jul-20 dic-19 sep-19
+MERVAL
+Indice 43.478 48.758 45.467 37.141 28.313
+Bonos del Gobierno (en paridad)
+BONAR 2035 (Ley Local) 42,9 - - - -
+GLOBAL 2035 (Ley Ext.) 43,0 - - - -
+BONCER 2026 83,2 - - - -
+- - - -
+Riesgo País (puntos básicos)
+EMBI+ Argentina 1.533 2.119 2.332 2.073 2.187
+EMBI+ Latinoamérica 473 479 523 431 608
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 15  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés Pasivas sep-20 ago-20 jul-20 dic-19 sep-19
+Call en pesos (a 15 días)
+   Tasa 15,31 15,80 15,72 50,09 69,89
+   Monto operado 10.269 7.843 6.840 7.385 6.810
+Plazo Fijo
+   En pesos
+30-44 días 29,30 29,25 28,38 40,89 57,79
+60 días o más 29,88 29,54 28,59 41,26 58,10
+TM20 Total (más de $20 millones, 30-35 días) 28,24 28,13 28,16 41,82 60,36
+TM20 Bancos Privados (más de $20 millones, 30-35 días) 29,29 29,12 29,37 42,70 61,79
+BADLAR Total (más de $1 millón, 30-35 días) 28,53 28,48 28,24 41,10 58,74
+BADLAR Bancos Privados (más de $1 millón, 30-35 días) 29,73 29,68 29,53 41,75 59,85
+   En dólares
+30-44 días 0,52 0,60 0,67 1,56 1,84
+60 días o más 0,75 0,85 0,92 2,34 2,54
+BADLAR Total (más de US$1 millón, 30-35 días) 0,61 0,70 0,71 1,89 2,05
+BADLAR Bancos privados (más de US$1 millón, 30-35 días) 0,68 0,63 0,77 1,42 2,36
+Tasas de Interés Activas sep-20 ago-20 jul-20 dic-19 sep-19
+Cauciones en pesos
+Tasa de interés bruta a 30 días 25,99 24,47 23,56 41,10 56,02
+Monto operado (total de plazos) 50.130 46.615 42.108 18.780 10.660
+Préstamos al sector privado en pesos (1)
+Adelantos en cuenta corriente 30,46 32,01 32,80 66,44 84,73
+Documentos a sola firma 29,06 29,59 31,06 56,99 62,10
+Hipotecarios 27,96 30,03 30,22 47,51 51,85
+Prendarios 25,78 24,85 23,56 30,54 30,28
+Personales 51,58 51,11 50,57 71,63 76,60
+Tarjetas de crédito 41,15 42,20 42,37 81,77 77,12
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones 20,69 21,22 21,45 58,79 85,58
+Tasas de Interés Internacionales sep-20 ago-20 jul-20 dic-19 sep-19
+LIBOR
+1 mes 0,15 0,16 0,17 1,75 2,04
+6 meses 0,28 0,31 0,34 1,90 2,05
+US Treasury Bond
+2 años 0,14 0,14 0,15 1,61 1,64
+10 años 0,68 0,64 0,62 1,85 1,69
+FED Funds Rate 0,25 0,25 0,25 1,75 2,14
+SELIC (a 1 año) 2,00 2,03 2,25 4,68 5,79
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden al 
+requerimiento informativo diario SISCEN 18.
+Informe Monetario  Mensual  | Septiembre  de 2020 | BCRA | 16 8. Glosario  
+ 
+ANSES : Administración Nacional de Seguridad Social.  
+BADLAR : Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35 
+días de plazo.  
+BCRA : Banco Central de la República Argentina.  
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corrient e en el 
+BCRA.  
+CER : Coeficiente de Estabilización de Referencia.  
+CNV : Comisión Nacional de Valores.  
+DEG : Derechos Especiales de Giro.  
+EFNB : Entidades Financieras No Bancarias.  
+EM: Efectivo Mínimo.  
+FCI: Fondo Común de Inversión.  
+i.a.: interanual.  
+IAMC : Instituto Argentino de Mercado de Capitales  
+IPC: Índice de Precios al Consumidor.  
+LEBAC : Letras del Banco Central.  
+LELIQ : Letras de Liquidez del BCRA.  
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos y 
+los depósitos a la vista en pesos del sector público y privado no financiero.  
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios en 
+pesos y el total de depósitos en pesos del sector público y privado no fina nciero.  
+M3* : Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques 
+cancelatorios y el total de depósitos en pesos y en moneda extranjera del sector público y privado no 
+financiero.  
+MERVAL : Mercado de Valores de Buenos Aires . 
+n.a.: nominal anual  
+e.a.: efectiva anual  
+NDF : Non deliverable forward.  
+NOCOM : Notas de Compensación de efectivo.  
+ON: Obligación Negociable.  
+PIB: Producto Interno Bruto.  
+P.B. : Puntos Básicos.  
+p.p.: Puntos porcentuales.  
+PyMEs : Pequeñas y Medianas Empresas.  
+ROFEX : Mercado a término de Rosario.  
+s.e.: sin estacionalidad  
+SISCEN : Sistema Centralizado de Requerimientos Informativos del BCRA.  
+TIR: Tasa Interna de Retorno.  
+TM20 : Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35 
+días de plazo.  
+TNA : Tasa Nominal Anual.  
+UVA : Unidad de Valor Adquisitivo  
+ 

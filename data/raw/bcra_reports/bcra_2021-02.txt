@@ -1,0 +1,2501 @@
+Informe Monetario
+Mensual
+Febrero de 2021
+
+Contenidos
+
+Pág. 2
+
+|
+
+1. Síntesis
+
+Pág. 3
+
+|
+
+2. Agregados monetarios
+
+Pág. 5
+
+|
+
+3. Préstamos al sector privado
+
+Pág. 8
+
+|
+
+4. Liquidez de las entidades financieras
+
+Pág. 8
+
+|
+
+5. Tasas de interés
+
+Pág. 9
+
+|
+
+6. Reservas internacionales
+
+Pág. 10 |
+
+7. Indicadores Monetarios y Financieros
+
+Pág. 14 |
+
+Glosario
+
+El cierre estadístico de este informe fue el 5 de marzo de 2021. Todas las cifras son provisorias y están sujetas a revisión.
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA.
+Sobre el uso del lenguaje inclusivo en esta publicación
+El uso de un lenguaje que no discrimine y que permita visibilizar todas las identidades de género es un compromiso institucional del Banco Central de la República Argentina. A su vez quienes hemos realizado esta publicación reconocemos la
+influencia del lenguaje sobre las ideas, los sentimientos, los modos de pensar y los esquemas de valoración.
+En este documento se ha procurado evitar el lenguaje sexista y binario. Sin embargo, a fin de facilitar la lectura no se incluyen recursos como “@” o “x”.
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 1
+
+1. Síntesis
+En febrero, el agregado monetario amplio M3 privado, en términos reales y ajustado por estacionalidad, se habría mantenido en un nivel similar al del mes previo. En términos de su composición,
+los medios de pagos volvieron a realizar un aporte negativo y, de esta manera, mantuvieron la tendencia decreciente observada desde el segundo semestre de 2020. En tanto, los depósitos a plazo
+continuaron contribuyendo positivamente a la variación mensual.
+En efecto, las colocaciones a plazo fijo en pesos del sector privado exhibieron, por segundo mes
+consecutivo, una tasa de variación mensual positiva en términos reales. El crecimiento de febrero
+fue de 2,2% y, de este modo, acumularon un aumento de 21,3% en los últimos doce meses. En
+términos del PIB, los depósitos a plazo alcanzaron un ratio de 7,5% en febrero, que se ubicó 2 p.p.
+por encima del promedio observado en el período 2010-2019.
+Los depósitos denominados en UVA siguieron mostrando un gran dinamismo, aunque su participación en el total es acotada. El saldo a fin de febrero alcanzó a $86.630 millones, lo que implicó
+un aumento de 27,9% ($18.890 millones) respecto al cierre de enero. Dentro se estas imposiciones,
+las colocaciones tradicionales representan alrededor del 75% del total y el resto corresponde a los
+depósitos con opción de cancelación anticipada. Si bien ambos segmentos mostraron una tendencia al alza, esta resultó más marcada en el caso de las colocaciones tradicionales, las cuales alcanzaron un nuevo máximo.
+Los préstamos en pesos al sector privado, en términos nominales y ajustado por estacionalidad,
+exhibieron en febrero un crecimiento mensual de 2,6%, que sería equivalente a una contracción de
+1% en términos reales. La moderación en el crecimiento de los préstamos ocurre en un contexto
+de paulatina recuperación de la actividad económica, que ha dado lugar a una menor demanda de
+las líneas de créditos creadas durante la emergencia sanitaria, permitiéndole al BCRA focalizar los
+esfuerzos de asistencia crediticia a los sectores más rezagados. Esto se reflejó en la menor incidencia que tuvieron las financiaciones instrumentadas mediante documentos en el crecimiento
+total del financiamiento en pesos a partir del segundo semestre de 2020.
+Desde su implementación, la Línea de Financiamiento para la Inversión Productiva (LFIP) viene
+siendo el vehículo utilizado para canalizar el crédito comercial a las MiPyMEs. A fines de febrero,
+se llevan otorgados préstamos por, aproximadamente, un total de $311.393 millones, un 29% más
+respecto al término de enero. En cuanto al destino de estos fondos, alrededor del 84% del total
+desembolsado corresponde a la financiación de capital de trabajo y el resto a la línea que financia
+proyectos de inversión.
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 2
+
+2. Agregados monetarios
+En febrero, el agregado monetario amplio M3 privado1, en términos reales2 y ajustado por estacionalidad, se
+habría mantenido en un nivel similar al del mes previo, al registrar una variación mensual exigua (ver Gráfico
+2.1). En términos de su composición, los depósitos a plazo continuaron contribuyendo positivamente a la
+variación mensual, mientras que el circulante en poder del público y los depósitos a la vista volvieron a realizar un aporte negativo.
+En este sentido, los medios de pagos mantuvieron, en los primeros meses del año, la tendencia decreciente
+observada desde el segundo semestre de 2020. Puntualmente en febrero, el circulante en poder del público
+registró una caída de 2,3% ajustado por estacionalidad y a precios constantes, mientras que los depósitos a
+la vista disminuyeron 0,9% s.e. en términos reales. En consecuencia, el M2 privado completó siete meses
+ininterrupidos de variaciones negativas a precios constantes (ver Gráfico 2.2).
+Gráfico 2.1 | M3 Privado. Real sin estacionalidad
+
+Gráfico 2.2 | Medios de Pagos a Precios Constantes
+
+(variación mensual y contribución por componente al crecimiento)
+
+miles de
+millones de $
+
+%, p.p.
+10
+8
+
+(saldos promedios mensuales s.e. a precios constantes)
+
+6.000
+
+Plazo Fijo y Otros (p.p.)
+Depósitos a la Vista (p.p.)
+Circulante en poder del público (p.p.)
+M3 privado (variación mensual)
+
+5.500
+
+6
+
+5.000
+
+4
+
+4.500
+
+2
+
+4.000
+
+0
+
+3.500
+
+-2
+
+3.000
+
+-4
+
+2.500
+
+-6
+feb-19
+jun-19
+Fuente: BCRA
+
+oct-19
+
+feb-20
+
+jun-20
+
+oct-20
+
+feb-21
+
+2.000
+feb-05
+feb-07
+Fuente: BCRA
+
+feb-09
+
+feb-11
+
+feb-13
+
+feb-15
+
+feb-17
+
+feb-19
+
+feb-21
+
+Por su parte, los depósitos a plazo fijo en pesos del sector privado exhibieron, por segundo mes consecutivo,
+una tasa de variación mensual positiva en términos reales. De hecho, el crecimiento de febrero fue de 2,2%,
+y de este modo, acumularon un aumento de 21,3% en los últimos doce meses (ver Gráfico 2.3). Contemplando la evolución del saldo de las colocaciones a plazo a precios constantes, se verifica que el mismo se
+encuentra en niveles históricamente elevados. En términos del PIB, los depósitos a plazo alcanzaron un ratio
+de 7,5% en febrero, que se ubicó 2 p.p. por encima del promedio observado en el período 2010-2019
+(ver Gráfico 2.4).
+
+1 Incluye el circulante en poder del público y depósitos en pesos del sector privado no financiero.
+2 El INDEC difundirá el dato de inflación de febrero el 11 de marzo.
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 3
+
+Gráfico 2.3 | Depósitos a plazo del sector privado
+(var. de saldos promedios mensuales a precios constantes)
+%
+
+Gráfico 2.4 | Depósitos a plazo del sector privado a Precios
+Constantes y en términos del PIB
+%
+
+Variación mensual
+
+20
+
+40
+
+Variación i.a. (eje der.)
+15
+
+Como % del PIB
+
+30
+
+10
+
+20
+
+5
+
+10
+
+miles de
+millones $
+2.800
+
+% del PIB
+10
+
+2.600
+9
+
+Saldo a precios de Feb-21 (eje der.)
+
+2.400
+
+8
+
+2.200
+
+7,5
+0
+
+0
+
+-5
+
+-10
+
+2.000
+
+7
+1.800
+6
+
+-10
+
+-20
+
+-15
+
+-30 5
+
+-20
+feb-17
+
+ago-17
+
+feb-18
+
+ago-18
+
+feb-19
+
+ago-19
+
+feb-20
+
+ago-20
+
+Fuente: BCRA
+
+1.600
+1.400
+
+Prom. 2010-2019
+5,5
+
+-40
+4
+feb-21
+feb-05
+feb-07
+Fuente: BCRA
+
+feb-09
+
+feb-11
+
+feb-13
+
+feb-15
+
+feb-17
+
+1.200
+
+feb-19
+
+1.000
+feb-21
+
+Los depósitos a plazo denominados en UVA siguieron mostrando un gran dinamismo, aunque su participación en el total es acotada (representan el 3,4% del total). El saldo a fin de febrero alcanzó a $86.630 millones,
+lo que implicó un aumento de 27,9% ($18.890 millones) respecto al cierre de enero. Dentro de estas imposiciones, las colocaciones tradicionales representan alrededor del 75% del total y el resto corresponde a los
+depósitos con opción de cancelación anticipada. Si bien ambos segmentos mostraron una tendencia al alza,
+esta resultó más marcada en el caso de las colocaciones tradicionales, las cuales alcanzaron un nuevo máximo (ver Gráfico 2.5).
+Gráfico 2.5 | Depósitos a plazo denominados en UVA
+miles de
+millones $
+
+70
+
+Plazo Fijo UVA Traditional
+Inversiones con opción de cancelación anticipada UVA (eje der.)
+
+65
+
+miles de
+millones $
+
+35
+30
+
+60
+
+25
+
+55
+20
+50
+15
+45
+10
+
+40
+
+5
+
+35
+30
+29-feb
+30-abr
+Fuente: BCRA
+
+0
+30-jun
+
+31-ago
+
+31-oct
+
+31-dic
+
+En el segmento en dólares, los depósitos del sector privado se mantuvieron estables, finalizando el mes con
+un saldo de US$15.664 millones.
+Por último, la Base Monetaria registró una disminución de 0,2% ($4.932 millones), manteniendo su saldo
+promedio mensual prácticamente en el mismo nivel del mes previo.
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 4
+
+3. Préstamos al sector privado
+Los préstamos en pesos al sector privado, en términos nominales y ajustado por estacionalidad, exhibieron
+en febrero un crecimiento mensual de 2,6%, que sería equivalente a una contracción de 1% en términos
+reales. Así, la tasa de crecimiento interanual se habría mantenido relativamente estable, ubicándose en 7,4%
+a precios constantes (ver Gráfico 3.1). La moderación en el crecimiento de los préstamos ocurre en un contexto de paulatina recuperación de la activida económica, que ha dado lugar a una menor demanda de las
+líneas de créditos creadas durante la emergencia sanitaria, permitiéndole al BCRA focalizar los esfuerzos de
+asistencia crediticia a los sectores más rezagados. Esto se reflejó en la menor incidencia que tuvieron las
+financiaciones instrumentadas mediante documentos en el crecimiento total del financiamiento en pesos a
+partir del segundo semestre de 2020 (ver Gráfico 3.2).
+Gráfico 3.1 | Préstamos en Pesos al Sector Privado
+
+Gráfico 3.2 | Préstamos en Pesos al Sector Privado
+
+(real sin estacionalidad; variación del saldo promedio mensual)
+
+6
+
+(real sin estacionalidad; contribución al crecimiento mensual)
+%; p.p.
+
+%
+
+% 60
+
+5
+
+50
+
+4
+
+40
+
+3
+
+30
+
+2
+
+20
+
+1
+
+10
+
+0
+
+0
+
+-1
+
+-10
+
+-2
+
+-20
+
+-3
+
+-30
+-40
+
+-4
+-5
+
+6
+4
+2
+0
+-2
+-4
+
+Documentos
+Adelantos
+Resto
+Total (var. mens.)
+
+-50
+
+Var. mensual
+Var. i.a. (eje der.)
+
+-6
+
+8
+
+-60
+
+-6
+
+-70
+
+-7
+
+-80
+
+-8
+feb-18
+Fuente: BCRA
+
+ago-18
+
+feb-19
+
+ago-19
+
+feb-20
+
+ago-20
+
+feb-21
+
+-8
+feb-19
+may-19
+Fuente: BCRA
+
+ago-19
+
+nov-19
+
+feb-20
+
+may-20
+
+ago-20
+
+Personales
+Tarjetas
+Prendarios
+
+nov-20
+
+feb-21
+
+Las líneas con destino comercial registraron una expansión mensual de 0,5% real sin estacionalidad (4,1% a
+precios corrientes) acumulando en los últimos doce meses un aumento de 37,3% (ver Gráfico 3.3). Al interior
+de este tipo de financiaciones, el total de documentos exhibió una suba promedio mensual de 4,9% s.e, lo
+que sería equivalente a una expansión de 1,2% en términos reales. Por su parte, los adelantos en cuenta
+corriente moderaron su ritmo de crecimiento, registrando un aumento promedio mensual de 2,5% (-1% a
+precios constantes).
+Desde su implementación, la Línea de Financiamiento para la Inversión Productiva (LFIP) viene siendo el
+vehículo utilizado para canalizar el crédito comercial a las MiPyMEs. A fines de febrero, se llevan otorgados
+préstamos por aproximadamente $311.393 millones, un 29% más respecto a igual período de enero. En
+cuanto a los destinos de estos fondos, alrededor del 84% del total desembolsado corresponde a la financiación de capital de trabajo y el resto a la línea que financia proyectos de inversión (ver Gráfico 3.4). El número
+de empresas que accedieron a estas líneas ascendió a 84.390, representando un 21% más respecto al mes
+previo.
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 5
+
+Gráfico 3.3 | Comerciales en Pesos Real Sin Estacionalidad
+
+Gráfico 3.4 | Financiaciones Línea Inversión Productiva
+(montos desembolsados; acum. a Feb-21)
+
+%
+
+%
+
+miles de
+millones de $
+350
+
+20
+
+311,4
+
+90
+Total
+
+300
+
+15
+
+Var. Mensual
+
+65
+250
+
+Var. i.a. (eje der.)
+10
+
+40
+
+5
+
+15
+
+0
+
+-10
+
+-5
+
+-10
+feb-18
+Fuente: BCRA
+
+ago-18
+
+feb-19
+
+Proyectos de inversión (tasa 30% n.a.)
+
+ago-19
+
+feb-20
+
+ago-20
+
+feb-21
+
+200
+150
+100
+50,4
+
+-35
+
+50
+
+-60
+
+0
+nov-20
+
+dic-20
+
+ene-21
+
+feb-21
+
+Fuente: BCRA
+
+Paralelamente, continuaron otorgándose las líneas de financiamiento a tasas subsidiadas que habían sido
+incluidas dentro del “Programa de Asistencia de Emergencia al Trabajo y la Producción” (ATP). A fines de
+febrero acumulan desembolsos por un total de $14.235 millones, alcanzando a más de 600.000 trabajadores. En la última versión de la línea se estableció que las mismas estuvieran destinadas al pago de sueldos
+para empresas de hasta 800 empleados, cuya facturación hubiera presentado un crecimiento interanual de
+entre 0% y 35% en términos nominales (es decir una contracción en términos reales) y también para aquellas
+empresas que prestaran actividades no críticas, cuya facturación nominal interanual hubiera sido negativa,
+independientemente de la cantidad de empleados3.
+Cabe destacar que el BCRA, en coordinación con otros organismos del Estado, puso en funcionamiento el
+Sistema de Circulación Abierta (SCA) de la Factura de Crédito Electrónica (FCE), que permitirá que las
+MiPyMEs puedan endosar, ceder y descontar este tipo de documentos desde una cuenta bancaria4. El
+sistema entrará en vigencia a partir del 1 de abril y tendrá una operatoria similar a la del Cheque Electrónico
+(ECHEQ). Esto permitirá que las MiPyMEs proveedoras de Grandes Empresas puedan acceder a una mayor
+cantidad de fuentes de financiamiento anticipado así como también mejorará la certeza de cobro, ya que la
+falta de pago al vencimiento de las facturas se verá reflejada en la Central de Deudores del Banco Central.
+En lo que se refiere a los préstamos vinculados al consumo, las financiaciones con tarjetas de crédito se
+mantuvieron estables respecto a enero. En términos reales, registraron una contracción equivalente al 2,9%
+mensual, con un crecimiento de 10,3% respecto a igual período del año previo (ver Gráfico 3.5). En tanto, los
+préstamos personales presentaron un incremento nominal de 2,3% s.e, aunque a precios constantes conllevaría una caída de 1,2%.
+Entre las líneas con garantía real, los préstamos prendarios continúan destacándose como la línea más dinámica. De esta manera, durante febrero registraron una expansión mensual de 1,7% en términos reales y
+sin estacionalidad, acumulando 8 meses consecutivos de variación positiva. Cabe destacar que la suba interanual real retornó a terreno positivo después de más de 2 años de caídas, mostrando un alza de 4,7% i.a.
+
+3 La tasa de interés para sectores no críticos con contracción nominal de la facturación es de 27% n.a., mientras que para el resto es
+de 33% n.a.
+4
+Comunicación “A” 7219.
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 6
+
+(ver Gráfico 3.6). Por otro lado, el saldo de los préstamos hipotecarios en términos nominales continuó en
+valores similares a los de fines de 2018.
+Gráfico 3.5 | Tarjetas de Crédito Real sin Estacionalidad
+%
+
+Gráfico 3.6 | Prendarios en Pesos Real sin Estacionalidad
+%
+80
+
+8
+Var. Mensual
+
+%
+%
+
+6
+Var. Mensual
+
+60
+
+60
+
+4
+
+4
+
+40
+
+2
+
+20
+
+2
+
+20
+
+0
+
+0
+
+0
+
+0
+
+-2
+
+-20
+
+-2
+
+-20
+
+-4
+
+-40
+
+-4
+
+-40
+
+-6
+
+-60
+
+-6
+
+-60
+
+-8
+
+-80
+
+-8
+
+-80
+
+6
+
+Var. i.a. (eje der.)
+
+feb-18
+Fuente: BCRA
+
+ago-18
+
+feb-19
+
+ago-19
+
+feb-20
+
+ago-20
+
+feb-21
+
+40
+
+Var. i.a. (eje der.)
+
+-10
+
+-100
+
+feb-18
+ago-18
+Fuente: BCRA
+
+feb-19
+
+ago-19
+
+feb-20
+
+ago-20
+
+feb-21
+
+Finalmente, los préstamos en moneda extranjera al sector privado registraron una caída promedio mensual
+de 1,8% (US$ 95 millones), acumulando una contracción de 48,1% en los últimos doce meses. Esta contracción de los préstamos en dólares respondió casi en su totalidad a lo sucedido con los otorgados mediante
+documentos a sola firma.
+
+4. Liquidez de las entidades financieras
+En febrero, la liquidez bancaria amplia en moneda local5 promedió 61,7% de los depósitos, en línea con el
+valor de los meses anteriores. De este modo, continúa ubicándose en niveles históricamente elevados. (ver
+gráfico 4.1).
+En cuanto a los componentes de la liquidez bancaria, dentro de los pasivos remunerados, la liquidez se volcó
+a favor de las LELIQ en detrimento de los pases pasivos, que experimentaron una disminución de 1,3 p.p. en
+término de los depósitos. Por su parte, las cuentas corrientes de las entidades financieras en el Banco Central
+volvieron a ganar participación (en este caso por 0,2 p.p. de los depósitos), mientras que el efectivo en bancos como porcentaje de los depósitos se mantuvo en el mismo nivel que el mes previo.
+La liquidez bancaria en moneda extranjera continuó con su tendencia alcista al promediar 80,4% de los depósitos en febrero. Este mes el incremento se explicó por las cuentas corrientas en el Banco Central, mientras que el efectivo en bancos registró una ligera caída (ver gráfico 4.2).
+
+5 Incluye las cuentas corrientes en el BCRA, el efectivo en bancos, los saldos de pases concertados con el BCRA, las tenencias de LELIQ
+y los bonos elegibles para integrar encajes.
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 7
+
+Gráfico 4.1 | Liquidez en pesos de las entidades financieras Gráfico 4.2 | Liquidez en dólares de las entidades financieras
+% de los
+depósitos
+
+70
+60
+50
+
+Pases Netos
+CC BCRA $
+Liquidez
+
+64,0
+
+64,8
+
+3,5
+3,5
+
+3,7
+
+19,1
+
+18,9
+
+3,7
+
+63,9
+
+Leliq - Resto
+BOTES para Integración
+
+63,9
+
+64,5
+
+4,4
+
+4,0
+
+3,7
+
+3,8
+
+3,6
+
+3,4
+
+3,6
+
+3,6
+
+4,0
+
+19,4
+
+16,2
+
+12,6
+
+12,6
+
+12,0
+
+3,4
+3,8
+11,3
+
+62,3
+3,5
+3,7
+10,7
+
+61,2
+
+62,1
+
+62,0
+
+61,7
+
+3,8
+
+4,1
+
+3,9
+
+3,9
+
+3,9
+
+4,0
+
+3,9
+
+3,8
+
+11,0
+
+10,3
+
+11,2
+
+11,4
+
+8,6
+
+9,1
+
+9,7
+
+6,1
+
+10,2
+
+9,7
+
+9,5
+
+10,3
+
+10,4
+
+5,5
+
+21,0
+
+25,0
+
+23,5
+
+24,1
+
+22,9
+
+19,2
+
+17,6
+
+17,1
+
+17,4
+
+70
+
+63,4
+
+65,2
+
+67,7
+
+70,0
+
+69,9
+
+56,3
+
+55,0
+
+13,6
+
+14,9
+
+71,6
+
+74,3
+
+Liquidez USD
+
+76,3
+
+77,2
+
+77,4
+
+65,9
+
+64,6
+
+11,3
+
+12,7
+
+77,8
+
+79,4
+
+80,4
+
+59,5
+
+62,0
+
+19,9
+
+18,4
+
+60
+
+40
+
+48,4
+
+49,8
+
+14,9
+
+15,4
+
+50,2
+
+53,9
+
+56,9
+
+61,2
+
+17,6
+
+17,5
+
+15,1
+
+61,0
+
+30
+20
+
+32,2
+
+10
+8,2
+
+CC BCRA USD
+
+17,6
+
+22,9
+31,8
+
+Efectivo en Bancos USD
+
+80
+63,7
+
+30
+20
+
+% de los
+depósitos
+
+50
+8,0
+
+5,9
+
+64,9
+
+3,5
+
+40
+5,6
+
+65,1
+
+Leliq - Exigencia Encajes
+Efectivo en Bancos $
+
+13,1
+
+11,6
+
+13,0
+
+12,1
+
+12,5
+
+14,9
+
+14,4
+
+16,9
+
+16,0
+
+14,7
+
+10
+
+17,4
+
+16,8
+
+0
+
+0
+feb-20
+
+abr-20
+
+jun-20
+
+ago-20
+
+Fuente: BCRA
+
+oct-20
+
+dic-20
+
+feb-21
+
+feb-20
+Fuente: BCRA
+
+abr-20
+
+jun-20
+
+ago-20
+
+oct-20
+
+dic-20
+
+feb-21
+
+5. Tasas de interés6
+Las tasas de interés del mercado monetario se mantuvieron relativamente estables en febrero. Las pasivas
+cotinuaron ubicándose en torno a las tasas de interés mínimas garantizadas. Así, por ejemplo, la TM20 de
+bancos privados promedió 34%, mientras que la tasa de interés pagada por las imposiciones de personas
+humanas por hasta $100.000 se ubicó, en promedio, en 36,6% (ver Gráfico 5.1).
+Las tasas de interés del mercado interbancario presentaron variaciones acotadas y se ubicaron, en promedio, en niveles levemente superiores a los de enero para el caso de la tasa del call a 1 día (que promedió
+30,4%) y ligeramente inferiores para la de repo entre terceros (que se ubicó en 32,1% en promedio).
+Por su parte, las tasas de interés activas se mantuvieron sin cambios significativos, aunque tuvieron un comportamiento heterogéneo. Por un lado, la tasa de interés cobrada por los adelantos registró una ligera suba,
+al igual que la correspondiente a los documentos a sola firma, ubicándose, en promedio, en 39,9% y 35,1%,
+respectivamente. Por el contrario, la tasa de interés aplicada al descuento de documentos presentó una leve
+tendencia a la baja a lo largo del mes promediando 31,5% n.a., lo que implicó una caída de 1,5 p.p. respecto
+al mes previo (ver Gráfico 5.2). Las tasas de interés de financiaciones instrumentadas mediante documentos
+continuaron reflejaron la incidencia de los créditos otorgados en el marco de la LFIP, que contempla una
+tasa de interés máxima de 30% para el financiamiento de inversión de capital y de 35% para capital de trabajo. Por último, la tasa de interés cobrada por los préstamos personales registró una ligera caída hacia el
+final del mes, situándose en promedio en 55,9%.
+
+6 Todas las tasas de interés están expresadas en términos nominales anuales, salvo indicación contraria.
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 8
+
+Gráfico 5.1 | Tasas de interés de los instrumentos de política,
+pasivas e interbancarias
+
+Gráfico 5.2 | Tasas de interés activas
+TNA; %
+80
+
+LELIQ
+Pases Pasivos BCRA 1 día
+Pases Pasivos BCRA 7 dias
+PF de Personas Físicas hasta $100 mil (hasta 35 días)
+TM20 Bcos. Priv
+BADLAR Bcos. Privados
+CALL a 1 día
+Pases entre terceros 1 día
+
+TNA; %
+80
+70
+60
+
+Documentos descontados
+Personales
+
+70
+
+Documentos a Sola Firma
+Total Adelantos
+
+60
+
+50
+50
+
+40
+30
+
+40
+
+20
+30
+10
+0
+feb-20
+
+abr-20
+
+jun-20
+
+ago-20
+
+oct-20
+
+dic-20
+
+20
+feb-20
+
+feb-21
+
+abr-20
+
+jun-20
+
+ago-20
+
+oct-20
+
+dic-20
+
+feb-21
+
+Fuente: BCRA
+
+Fuente BCRA
+
+6. Reservas internacionales
+El saldo de Reservas Internacionales finalizó el mes en US$39.518 millones, manteniéndose prácticamente
+sin cambios respecto al cierre de enero (ver Gráfico 6.1). Entre los factores de expansión de las Reservas, se
+destacaron las compras netas de divisas al sector privado (US$633 millones) y el aumento de la cuenta
+corriente de las entidades financieras en el BCRA ($400 millones). Ello fue contrarrestado, fundamentalmente, por la disminución asociada a los pagos netos a organismos internacionales y al efecto por la valuación de tipo de cambio.
+El tipo de cambio nominal peso/dólar estadounidense se incrementó 2,9% entre fin de enero y fin de febrero,
+concluyendo el mes en un valor de 89,83. Por su parte, el tipo de cambio real multilateral (TCRM) registró una
+ligera apreciación, cerrando el mes en un valor de 121,4. De este modo, continúa en un nivel competitivo, ubicándose en torno a 5% por encima del promedio histórico (ver Gráfico 6.2).
+
+Gráfico 6.1 | Reservas internacionales
+
+Gráfico 6.2 | Índice de tipo de cambio real multilateral
+
+(saldos diarios)
+miles de
+millones de u$s
+
+$/U$S al 25-Feb-21
+
+90
+
+110
+ITCRM
+
+80
+
+105
+
+ITCRM Promedio histórico
+
+70
+100
+60
+95
+
+50
+40
+
+90
+
+30
+85
+20
+80
+
+10
+0
+ene-03
+
+ene-05
+
+Fuente: BCRA
+
+ene-07
+
+ene-09
+
+ene-11
+
+ene-13
+
+ene-15
+
+ene-17
+
+ene-19
+
+ene-21
+
+75
+feb-19
+jun-19
+Fuente: BCRA
+
+oct-19
+
+feb-20
+
+jun-20
+
+oct-20
+
+feb-21
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 9
+
+7. Indicadores Monetarios y Financieros
+Cifras en millones, expresadas en la moneda de origen.
+Variaciones porcentuales
+promedio
+
+Promedios mensuales
+Principales variables monetarias y del sistema financiero
+feb-21
+
+ene-21
+
+dic-20
+
+feb-20
+
+Mensual
+
+Ultimos 12
+meses
+
+Base monetaria
+Circulación monetaria
+Billetes y Monedas en poder del público
+Billetes y Monedas en entidades financieras
+Cheques Cancelatorios
+Cuenta corriente en el BCRA
+
+2.576.590
+1.836.512
+1.582.918
+253.594
+0,4
+740.078
+
+2.581.522
+1.864.005
+1.613.169
+250.836
+0,3
+717.517
+
+2.425.025
+1.792.980
+1.542.542
+250.437
+0,3
+632.045
+
+1.860.024
+1.141.869
+1.009.775
+132.093
+0,3
+718.156
+
+-0,2%
+-1,5%
+-1,9%
+1,1%
+15,2%
+3,1%
+
+38,5%
+60,8%
+56,8%
+92,0%
+59,4%
+3,1%
+
+Stock de Pases del BCRA
+Pasivos
+Activos
+
+955.558
+0
+
+1.025.416
+0
+
+1.040.553
+0
+
+20.051
+0
+
+-6,8%
+0,0%
+
+4665,7%
+0,0%
+
+Stock de LELIQ (en valor nominal)
+
+1.810.157
+
+1.721.922
+
+1.653.328
+
+1.404.754
+
+5,1%
+
+28,9%
+
+Reservas internacionales del BCRA
+
+39.377
+
+39.613
+
+38.900
+
+44.731
+
+-0,6%
+
+-12,0%
+
+Depósitos del sector privado y del sector público en pesos (1)
+Depósitos del sector privado
+
+6.455.156
+
+6.321.042
+
+6.066.626
+
+3.707.709
+
+2,1%
+
+74,1%
+
+Cuenta corriente (2)
+Caja de ahorro
+Plazo fijo no ajustable por CER / UVA
+Plazo fijo ajustable por CER / UVA
+Otros depósitos (3)
+
+5.214.452
+1.235.575
+1.350.747
+2.460.800
+59.207
+108.124
+
+5.063.074
+1.217.068
+1.358.740
+2.332.774
+48.678
+105.814
+
+4.874.839
+1.223.914
+1.342.120
+2.161.654
+41.598
+105.552
+
+3.039.678
+698.173
+806.507
+1.401.185
+51.328
+82.485
+
+3,0%
+1,5%
+-0,6%
+5,5%
+21,6%
+2,2%
+
+71,5%
+77,0%
+67,5%
+75,6%
+15,3%
+31,1%
+
+Depósitos del sector público
+
+1.240.704
+
+1.257.968
+
+1.191.787
+
+668.031
+
+-1,4%
+
+85,7%
+
+Depósitos del sector privado y del sector público en dólares (1)
+
+18.398
+
+18.446
+
+17.776
+
+21.148
+
+-0,3%
+
+-13,0%
+
+Préstamos al sector privado y al sector público en pesos (1)
+
+2.867.906
+
+2.829.966
+
+2.752.898
+
+1.904.999
+
+1,3%
+
+50,5%
+
+2.822.891
+305.824
+648.748
+219.653
+113.167
+463.753
+892.041
+179.705
+
+2.783.255
+293.405
+647.352
+217.060
+108.477
+450.360
+891.213
+175.387
+
+2.706.015
+279.641
+644.466
+214.682
+102.657
+443.190
+847.341
+174.038
+
+1.838.430
+218.602
+289.828
+213.997
+75.746
+403.818
+565.067
+71.372
+
+1,4%
+4,2%
+0,2%
+1,2%
+4,3%
+3,0%
+0,1%
+2,5%
+
+53,5%
+39,9%
+123,8%
+2,6%
+49,4%
+14,8%
+57,9%
+151,8%
+
+45.016
+
+46.711
+
+46.883
+
+66.570
+
+-3,6%
+
+-32,4%
+
+5.183
+
+5.273
+
+5.463
+
+9.851
+
+-1,7%
+
+-47,4%
+
+M1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos)
+
+3.267.278
+
+3.314.354
+
+3.237.621
+
+1.928.035
+
+-1,4%
+
+69,5%
+
+M2 (M1 + caja de ahorro en pesos)
+
+4.679.162
+
+4.753.498
+
+4.627.855
+
+2.803.848
+
+-1,6%
+
+66,9%
+
+8.038.074
+
+7.934.211
+
+7.609.168
+
+4.717.485
+
+1,3%
+
+70,4%
+
+9.081.251
+
+6.016.935
+
+1,6%
+
+60,8%
+
+Préstamos al sector privado
+Adelantos
+Documentos
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+Otros
+Préstamos al sector público
+Préstamos al sector privado y al sector público en dólares
+
+(1)
+
+Agregados monetarios totales (1)
+
+M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales en
+pesos)
+
+9.673.295
+
+9.520.454
+
+Agregados monetarios privados
+M1 ((Billetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte. priv. en
+pesos)
+M2 (M1 + caja de ahorro privada en pesos)
+
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+2.818.493
+
+2.830.237
+
+2.766.456
+
+1.707.949
+
+-0,4%
+
+65,0%
+
+4.169.239
+
+4.188.977
+
+4.108.576
+
+2.514.456
+
+-0,5%
+
+65,8%
+
+M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+priv. en pesos)
+
+6.797.370
+
+6.676.243
+
+6.417.381
+
+4.049.453
+
+1,8%
+
+67,9%
+
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+8.188.877
+
+8.030.674
+
+7.669.267
+
+5.193.741
+
+2,0%
+
+57,7%
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 10
+
+Variaciones promedio
+Factores de variación
+
+Mensual
+
+Trimestral
+
+Acumulado 2021
+
+Ultimos 12 meses
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Base monetaria
+Compra de divisas al sector privado y otros
+Compra de divisas al Tesoro Nacional
+Adelantos Transitorios y Transferencia de Utilidades
+Otras operaciones de sector público
+Esterilización (Pases y LELIQ)
+Otros
+
+-4.932
+26.571
+-32.500
+0
+-30.512
+63.974
+-32.465
+
+-0,2%
+1,0%
+-1,3%
+0,0%
+-1,2%
+2,5%
+-1,3%
+
+238.864
+80.541
+-64.553
+363.982
+-24.593
+-28.813
+-87.701
+
+10,2%
+3,4%
+-2,8%
+15,6%
+-1,1%
+-1,2%
+-3,8%
+
+151.565
+82.860
+-40.646
+72.087
+7.485
+96.234
+-66.455
+
+6,3%
+3,4%
+-1,7%
+3,0%
+0,3%
+4,0%
+-2,7%
+
+716.566
+-296.397
+-191.720
+1.962.322
+-77.881
+-562.683
+-117.075
+
+38,5%
+-15,9%
+-10,3%
+105,5%
+-4,2%
+-30,3%
+-6,3%
+
+Reservas Internacionales del BCRA
+Intervención en el mercado cambiario
+Pago a organismos internacionales
+Otras operaciones del sector público
+Efectivo mínimo
+Resto (incl. valuación tipo de cambio)
+
+-235
+303
+-380
+-245
+444
+-357
+
+-0,6%
+0,8%
+-1,0%
+-0,6%
+1,1%
+-0,9%
+
+213
+938
+-585
+-143
+403
+-399
+
+0,5%
+2,4%
+-1,5%
+-0,4%
+1,0%
+-1,0%
+
+478
+973
+-443
+-92
+561
+-522
+
+1,2%
+2,5%
+-1,1%
+-0,2%
+1,4%
+-1,3%
+
+-5.354
+-4.148
+-2.541
+126
+1.216
+-7
+
+-12,0%
+-9,3%
+-5,7%
+0,3%
+2,7%
+0,0%
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. Cifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de BODEN contabilizado.
+4 El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+Fuentes: Contabilidad del Banco Central de la República Argentina y Régimen Informativo SISCEN.
+
+Requerimiento e Integración de Efectivo Mínimo
+feb-21
+
+ene-21
+
+dic-20
+
+% de depósitos totales en pesos
+
+Moneda Nacional
+Exigencia
+
+25,2
+
+24,2
+
+23,2
+
+Integración en cuentas corrientes
+
+11,4
+
+11,2
+
+10,3
+
+Integración Leliq
+
+22,8
+
+22,6
+
+23,1
+
+Integración BOTE
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizado para el cálculo de la exigencia (1)
+Hasta 29 días
+
+3,8
+
+3,9
+
+4,0
+
+77,1
+
+77,1
+
+77,1
+
+30 a 59 días
+
+17,0
+
+17,0
+
+17,0
+
+60 a 89 días
+
+3,0
+
+3,0
+
+3,0
+
+90 a 179 días
+
+1,9
+
+1,9
+
+1,9
+
+más de 180 días
+
+1,1
+
+1,1
+
+1,1
+
+Moneda Extranjera
+
+%
+
+% de depósitos totales en moneda extranjera
+
+Exigencia
+
+24,0
+
+24,0
+
+24,0
+
+Integración (incluye defecto de aplicación de recursos)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizada para el cálculo de la exigencia (1)
+Hasta 29 días
+
+61,7
+
+59,5
+
+61,0
+
+63,5
+
+63,5
+
+63,5
+
+30 a 59 días
+
+20,1
+
+20,1
+
+20,1
+
+60 a 89 días
+
+7,9
+
+7,9
+
+7,9
+
+90 a 179 días
+
+5,9
+
+5,9
+
+5,9
+
+180 a 365 días
+
+2,6
+
+2,6
+
+2,6
+
+más de 365 días
+
+0,1
+
+0,1
+
+0,1
+
+%
+
+(1) Excluye depósitos a plazo fijo judiciales.
+* Los datos son provisorios.
+Fuente: BCRA
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 11
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés de Referencia
+
+feb-21
+
+ene-21
+
+dic-20
+
+feb-20
+
+Tasas de pases BCRA
+Pasivos 1 día
+Pasivos 7 días
+
+32,00
+36,50
+
+32,00
+36,50
+
+32,00
+36,50
+
+22,72
+s/o
+
+Tasas de pases entre terceros rueda REPO
+1 día
+
+32,12
+
+32,78
+
+33,19
+
+36,73
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+
+4.583
+
+5.360
+
+5.717
+
+18.445
+
+Tasa LELIQ
+
+38,00
+
+38,00
+
+38,00
+
+45,44
+
+feb-21
+
+ene-21
+
+dic-20
+
+feb-20
+
+88,68
+90,89
+
+85,97
+88,36
+
+82,64
+85,07
+
+61,35
+61,13
+
+Dólar Futuro
+NDF 1 mes
+ROFEX 1 mes
+Monto operado (total de plazos, millones de pesos)
+
+91,72
+91,36
+47.661
+
+89,86
+89,28
+46.570
+
+86,95
+86,12
+55.502
+
+63,91
+63,61
+22.362
+
+Real (Pesos x Real)
+
+16,38
+
+16,06
+
+16,05
+
+14,13
+
+Euro (Pesos x Euro)
+
+107,22
+
+104,63
+
+100,57
+
+66,93
+
+feb-21
+
+ene-21
+
+dic-20
+
+feb-20
+
+MERVAL
+Indice
+
+50.528
+
+50.290
+
+52.763
+
+39.096
+
+Bonos del Gobierno (en paridad)
+BONAR 2035 (Ley Local)
+GLOBAL 2035 (Ley Ext.)
+BONCER 2026
+
+33,3
+34,7
+85,0
+
+34,6
+36,1
+79,5
+
+36,0
+37,0
+76,3
+
+-
+
+Riesgo País (puntos básicos)
+EMBI+ Argentina
+EMBI+ Latinoamérica
+
+1.470
+454
+
+1.424
+447
+
+1.388
+435
+
+2.012
+420
+
+Mercado Cambiario
+Dólar Spot
+
+Mayorista
+Minorista
+
+Mercado de Capitales
+
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 12
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés Pasivas
+
+feb-21
+
+ene-21
+
+dic-20
+
+feb-20
+
+Call en pesos (a 15 días)
+Tasa
+Monto operado
+
+30,45
+8.997
+
+30,21
+9.133
+
+29,59
+12.902
+
+34,81
+9.590
+
+Plazo Fijo
+En pesos
+30-44 días
+60 días o más
+TM20 Total (más de $20 millones, 30-35 días)
+TM20 Bancos Privados (más de $20 millones, 30-35 días)
+BADLAR Total (más de $1 millón, 30-35 días)
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+33,51
+34,06
+33,09
+33,90
+33,14
+34,06
+
+33,57
+34,19
+33,31
+34,13
+33,27
+34,15
+
+33,41
+33,76
+33,36
+34,20
+33,30
+34,21
+
+32,25
+32,83
+33,05
+34,28
+32,36
+33,52
+
+0,39
+0,65
+0,43
+0,38
+
+0,43
+0,61
+0,49
+0,46
+
+0,42
+0,60
+0,50
+0,39
+
+1,19
+1,64
+1,35
+1,23
+
+feb-21
+
+ene-21
+
+dic-20
+
+feb-20
+
+Cauciones en pesos
+Tasa de interés bruta a 30 días
+Monto operado (total de plazos)
+
+34,29
+68.638
+
+34,84
+65.262
+
+33,78
+66.396
+
+35,21
+41.987
+
+Préstamos al sector privado en pesos (1)
+Adelantos en cuenta corriente
+Documentos a sola firma
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+
+40,95
+35,09
+30,26
+28,50
+55,94
+42,55
+
+40,47
+34,68
+29,23
+27,72
+56,39
+42,36
+
+39,66
+35,13
+32,29
+32,29
+55,39
+41,93
+
+53,11
+41,60
+38,34
+24,17
+63,99
+73,40
+
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones
+
+34,89
+
+34,67
+
+33,22
+
+43,05
+
+Tasas de Interés Internacionales
+
+feb-21
+
+ene-21
+
+dic-20
+
+feb-20
+
+LIBOR
+1 mes
+6 meses
+
+0,11
+0,21
+
+0,13
+0,24
+
+0,15
+0,26
+
+1,64
+1,69
+
+US Treasury Bond
+2 años
+10 años
+
+0,12
+1,24
+
+0,13
+1,07
+
+0,13
+0,93
+
+1,35
+1,53
+
+FED Funds Rate
+
+0,25
+
+0,25
+
+0,25
+
+1,75
+
+SELIC (a 1 año)
+
+2,00
+
+2,00
+
+2,00
+
+4,28
+
+En dólares
+30-44 días
+60 días o más
+BADLAR Total (más de US$1 millón, 30-35 días)
+BADLAR Bancos privados (más de US$1 millón, 30-35 días)
+Tasas de Interés Activas
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden al
+requerimiento informativo diario SISCEN 18.
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 13
+
+8. Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35
+días de plazo.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en el
+BCRA.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEG: Derechos Especiales de Giro.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+FCI: Fondo Común de Inversión.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+LELIQ: Letras de Liquidez del BCRA.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos y
+los depósitos a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios en
+pesos y el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques
+cancelatorios y el total de depósitos en pesos y en moneda extranjera del sector público y privado no
+financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+n.a.: nominal anual
+e.a.: efectiva anual
+NDF: Non deliverable forward.
+NOCOM: Notas de Compensación de efectivo.
+ON: Obligación Negociable.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+s.e.: sin estacionalidad
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+TIR: Tasa Interna de Retorno.
+TM20: Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35
+días de plazo.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo
+
+Informe Monetario Mensual | Febrero de 2021 | BCRA | 14
+
+

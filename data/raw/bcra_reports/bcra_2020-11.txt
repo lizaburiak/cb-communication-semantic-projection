@@ -1,0 +1,2588 @@
+Contenidos
+
+Pág. 2
+
+|
+
+1. Síntesis
+
+Pág. 3
+
+|
+
+2. Agregados monetarios
+
+Pág. 5
+
+|
+
+3. Préstamos al sector privado
+
+Pág. 7
+
+|
+
+4. Liquidez de las entidades financieras
+
+Pág. 8
+
+|
+
+5. Tasas de interés
+
+Pág. 9
+
+|
+
+6. Reservas internacionales
+
+Pág. 11 |
+
+7. Indicadores Monetarios y Financieros
+
+Pág. 15 |
+
+Glosario
+
+El cierre estadístico de este informe fue el 9 de noviembre de 2020. Todas las cifras son provisorias y están sujetas a revisión.
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA.
+Sobre el uso del lenguaje inclusivo en esta publicación
+El uso de un lenguaje que no discrimine y que permita visibilizar todas las identidades de género es un compromiso institucional del Banco Central de la República Argentina. A su vez quienes hemos realizado esta publicación reconocemos la
+influencia del lenguaje sobre las ideas, los sentimientos, los modos de pensar y los esquemas de valoración.
+En este documento se ha procurado evitar el lenguaje sexista y binario. Sin embargo, a fin de facilitar la lectura no se incluyen recursos como “@” o “x”.
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 1
+
+Síntesis
+En noviembre, el agregado monetario amplio M3 privado, en términos reales y ajustado por estacionalidad, habría registrado una caída de 2,4%1, levemente superior a la observada en octubre.
+Mientras que los depósitos a plazo y el circulante en poder del público continuaron realizando un
+aporte negativo a su crecimiento, los depósitos a la vista contribuyeron de manera positiva, a diferencia de lo ocurrido los meses anteriores.
+La caída observada en promedio en los depósitos a plazo en pesos del sector privado en términos
+reales se debió al “arrastre estadístico” negativo que dejó octubre, ya que el saldo de estas colocaciones registró entre el 31 de octubre y el 30 de noviembre un aumento de 0,7% ($13.800 millones),
+observándose una recomposición en el saldo de los depósitos de más de $20 millones.
+En el marco del proceso de armonización progresiva de las tasas de interés de los instrumentos
+de política monetaria que está llevando adelante el BCRA, la autoridad monetaria decidió elevar,
+con vigencia desde el 13 de noviembre, la tasa de interés con la que remunera los pases pasivos a
+7 días en 2 p.p., llevándola a 36,5% (43,87 % e.a.). A su vez, incrementó la de pases pasivos a 1 día
+en 1 p.p. hasta 32% (37,69 % e.a.). Complementariamente, subió en 2 p.p. la tasa de interés de las
+LELIQ, que volvió a ubicarse en 38% (45,44% e.a.), revirtiendo, de esta forma, las bajas de octubre.
+Paralelamente, procurando sostener rendimientos positivos en términos reales, el BCRA elevó la
+tasa de interés mínima garantizada de los depósitos a plazo fijo en pesos. Así, la correspondiente
+a los depósitos de personas humanas por un monto de hasta $1 millón se incrementó a 37%
+(43,98% e.a.), mientras que la del resto de los depósitos del sector privado se elevó a 34% (39,84%
+e.a.). También se incrementó el coeficiente que determina la tasa fija de precancelación de los
+depósitos con opción de cancelación anticipada en UVA, llevándola a 30,50%.
+En términos nominales y sin estacionalidad, los préstamos en pesos al sector privado registraron una
+expansión mensual de 2,9%. Al igual que en el mes anterior, las tarjetas de crédito y las financiaciones
+instrumentadas mediante documentos explicaron la mayor parte de la suba. En términos reales, los
+préstamos al sector privado se habrían mantenido relativamente estables respecto a octubre.
+Cabe destacar que en noviembre entró en vigencia el nuevo esquema de financiamiento para la
+inversión productiva (LFIP) de MiPyMEs, que contempla una línea destinada a la financiación de
+inversión de capital, con una tasa de interés máxima de 30% n.a., así como también una línea para
+capital de trabajo a una tasa máxima de 35% n.a. A su vez, incluye una línea de crédito para clientes
+no MiPyMEs que alcanzará a Prestadoras de Servicios de Salud que brinden servicios de internación en el marco de la emergencia del COVID-19 y a otras empresas para la adquisición de maquinarias y equipos producidos por MiPyMEs a una tasa máxima de 35% n.a.
+
+1 El Indec publicará el dato de inflación de noviembre el 15 de diciembre.
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 2
+
+2. Agregados monetarios
+En noviembre, el agregado monetario amplio M3 privado2, en términos reales y ajustado por estacionalidad,
+habría registrado una caída de 2,4%3, levemente superior a la observada en octubre. Mientras que los depósitos a plazo y el circulante en poder del público continuaron realizando un aporte negativo a su crecimiento,
+los depósitos a la vista contribuyeron de manera positiva, a diferencia de lo ocurrido los meses anteriores
+(ver Gráfico 2.1).
+El saldo de depósitos a plazo en pesos del sector privado presentó, en promedio y en términos nominales,
+un descenso de 2,6%, equivalente a una caída de alrededor de 5,7% en términos reales. Esto se explicó por
+el “arrastre estadístico” negativo que dejó octubre. En efecto, entre el 31 de octubre y el 30 de noviembre
+registraron un aumento de 0,7% ($13.800 millones). Al interior de estas colocaciones, los depósitos de más
+de $20 millones volvieron a crecer desde la segunda mitad del mes, revirtiendo parte de la caída registrada
+a lo largo de octubre (ver Gráfico 2.2). Cabe recordar que, en en ese mes, se había observado una caída en
+las colocaciones a plazo del segmento mayorista, particularmente, en las inversiones con opción de cancelación anticipada, debido al comportamiento de los Fondos Comunes de Inversión de Money Market (FCI
+MM) que, por un lado, sufrieron rescates ante colocaciones dólar-linked del Gobierno Nacional y, por otro
+lado, realizaron una reestructuración de su cartera trasladando fondos a depósitos a la vista remunerados.
+En noviembre los FCI MM incrementaron su patrimonio, lo que se tradujo, en una recomposición de las inversiones a plazo con opción de cancelación anticipada.
+Gráfico 2.1 | M3 Privado. Real sin estacionalidad
+
+Gráfico 2.2 | Depósitos a plazo del sector privado
+
+(variación mensual y contribución por componente al crecimiento)
+
+(saldo diario por estrato de monto)
+miles de
+millones $
+
+%, p.p.
+
+8
+
+Plazo Fijo y Otros (p.p.)
+Depósitos a la Vista (p.p.)
+Circulante en poder del público (p.p.)
+M3 privado (variación mensual)
+
+Millares
+
+10
+
+950
+Menos de $1millón
+850
+
+6
+
+Desde $1 millón a $20 millones
+Más de $20 millones
+
+750
+
+4
+2
+
+650
+
+0
+
+550
+
+-2
+450
+
+-4
+
+-6
+nov-18
+mar-19
+Fuente: BCRA
+
+jul-19
+
+nov-19
+
+mar-20
+
+jul-20
+
+nov-20
+
+350
+01-ene 31-ene 01-mar 31-mar 30-abr 30-may 29-jun
+
+29-jul 28-ago 27-sep 27-oct 26-nov
+
+Fuente: BCRA
+
+Considerando los valores ajustados por estacionalidad y en términos reales, el total de depósitos a la vista
+registró un aumento de 1,6%, que se explicó, fundamentalmente, por el “arrastre estadístico” positivo que
+dejó octubre y resultó el más elevado desde junio. El comportamiento de los FCI MM, como fuera mencionado, también afectó la evolución de los depósitos a la vista ya que, en octubre, habían mostrado una preferencia por las colocaciones a la vista remunerada frente a los depósitos a plazo fijo. En este sentido, tras
+el fuerte incremento observado el mes pasado, los depósitos a la vista remunerada se mantuvieron relativa-
+
+2 Incluye el circulante en poder del público y depósitos en pesos del sector privado no financiero.
+3 El Indec publicará el dato de inflación de noviembre el 15 de diciembre.
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 3
+
+mente estables en noviembre (ver Gráfico 2.3). En tanto, el circulante en poder del público registró un descenso por segundo mes consecutivo (-3,5%), mostrando una sostenida tendencia a la baja. En consecuencia,
+el M2 privado recortó su ritmo de caída al registrar una disminución de 0,4% (ver Gráfico 2.4).
+Gráfico 2.3 | Depósitos a la vista del sector privado
+
+Gráfico 2.4 | M2 privado y sus componentes. Real
+
+(saldo diario)
+
+(var. del saldo promedio mensual desestacionalizado)
+
+31-Ju=1
+1,40
+
+var. % real s.e.
+
+20
+
+Depósitos a la vista remunerados
+Resto
+
+1,30
+
+16
+
+1,20
+
+12
+
+M2 privado
+Circulante
+
+Depósitos a la vista sec. privado
+
+8
+
+1,10
+
+4
+
+1,00
+0
+
+0,90
+-4
+
+0,80
+31-jul-20
+
+31-ago-20
+
+30-sep-20
+
+31-oct-20
+
+30-nov-20 -8
+nov-17
+may-18
+Fuente: BCRA
+
+Fuente: BCRA
+
+nov-18
+
+may-19
+
+nov-19
+
+may-20
+
+nov-20
+
+Por su parte, los depósitos en moneda extranjera del sector privado dejaron de caer y se mantuvieron relativamente estables a lo largo del mes en torno a los U$S14.660 millones.
+Por último, la Base Monetaria continuó presentando variaciones acotadas (ver Gráfico 2.5). En noviembre, registró un aumento de 0,8% ($18.836 millones) en promedio y a precios corrientes. Tal como fuera anunciado
+por el Ministerio de Economía, en noviembre no se solicitaron nuevas asistencias al Banco Central mediante
+Adelantos Transitorios4. Esto, sumado a la precancelación de parte de la deuda contraída con el BCRA en octubre, llevó a que el financiamiento monetario al Tesoro Nacional tuviera carácter contractivo, al igual que las
+ventas netas de divisas al sector externo. Este efecto fue contrarrestado por la expansión asociada, fundamentalmente, a la caída en el saldo promedio mensual de pases pasivos y LELIQ.
+Gráfico 2.5 | Base Monetaria y factores de variación
+(var. del saldo promedio mensual)
+
+Millares
+
+miles de
+millones de $
+
+Resto
+Sector Externo
+
+500
+
+Pases y Leliq
+
+400
+
+Adelantos Transitorios y Transf. de Utilidades
+Base Monetaria
+
+300
+200
+100
+0
+-100
+-200
+-300
+-400
+mar-20
+
+abr-20
+
+may-20
+
+jun-20
+
+jul-20
+
+ago-20
+
+sep-20
+
+oct-20
+
+nov-20
+
+Fuente: BCRA
+
+4 https://www.argentina.gob.ar/noticias/gestion-de-la-politica-fiscal-en-el-ultimo-bimestre-de-2020.
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 4
+
+3. Préstamos al sector privado
+En noviembre, los préstamos en pesos al sector privado registraron una expansión mensual de 2,9% en términos nominales y sin estacionalidad (ver Gráfico 3.1). Al igual que en el mes anterior, las tarjetas de crédito
+y las financiaciones instrumentadas mediante documentos explicaron la mayor parte de la suba (ver Gráfico
+3.2). En términos reales, los préstamos al sector privado se habrían mantenido estables respecto a octubre
+(-0,4% real). Así, el crédito en pesos acumuló desde marzo un crecimiento nominal desestacionalizado de
+34,9% (11,3% real) y de 48,9% (8,7% real) respecto a igual período del año previo.
+Gráfico 3.1 | Préstamos en Pesos al Sector Privado
+
+Gráfico 3.2 | Préstamos en Pesos al Sector Privado
+
+(sin estacionalidad; variación del saldo promedio mensual)
+
+(sin estacionalidad; contribución al crecimiento mensual)
+
+%
+
+%
+
+8
+
+80
+
+7
+
+70
+
+6
+
+60
+
+5
+
+50
+
+4
+
+40
+
+3
+
+30
+
+2
+
+20
+
+1
+
+10
+
+0
+
+0
+
+-1
+-2
+
+Fuente: BCRA
+
+may-18
+
+nov-18
+
+may-19
+
+nov-19
+
+may-20
+
+Documentos
+Adelantos
+Garantía Real
+
+6
+
+Personales
+Tarjetas
+Otros préstamos
+
+5
+4
+3
+2
+1
+
+-20
+
+Var. i.a. (eje der.)
+
+%
+
+7
+
+-10
+
+Var. mensual
+
+-3
+nov-17
+
+8
+
+-30
+nov-20
+
+0
+-1
+-2
+nov-18
+
+may-19
+
+nov-19
+
+may-20
+
+nov-20
+
+Fuente: BCRA
+
+Las líneas con destino mayormente comercial registraron una expansión de 2,1% mensual en términos nominales y sin estacionalidad, ubicándose 96,8% por encima del valor registrado en igual mes del año previo (43,8% a
+precios constantes). Al interior de estas financiaciones, el impulso continuó proviniendo, fundamentalmente, de
+los documentos descontados, que exhibieron un aumento promedio mensual de 11,6% s.e. En tanto, los documentos a sola firma y los adelantos en cuenta corriente se mantuvieron estables en el mes (ver Gráfico 3.3).
+Cabe destacar que en noviembre entró en vigencia el nuevo esquema de líneas de financiamiento para la
+inversión productiva de MiPyMEs5. A fin de mes se llevan otorgados préstamos por un total de $88.315
+millones, de los cuales alrededor de $8.000 millones corresponden a la financiación de proyectos de inversión con una tasa de interés máxima de 30% n.a (ver Gráfico 3.4). La cantidad de empresas que han accedido
+a estas líneas ascendió́ a 26.100.
+Por otra parte, los préstamos a tasa subsidiada otorgados en el marco del Programa de Asistencia de Emergencia al Trabajo y la Producción (ATP) acumularon, a fines de noviembre, desembolsos por $6.071 millones,
+alcanzando a un total de 303.337 trabajadores. Estas líneas están destinadas al pago de sueldos para empresas de hasta 800 empleados, cuya facturación haya presentado un crecimiento interanual de entre 0% y 35% y
+también para aquellas empresas que prestan actividades no críticas, cuya facturación nominal interanual haya
+sido negativa, independientemente de la cantidad de empleados6. Cabe destacar que, la vigencia del ATP establecido por el Decreto Nº 332/20 y sus modificaciones, se extendió hasta el 31 de diciembre de 20207.
+5 Ver Informe Monetario Mensual Octubre 2020. Comunicación “A” 7140.
+6 La tasa de interés para sectores no críticos con contracción nominal de la facturación es de 27% n.a., mientras que para el resto es
+de 33% n.a.
+7 Decreto 823/2020
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 5
+
+Por su parte, el BCRA dejó sin efecto la obligación de otorgar préstamos para la cobertura de salarios por
+hasta el 120% del Salario Mínimo Vital y Móvil8.
+Gráfico 3.3 | Préstamos comerciales en pesos
+al sec. priv. (saldo diario por línea de crédito)
+Miles de
+millones de $
+
+Gráfico 3.4 | Financiaciones Línea Inversión Productiva
+(montos desembolsados; acum. a Nov-20)
+Miles de
+millones de $
+300
+
+520
+Adelantos
+Documentos a sola firma
+Documentos descontados (eje der.)
+
+470
+
+452,2
+250
+
+Miles de
+millones de $
+100
+88.3
+
+90
+80
+
+420
+
+200
+
+70
+60
+
+370
+150
+134,8
+
+320
+
+100
+270
+
+50
+40
+30
+20
+
+50
+219,5
+
+220
+170
+01-mar 01-abr
+Fuente: BCRA
+
+01-may
+
+01-jun
+
+01-jul
+
+01-ago
+
+01-sep
+
+01-oct
+
+01-nov
+
+0
+01-dic
+
+10
+0
+9/11/20
+
+12/11/20
+
+15/11/20
+
+18/11/20
+
+21/11/20
+
+24/11/20
+
+27/11/20
+
+30/11/20
+
+Fuente: BCRA
+
+Los préstamos destinados al consumo continuaron creciendo, en línea con la recomposición generalizada
+en el consumo de las familias. Las financiaciones instrumentadas con tarjetas de crédito exhibieron un aumento nominal de 4,1% s.e. en el mes, explicado parcialmente por las reaperturas de comercios en la medida
+que las restricciones sanitarias se van flexibilizando en varios puntos del país (ver Gráfico 3.5). También
+incidió́ positivamente en el desempeño de las tarjetas de crédito el dinamismo presentado por las financiaciones con “Ahora 12”, en particular los primeros días de noviembre mostraron una suba del consumo asociada al evento “Cyber Monday”. Por otro lado, los préstamos personales crecieron, en términos nominales,
+1,9% s.e. en el mes. No obstante, en términos reales la variación mensual todavía se ubicaría en terreno
+negativo (ver gráfico 3.6).
+Gráfico 3.5 | Tarjetas en pesos sin estacionalidad
+%
+
+Gráfico 3.6 | Personales en pesos sin estacionalidad
+%
+
+100
+
+10
+Var. Mensual
+8
+
+80
+
+Var. i.a. (eje der.)
+
+6
+
+60
+
+4
+
+40
+
+2
+
+20
+
+0
+
+0
+
+-2
+
+-20
+
+-4
+
+-40
+
+-6
+nov-17
+
+may-18
+
+nov-18
+
+Fuente: BCRA
+
+may-19
+
+nov-19
+
+may-20
+
+-60
+nov-20
+
+%
+
+%
+
+7
+
+70
+
+Var. Mensual
+
+6
+
+Var. i.a. (eje der.)
+
+60
+
+5
+
+50
+
+4
+
+40
+
+3
+
+30
+
+2
+
+20
+
+1
+
+10
+
+0
+
+0
+
+-1
+
+-10
+
+-2
+nov-17
+
+may-18
+
+nov-18
+
+may-19
+
+nov-19
+
+may-20
+
+-20
+nov-20
+
+Fuente: BCRA
+
+En lo que se refiere a las líneas con garantía real, los préstamos prendarios presentaron en noviembre una
+suba mensual de 6,4% en términos nominales y sin estacionalidad, completando 6 meses consecutivos de
+variación positiva tanto entérminos reales como nominales (ver gráfico 3.7). El gran dinamismo que siguen
+presentando los créditos prendarios está vinculado a la recuperación de las ventas en el mercado automotor,
+8 Comunicación “A” 7157.
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 6
+
+que se reflejó en los niveles de patentamiento de noviembre (33,9% i.a.)9. Por otra parte, las préstamos hipotecarios mantuvieron un crecimiento casi nulo, tanto en términos nominales como interanuales.
+En relación a los créditos hipotecarios y prendarios en UVA, y con el fin de aliviar la carga financiera de las
+familias, el Gobierno Nacional dispuso el congelamiento del valor mensual de las cuotas en pesos hasta el
+31 de enero de 2021 respecto de la vigente al mes de marzo del actual año10. Así, tanto las deudas resultantes de los diferenciales entre las cuotas contractuales y las cuotas congeladas como las deudas por falta de
+pago o pagos fuera de plazo que pudieran generarse hasta el 31 de enero de 2021, deberán ser refinanciadas
+para su pago a la finalización de la vida del crédito (en el último caso se podrán aplicar intereses compensatorios, que no podrán exceder la tasa de interés del préstamo original).
+Gráfico 3.7 | Prendarios en pesos sin estacionalidad
+%
+8
+
+%
+80
+
+6
+
+60
+
+4
+
+40
+
+2
+
+20
+
+0
+
+0
+-20
+
+-2
+Var. Mensual
+-4
+-6
+nov-17
+
+-40
+
+Var. i.a. (eje der.)
+
+may-18
+
+nov-18
+
+may-19
+
+nov-19
+
+may-20
+
+-60
+nov-20
+
+Fuente: BCRA
+
+Finalmente, el crédito en moneda extranjera al sector privado continuó disminuyendo. La caída mensual fue
+de 3,7% (US$216 millones), acumulando una contracción de 51,3% respecto de noviembre pasado.
+
+4. Liquidez de las entidades financieras
+Durante el mes de noviembre, la liquidez bancaria amplia en moneda local11 registró un ligero descenso y se
+ubicó, en promedio, en 61,2% de los depósitos, manteniéndose en niveles históricamente elevados (ver gráfico 4.1).
+La caída se explicó principalmente por una disminución de los saldos de pasivos remunerados del Banco Central (pases pasivos y LELIQ no asociadas a integración de efectivo mínimo, que registraron caídas de 0,5 p.p. y
+1,6 p.p. respectivamente). En cambio, se produjo un incremento de las partidas vincuadas al efectivo mínimo
+de las entidades financieras (0,3 p.p. en las cuentas corrientes en el BCRA y de 0,2 p.p. en las LELIQ utilizadas
+para tal fin). Por su parte, el efectivo en bancos registró un aumento de 0,3 p.p., con una participación similar a
+9 https://siomaa.com:8082/Documents/Reports/718516e7-5920-48a7-81e2-1074c071267b.pdf?name=Informe%20patentamientos%20autos&date=30-11-2020.
+10 Decreto 767/2020.
+11 Incluye las cuentas corrientes en el BCRA, el efectivo en bancos, los saldos de pases concertados con el BCRA, las tenencias de
+LELIQ, los bonos elegibles para integrar encajes y las NOCOM (entre octubre de 2018 y abril de 2020).
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 7
+
+la de julio. Por último, cabe mencionar que hacia fin de noviembre se produjo el vencimiento del BOTE 2020
+para integración (TN20) y se realizó una nueva licitación del BOTE 2022 (TY22), lo que resultó en un incremento
+de las tenencias en 0,2 p.p. de los depósitos.
+En cuanto a cambios normativos con impacto en la liquidez bancaria, se establecieron los porcentajes de
+financiaciones admitidas como deducciones de efectivo mínimo en el marco del programa de “Créditos a
+Tasa Subsidiada para Empresas” en función de la tasa de interés de dichas financiaciones. A su vez, se dejó
+sin efecto la posibilidad de imputar como deducción las financiaciones a MiPyMEs para el pago de sueldos
+por hasta el 120% del Salario Mínimo Vital y Móvil invluidas en el Programa ATP12.
+Adicionalmente, con vigencia desde el comienzo del mes, se redujo la exigencia de efectivo mínimo en un
+importe equivalente al 14% de las financiaciones de inversión de capital acordadas en el marco de la LFIP a
+una tasa de interés de hasta 30% n.a.13.
+Por su parte, la liquidez bancaria en moneda extranjera se mantuvo estable, promediando un 77,9% de sus
+depósitos en noviembre. El aumento del efectivo en bancos en término de los depósitos compensó la menor
+participación de las cuentas corrientes en el BCRA (ver gráfico 4.2).
+Gráfico 4.1 | Liquidez en pesos de las entidades
+financieras
+
+% de los
+depósitos
+
+70
+
+Pases Netos
+CC BCRA $
+NOCOM
+62,2
+
+60
+
+56,8
+
+3,6
+
+50
+
+3,8
+
+40
+
+20,6
+
+58,8
+
+4,0
+
+3,8
+3,6
+
+6,4
+
+3,5
+3,5
+
+3,7
+
+19,1
+
+18,9
+
+3,7
+
+63,9
+4,4
+3,5
+
+19,4
+
+5,7
+
+5,6
+
+5,9
+
+Leliq - Exigencia Encajes
+Efectivo en Bancos $
+
+63,9
+
+65,1
+
+64,9
+
+4,0
+
+3,7
+
+3,8
+
+3,6
+
+3,4
+
+3,6
+
+3,6
+
+4,0
+
+12,6
+
+12,6
+
+12,0
+
+16,2
+
+8,6
+
+% de los
+depósitos
+
+9,1
+
+63,6
+3,4
+
+3,8
+11,3
+
+9,7
+
+6,1
+
+62,3
+3,5
+3,7
+10,7
+
+10,0
+
+70
+
+61,2
+3,8
+
+3,9
+
+60
+
+11,0
+
+50
+
+10,2
+
+40
+
+5,5
+
+21,0
+
+25,0
+
+23,5
+
+24,1
+
+22,9
+
+19,4
+
+Liquidez USD
+
+56,2
+
+57,9
+
+37,2
+
+40,4
+
+19,0
+
+17,5
+
+61,5
+
+63,4
+
+65,2
+
+43,6
+
+48,4
+
+49,8
+
+17,9
+
+14,9
+
+15,4
+
+67,7
+
+50,2
+
+70,0
+
+69,9
+
+56,3
+
+55,0
+
+13,6
+
+14,9
+
+71,6
+
+74,3
+
+76,4
+
+77,8
+
+77,9
+
+65,9
+
+64,6
+
+11,9
+
+13,3
+
+53,9
+
+56,9
+
+61,2
+
+17,6
+
+17,5
+
+15,2
+
+17,9
+
+22,9
+31,8
+
+20
+
+32,2
+
+20,0
+7,7
+
+CC BCRA USD
+
+30
+
+6,2
+
+21,9
+
+2,4
+
+Efectivo en Bancos USD
+
+80
+
+64,5
+
+8,0
+
+16,4
+
+0
+
+64,8
+
+20,5
+
+20
+10
+
+64,0
+
+3,9
+15,6
+
+30
+
+Leliq - Resto
+BOTES para Integración
+Liquidez
+
+Gráfico 4.2 | Liquidez en dólares de las entidades
+financieras
+
+11,6
+
+8,2
+
+13,1
+
+11,7
+
+13,0
+
+12,1
+
+12,5
+
+14,9
+
+10
+
+14,4
+
+nov-19 dic-19 ene-20 feb-20 mar-20 abr-20 may-20 jun-20 jul-20 ago-20 sep-20 oct-20 nov-20
+
+Fuente: BCRA
+
+17,4
+
+0
+nov-19 dic-19 ene-20 feb-20 mar-20 abr-20 may-20 jun-20 jul-20 ago-20 sep-20 oct-20 nov-20
+Fuente: BCRA
+
+5. Tasas de interés14
+En el marco del proceso de armonización progresiva de las tasas de interés de los instrumentos de política
+monetaria que está llevando adelante el BCRA, la autoridad monetaria decidió elevar, con vigencia desde el
+13 de noviembre, la tasa de interés con la que remunera los pases pasivos a 7 días en 2 p.p., llevándola a
+36,5% (43,87 % e.a.). A su vez, incrementó la de pases pasivos a 1 día en 1 p.p. hasta 32% (37,69 % e.a.).
+Complementariamente, subió en 2 p.p. la tasa de interés de las LELIQ, llevándola a 38% (45,44% e.a.) y revirtiendo, de esta forma, las bajas de octubre.
+
+12 Comunicación “A” 7157
+13 Comunicación “A” 7161
+14 Todas las tasas de interés están expresadas en términos nominales anuales, salvo indicación contraria.
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 8
+
+Paralelamente, procurando sostener rendimientos positivos en términos reales, el BCRA elevó la tasa de
+interés mínima garantizada de los depósitos a plazo fijo en pesos15. Así, la correspondiente a los depósitos
+de personas humanas por un monto de hasta $1 millón se incrementó a 37% (43,98% e.a.), mientras que la
+del resto de los depósitos del sector privado se elevó a 34% (39,84% e.a.). También se incrementó el coeficiente que determina la tasa fija de precancelación de los depósitos con opción de cancelación anticipada
+en UVA, llevándola a 30,50%. Las tasas de interés interbancarias reflejaron la suba de las tasas del mercado
+monetario. Así, la tasa de Call a 1 día promedió 27,5% y la de repo entre terceros 32,5%, registrando un aumento de 3,8 p.p. y 4,7 p.p., respectivamente. (ver Gráfico 5.1)
+Gráfico 5.1 | Tasas de interés de los instrumentos
+de Pol. Monetaria, pasivas e interbancarias
+
+Gráfico 5.2 | Tasas de interés activas
+
+LELIQ
+Pases Pasivos BCRA 1 día
+Pases Pasivos BCRA 7 dias
+PF de Personas Físicas hasta $100 mil (hasta 35 días)
+TM20 Bcos. Priv
+BADLAR Bcos. Privados
+CALL a 1 día
+Pases entre terceros 1 día
+
+TNA; %
+80
+70
+60
+
+TNA; %
+80
+Documentos descontados
+Personales
+
+70
+
+Documentos a Sola Firma
+Total Adelantos
+
+60
+
+50
+50
+
+40
+30
+
+40
+
+20
+30
+
+10
+0
+nov-19
+
+ene-20
+
+mar-20
+
+may-20
+
+jul-20
+
+sep-20
+
+Fuente BCRA
+
+nov-20
+
+20
+nov-19
+
+ene-20
+
+mar-20
+
+may-20
+
+jul-20
+
+sep-20
+
+nov-20
+
+Fuente BCRA
+
+En cuanto a las tasas de interés activas, las aplicadas a los créditos comerciales presentaron comportamientos
+heterogéneos. Por su lado, la tasa de interés de los adelantos continuó, hasta mediados de mes, con la tendencia
+al alza iniciada en octubre, manteniéndose relativamente estable en la segunda parte del mes. De este modo, al
+cierre de noviembre, se ubicó en 36,9%. Por otro lado, la tasas de interés aplicada al descuento de documentos
+se mantuvo estable a lo largo del mes, al igual que la correspondiente a los documentos a sola firma. La primera
+finalizó el mes en 32,5% y la segunda, que presenta una elevada volatilidad, se ubicó en promedio en 36,3%. Vale
+señalar que estas financiaciones, instrumentadas mediante documentos, capturan la incidencia de los nuevos
+préstamos otorgados en el marco de la LFIP, con tasas de interés de hasta 35%. Por último, la tasa de interés de
+los préstamos personales subió 2,2 p.p.en promedio, alcanzando a 52,8% (ver Gráfico 5.2).
+
+6. Reservas internacionales
+El saldo de reservas internacionales del Banco Central se ubicó en US$38.652 millones a fin de noviembre
+(ver Gráfico 6.1). Esto implicó una caída de US$1.204 millones respecto al cierre del mes previo, que se
+explicó por los pagos netos a Organismos Internacionales (US$480 millones), la disminución de las cuentas
+corrientes en moneda extranjera de las entidades financieras en el BCRA (US$ 323 millones) y por las ventas
+netas de divisas al sector privado (US$ 327 millones).
+
+15 Comunicación “A” 7160
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 9
+
+El tipo de cambio nominal peso/dólar estadounidense se incrementó 3,8% entre fin de octubre y fin de noviembre, concluyendo el mes en 81,3. El tipo de cambio real multilateral, por su parte, también registró una depreciación cerrando el mes en un valor de 121,5. De este modo, el TCRM continúa ubicándose en un nivel competitivo,
+con valores similares a los de comienzo de año (ver Gráfico 6.2).
+Gráfico 6.1 | Reservas internacionales
+
+Gráfico 6.2 | Índice de tipo de cambio real multilateral
+
+(datos diarios)
+miles de
+millones de u$s
+
+17-dic-15=100
+170
+
+90
+
+160
+
+80
+
+150
+70
+
+140
+
+60
+
+130
+
+50
+
+120
+
+121,5
+
+110
+
+40
+
+100
+
+30
+
+90
+
+20
+
+80
+
+10
+
+70
+
+0
+ene-03
+
+60
+ago-07 dic-08 abr-10 ago-11 dic-12 abr-14 ago-15 dic-16 abr-18 ago-19
+
+ene-05
+
+Fuente: BCRA
+
+ene-07
+
+ene-09
+
+ene-11
+
+ene-13
+
+ene-15
+
+ene-17
+
+ene-19
+
+Fuente: BCRA en base a datos de INDEC, DPECSL, DEGCBA y Datastream
+
+F
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 10
+
+7. Indicadores Monetarios y Financieros
+Cifras en millones, expresadas en la moneda de origen.
+Variaciones porcentuales
+promedio
+
+Promedios mensuales
+Principales variables monetarias y del sistema financiero
+nov-20
+
+oct-20
+
+sep-20
+
+nov-19
+
+Mensual
+
+Ultimos 12
+meses
+
+Base monetaria
+Circulación monetaria
+Billetes y Monedas en poder del público
+Billetes y Monedas en entidades financieras
+Cheques Cancelatorios
+Cuenta corriente en el BCRA
+
+2.337.726
+1.693.174
+1.468.168
+225.005
+0,3
+644.553
+
+2.318.890
+1.691.993
+1.487.065
+204.928
+0,3
+626.898
+
+2.313.178
+1.673.118
+1.481.074
+192.044
+0,3
+640.059
+
+1.569.671
+937.688
+826.164
+111.524
+0,3
+631.983
+
+0,8%
+0,1%
+-1,3%
+9,8%
+0,0%
+2,8%
+
+48,9%
+80,6%
+77,7%
+101,8%
+0,0%
+2,0%
+
+Stock de Pases del BCRA
+Pasivos
+Activos
+
+846.954
+0
+
+871.990
+0
+
+710.509
+3
+
+232.982
+0
+
+-2,9%
+0,0%
+
+263,5%
+0,0%
+
+Stock de LELIQ (en valor nominal)
+
+1.644.410
+
+1.719.976
+
+1.855.325
+
+807.638
+
+-4,4%
+
+103,6%
+
+Reservas internacionales del BCRA
+
+39.164
+
+40.739
+
+42.350
+
+43.488
+
+-3,9%
+
+-9,9%
+
+Depósitos del sector privado y del sector público en pesos (1)
+Depósitos del sector privado
+
+5.781.902
+
+5.711.736
+
+5.582.952
+
+3.013.303
+
+1,2%
+
+91,9%
+
+4.623.830
+1.193.940
+1.224.231
+2.068.460
+37.200
+99.999
+
+4.577.511
+1.129.897
+1.185.362
+2.125.317
+37.548
+99.388
+
+4.520.115
+1.082.562
+1.168.111
+2.139.996
+34.603
+94.842
+
+2.419.119
+606.121
+550.510
+1.171.009
+16.785
+74.695
+
+1,0%
+5,7%
+3,3%
+-2,7%
+-0,9%
+0,6%
+
+91,1%
+97,0%
+122,4%
+76,6%
+121,6%
+33,9%
+
+1.158.073
+
+1.134.225
+
+1.062.837
+
+594.185
+
+2,1%
+
+94,9%
+
+16.988
+
+17.631
+
+19.412
+
+20.935
+
+-3,6%
+
+-18,9%
+
+Cuenta corriente (2)
+Caja de ahorro
+Plazo fijo no ajustable por CER / UVA
+Plazo fijo ajustable por CER / UVA
+Otros depósitos (3)
+Depósitos del sector público
+Depósitos del sector privado y del sector público en dólares
+
+(1)
+
+(1)
+
+2.661.014
+
+2.567.883
+
+2.468.968
+
+1.814.166
+
+3,6%
+
+46,7%
+
+Préstamos al sector privado
+Adelantos
+Documentos
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+Otros
+
+2.616.446
+275.833
+634.135
+212.849
+98.374
+433.079
+796.376
+165.799
+
+2.526.181
+276.808
+618.803
+212.099
+92.651
+421.641
+743.287
+160.892
+
+2.433.926
+272.503
+590.210
+212.016
+87.119
+411.127
+699.823
+161.126
+
+1.757.455
+218.049
+272.824
+213.943
+81.577
+404.571
+509.270
+57.221
+
+3,6%
+-0,4%
+2,5%
+0,4%
+6,2%
+2,7%
+7,1%
+3,0%
+
+48,9%
+26,5%
+132,4%
+-0,5%
+20,6%
+7,0%
+56,4%
+189,8%
+
+Préstamos al sector público
+
+44.568
+
+41.702
+
+35.043
+
+56.710
+
+6,9%
+
+-21,4%
+
+5.694
+
+5.913
+
+6.234
+
+11.538
+
+-3,7%
+
+-50,6%
+
+M1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos)
+
+3.061.608
+
+2.998.317
+
+2.924.201
+
+1.613.618
+
+2,1%
+
+89,7%
+
+M2 (M1 + caja de ahorro en pesos)
+
+4.331.631
+
+4.234.331
+
+4.130.132
+
+2.198.823
+
+2,3%
+
+97,0%
+
+7.250.071
+
+7.198.800
+
+7.064.026
+
+3.839.467
+
+0,7%
+
+88,8%
+
+8.610.109
+
+8.568.355
+
+8.525.868
+
+5.092.344
+
+0,5%
+
+69,1%
+
+Agregados monetarios privados
+M1 ((Billetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte. priv. en
+pesos)
+M2 (M1 + caja de ahorro privada en pesos)
+
+2.662.108
+
+2.616.962
+
+2.563.637
+
+1.432.284
+
+1,7%
+
+85,9%
+
+3.886.339
+
+3.802.324
+
+3.731.748
+
+1.982.794
+
+2,2%
+
+96,0%
+
+M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+priv. en pesos)
+
+6.091.998
+
+6.064.576
+
+6.001.189
+
+3.245.283
+
+0,5%
+
+87,7%
+
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+7.266.176
+
+7.254.982
+
+7.289.945
+
+4.362.336
+
+0,2%
+
+66,6%
+
+Préstamos al sector privado y al sector público en pesos
+
+Préstamos al sector privado y al sector público en dólares (1)
+Agregados monetarios totales (1)
+
+M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales en
+pesos)
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 11
+
+Variaciones promedio
+Factores de variación
+
+Mensual
+
+Trimestral
+
+Nominal
+
+Contribución
+
+Base monetaria
+Compra de divisas al sector privado y otros
+Compra de divisas al Tesoro Nacional
+Adelantos Transitorios y Transferencia de Utilidades
+Otras operaciones de sector público
+Esterilización (Pases y LELIQ)
+Otros
+
+18.836
+-46.850
+-41.760
+-67.815
+30.378
+171.945
+-27.061
+
+Reservas Internacionales del BCRA
+Intervención en el mercado cambiario
+Pago a organismos internacionales
+Otras operaciones del sector público
+Efectivo mínimo
+Resto (incl. valuación tipo de cambio)
+
+-1.575
+-596
+-436
+-80
+-655
+192
+
+(4)
+
+Acumulado 2020
+
+Nominal
+
+Contribución
+
+0,8%
+-2,0%
+-1,8%
+-2,9%
+1,3%
+7,4%
+-1,2%
+
+8.498
+-258.824
+-86.551
+146.462
+29.466
+209.450
+-31.506
+
+-3,9%
+-1,5%
+-1,1%
+-0,2%
+-1,6%
+0,5%
+
+-3.988
+-3.416
+-912
+-223
+-95
+657
+
+(4)
+
+Nominal
+
+Contribución
+
+0,4%
+-11,1%
+-3,7%
+6,3%
+1,3%
+9,0%
+-1,4%
+
+603.653
+-315.254
+-136.590
+1.774.268
+-33.430
+-653.982
+-31.360
+
+-9,2%
+-7,9%
+-2,1%
+-0,5%
+-0,2%
+1,5%
+
+-5.189
+-4.051
+-2.432
+453
+2.668
+-1.827
+
+Ultimos 12 meses
+(4)
+
+Nominal
+
+Contribución
+
+34,8%
+-18,2%
+-7,9%
+102,3%
+-1,9%
+-37,7%
+-1,8%
+
+768.055
+-226.661
+-161.236
+1.989.387
+-69.463
+-732.483
+-31.490
+
+48,9%
+-14,4%
+-10,3%
+126,7%
+-4,4%
+-46,7%
+-2,0%
+
+-11,7%
+-9,1%
+-5,5%
+1,0%
+6,0%
+-4,1%
+
+-4.324
+-2.568
+-2.639
+-763
+3.290
+-1.645
+
+-9,9%
+-5,9%
+-6,1%
+-1,8%
+7,6%
+-3,8%
+
+(4)
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. Cifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de BODEN contabilizado.
+4 El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+Fuentes: Contabilidad del Banco Central de la República Argentina y Régimen Informativo SISCEN.
+
+Requerimiento e Integración de Efectivo Mínimo
+nov-20
+
+oct-20
+
+sep-20
+
+% de depósitos totales en pesos
+
+Moneda Nacional
+Exigencia
+
+24,9
+
+24,1
+
+24,4
+
+Integración en cuentas corrientes
+
+11,0
+
+10,7
+
+11,3
+
+Integración Leliq
+
+23,3
+
+22,7
+
+23,1
+
+Integración BOTE
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizado para el cálculo de la exigencia (1)
+Hasta 29 días
+
+3,9
+
+3,7
+
+3,8
+
+76,1
+
+76,1
+
+76,1
+
+30 a 59 días
+
+17,3
+
+17,3
+
+17,3
+
+60 a 89 días
+
+3,8
+
+3,8
+
+3,8
+
+90 a 179 días
+
+2,4
+
+2,4
+
+2,4
+
+más de 180 días
+
+0,4
+
+0,4
+
+0,4
+
+Moneda Extranjera
+
+%
+
+% de depósitos totales en moneda extranjera
+
+Exigencia
+
+24,0
+
+24,0
+
+24,0
+
+Integración (incluye defecto de aplicación de recursos)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizada para el cálculo de la exigencia (1)
+Hasta 29 días
+
+13,3
+
+11,9
+
+15,2
+
+61,3
+
+61,3
+
+61,3
+
+30 a 59 días
+
+19,9
+
+19,9
+
+19,9
+
+60 a 89 días
+
+8,4
+
+8,4
+
+8,4
+
+90 a 179 días
+
+8,0
+
+8,0
+
+8,0
+
+180 a 365 días
+
+2,3
+
+2,3
+
+2,3
+
+más de 365 días
+
+0,1
+
+0,1
+
+0,1
+
+%
+
+(1) Excluye depósitos a plazo fijo judiciales.
+* Los datos son provisorios.
+Fuente: BCRA
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 12
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés de Referencia
+
+nov-20
+
+oct-20
+
+sep-20
+
+dic-19
+
+nov-19
+
+31,58
+
+27,57
+
+19,00
+
+53,70
+
+55,60
+
+Tasas de pases entre terceros rueda REPO
+1 día
+
+32,46
+
+27,80
+
+18,70
+
+42,02
+
+54,26
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+
+8.715
+
+7.297
+
+7.689
+
+3.792
+
+20.786
+
+Tasa LELIQ
+
+36,95
+
+36,90
+
+38,00
+
+61,37
+
+63,54
+
+nov-20
+
+oct-20
+
+sep-20
+
+dic-19
+
+nov-19
+
+Mayorista
+
+79,94
+
+77,58
+
+75,20
+
+59,87
+
+59,73
+
+Minorista
+
+82,36
+
+79,95
+
+76,94
+
+60,53
+
+60,51
+
+Dólar Futuro
+NDF 1 mes
+ROFEX 1 mes
+Monto operado (total de plazos, millones de pesos)
+
+85,13
+83,51
+42.317
+
+84,67
+80,90
+59.146
+
+80,43
+77,53
+54.208
+
+64,26
+63,75
+15.870
+
+64,17
+63,87
+19.807
+
+Real (Pesos x Real)
+
+14,71
+
+13,80
+
+13,94
+
+14,57
+
+14,36
+
+Euro (Pesos x Euro)
+
+94,58
+
+91,29
+
+88,65
+
+66,51
+
+65,98
+
+nov-20
+
+oct-20
+
+sep-20
+
+dic-19
+
+nov-19
+
+MERVAL
+Indice
+
+51.200
+
+46.908
+
+43.478
+
+37.141
+
+33.840
+
+Bonos del Gobierno (en paridad)
+BONAR 2035 (Ley Local)
+GLOBAL 2035 (Ley Ext.)
+BONCER 2026
+
+36,6
+37,8
+76,0
+
+37,6
+38,7
+74,5
+
+42,9
+43,0
+83,2
+
+-
+
+-
+
+Riesgo País (puntos básicos)
+EMBI+ Argentina
+EMBI+ Latinoamérica
+
+1.376
+447
+
+1.409
+481
+
+1.533
+473
+
+2.073
+431
+
+2.330
+508
+
+Tasas de pases BCRA
+Pasivos 1 día
+
+Mercado Cambiario
+Dólar Spot
+
+Mercado de Capitales
+
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 13
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés Pasivas
+
+nov-20
+
+oct-20
+
+sep-20
+
+dic-19
+
+nov-19
+
+Call en pesos (a 15 días)
+Tasa
+Monto operado
+
+27,45
+13.148
+
+23,60
+13.429
+
+15,36
+10.258
+
+50,09
+7.385
+
+54,64
+7.670
+
+Plazo Fijo
+En pesos
+30-44 días
+60 días o más
+TM20 Total (más de $20 millones, 30-35 días)
+TM20 Bancos Privados (más de $20 millones, 30-35 días)
+BADLAR Total (más de $1 millón, 30-35 días)
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+32,18
+33,19
+31,31
+32,81
+31,91
+32,87
+
+30,09
+30,36
+29,25
+30,28
+29,53
+30,68
+
+29,30
+29,88
+28,24
+29,29
+28,53
+29,73
+
+40,89
+41,26
+41,82
+42,70
+41,10
+41,75
+
+45,33
+45,15
+46,27
+47,37
+45,61
+46,19
+
+0,46
+0,68
+
+0,45
+0,62
+
+0,52
+0,75
+
+1,56
+2,34
+
+1,79
+2,53
+
+0,55
+0,55
+
+0,54
+0,51
+
+0,61
+0,68
+
+1,89
+1,42
+
+2,04
+1,80
+
+nov-20
+
+oct-20
+
+sep-20
+
+dic-19
+
+nov-19
+
+32,38
+57.313
+
+31,16
+52.595
+
+25,99
+50.130
+
+41,10
+18.780
+
+44,36
+16.787
+
+37,88
+36,33
+32,79
+26,58
+52,83
+42,10
+
+33,41
+32,16
+31,63
+26,85
+50,61
+41,91
+
+30,44
+29,14
+27,96
+25,78
+51,59
+41,31
+
+66,44
+56,99
+47,51
+30,54
+71,63
+81,77
+
+72,02
+62,30
+44,83
+33,24
+74,24
+81,73
+
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones
+
+32,25
+
+27,34
+
+20,69
+
+58,79
+
+64,00
+
+Tasas de Interés Internacionales
+
+nov-20
+
+oct-20
+
+sep-20
+
+dic-19
+
+nov-19
+
+LIBOR
+1 mes
+6 meses
+
+0,14
+0,25
+
+0,15
+0,25
+
+0,15
+0,28
+
+1,75
+1,90
+
+1,73
+1,91
+
+US Treasury Bond
+2 años
+10 años
+
+0,17
+0,87
+
+0,15
+0,78
+
+0,14
+0,68
+
+1,61
+1,85
+
+1,62
+1,82
+
+FED Funds Rate
+
+0,25
+
+0,25
+
+0,25
+
+1,75
+
+1,75
+
+SELIC (a 1 año)
+
+2,00
+
+2,00
+
+2,00
+
+4,68
+
+5,00
+
+En dólares
+30-44 días
+60 días o más
+BADLAR Total (más de US$1 millón, 30-35 días)
+BADLAR Bancos privados (más de US$1 millón, 30-35 días)
+Tasas de Interés Activas
+Cauciones en pesos
+Tasa de interés bruta a 30 días
+Monto operado (total de plazos)
+Préstamos al sector privado en pesos
+Adelantos en cuenta corriente
+Documentos a sola firma
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+
+(1)
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden al
+requerimiento informativo diario SISCEN 18.
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 14
+
+Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35
+días de plazo.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en el
+BCRA.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEG: Derechos Especiales de Giro.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+FCI: Fondo Común de Inversión.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+LELIQ: Letras de Liquidez del BCRA.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos y
+los depósitos a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios en
+pesos y el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques
+cancelatorios y el total de depósitos en pesos y en moneda extranjera del sector público y privado no
+financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+n.a.: nominal anual
+e.a.: efectiva anual
+NDF: Non deliverable forward.
+NOCOM: Notas de Compensación de efectivo.
+ON: Obligación Negociable.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+s.e.: sin estacionalidad
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+TIR: Tasa Interna de Retorno.
+TM20: Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35
+días de plazo.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo
+
+Informe Monetario Mensual | Noviembre de 2020 | BCRA | 15
+
+

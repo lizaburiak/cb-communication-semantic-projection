@@ -1,0 +1,3957 @@
+Informe Monetario
+Mensual
+Abril de 2022
+
+Contenidos
+Pág. 2
+
+| 1. Resumen ejecutivo
+
+Pág. 3
+
+| 2. Medios de pago
+
+Pág. 3
+
+| 3. Instrumentos de ahorro en pesos
+
+Pág. 5
+
+| 4. Base monetaria
+
+Pág. 6
+
+| 5. Préstamos en pesos al sector privado
+
+Pág. 8
+
+| 6. Liquidez en pesos de las entidades financieras
+
+Pág. 9
+
+| 7. Moneda extranjera
+
+Pág. 11 | 8. Resumen normativo
+Pág. 12 | 9. Indicadores monetarios y financieros
+Pág. 15 | Glosario
+
+El cierre estadístico de este informe fue el 6 de mayo de 2022. Todas las cifras son provisorias y están sujetas a revisión.
+Las consultas y/o los comentarios deben dirigirse a: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA.
+Sobre el uso del lenguaje inclusivo en esta publicación
+El uso de un lenguaje que no discrimine y que permita visibilizar todas las identidades de género es un compromiso institucional del Banco Central de la República Argentina. A su vez quienes hemos realizado esta publicación reconocemos la
+influencia del lenguaje sobre las ideas, los sentimientos, los modos de pensar y los esquemas de valoración.
+En este documento se ha procurado evitar el lenguaje sexista y binario. Sin embargo, a fin de facilitar la lectura no se incluyen recursos como “@” o “x”.
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 1
+
+1. Resumen ejecutivo
+Base Monetaria
+
+M2 Priv. transaccional
+
+Plazo Fijo S. Priv.
+
+Plazo Fijo UVA S. Priv.
+
+M3 Privado
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+-5,0%
+
+-1,5%
+
+1,2%
+
+13,9%
+
+-1,2%
+Préstamos al S. Priv.
+
+Depósitos a plazo fijo en pesos al sector privado sin estacionalidad a precios constantes
+
+p.p.
+4
+3
+2
+
+-0,6%
+
+Plazo Fijo en pesos tradicional
+Inversiones con opción de cancelación anticipada
+Plazo Fijo UVA tradicional
+Plazo Fijo UVA precancelable
+Ajustables por cotización del dólar
+
+Tasa de LELIQ 28 días
+
+2,5
+
+nominal anual
+
+Total; var %
+
+1
+0
+
+var. mens. real s.e.
+
+0,9
+
+1,2
+
+1,1
+0,4
+
+-0,1
+
+-0,1
+
+0,2
+
+0,6
+
+0,3
+
+-0,4
+
+Tasa de Pases Pasivos 1d
+nominal anual
+
+-0,4
+
+-0,6
+
+-1
+
+-0,9
+-1,4
+
+-2
+
+47,0%
+
+-2,2
+
+36,0%
+Reservas Internacionales
+millones de US$; fin de mes
+
+-3
+ene-21
+
+mar-21
+
+Fuente: BCRA.
+
+may-21
+
+jul-21
+
+sep-21
+
+nov-21
+
+ene-22
+
+mar-22
+
+42.007
+
+En abril el BCRA volvió a elevar las tasas de interés de referencia, tratándose de la cuarta suba del año. Asimismo, para garantizar la transmisión de las nuevas tasas de interés a los depositantes y propender hacia
+retornos positivos para el ahorro en moneda doméstica también se modificaron las tasas de interés mínimas
+garantizadas de los instrumentos de ahorro en pesos.
+En este contexto, los depósitos a plazo fijo en pesos del sector privado registraron un aumento a precios constantes y sin estacionalidad (1,2%), permaneciendo en torno a los niveles máximos de las últimas décadas. Esta
+expansión de los depósitos a plazo se explicó fundamentalmente por el crecimiento de las colocaciones tradicionales en pesos y de las colocaciones ajustables por CER, que fueron parcialmente compensadas por una
+caída en las tenencias de inversiones con opción de cancelación anticipada no ajustables. Puntualmente, las
+colocaciones ajustables por CER continuaron mostrando un creciente dinamismo, aunque aún mantienen una
+acotada participación en el total. Estas últimas fueron |impulsadas principalmente por las tenencias de personas humanas. De este modo, los depósitos denominados en UVA (segmento tradicional y precancelable) se
+posicionaron a precios constantes en un nivel similar al de mediados del año pasado, cuando habían alcanzado
+un máximo histórico.
+La suba de los depósitos a plazo no alcanzó a compensar la caída en términos reales de los medios de pago,
+lo que redundó en una contracción del M3 privado. En efecto, este agregado monetario amplio habría registrado
+en abril una disminución mensual de 1,2% s.e. a precios constantes.
+Los préstamos al sector privado a precios constantes volvieron a contraerse en el mes, acumulando su tercer
+mes consecutivo de contracción. A nivel de líneas todas aportaron negativamente en el cuarto mes del año,
+con excepción de los préstamos con garantía prendaria.
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 2
+
+2. Medios de pago
+Los medios de pago (M2 privado transaccional1), a precios constantes2 y ajustados por estacionalidad
+(s.e.), habrían registrado en abril una caída de 1,5%, marcando su tercera contracción consecutiva (ver
+Gráfico 2.1). Esta dinámica obedeció tanto al comportamiento de los depósitos a la vista no remunerados
+como del circulante en poder del público, aunque este último explicó la mayor parte de la caída. En la comparación interanual, y en términos reales, el M2 privado transaccional se ubicaría 1,4% por debajo del nivel
+de abril de 2021.
+El M2 privado transaccional en términos del Producto se habría ubicado en 8,9%, lo que implicaría una disminución (0,3 p.p.) con respecto a marzo (ver Gráfico 2.2). Tal como fuera mencionado en ediciones anteriores, el circulante en poder del público se mantuvo en torno a sus mínimos registros de los últimos 15 años. El
+bajo nivel de demanda de billetes y monedas está, en parte, vinculado con una mayor demanda relativa de
+depósitos a la vista, dado el creciente uso de medios de pago electrónicos verificado en los últimos años.
+Gráfico 2.1 | M2 privado transaccional a precios constantes
+Var. mensual s.e. por componente
+
+Gráfico 2.2 | M2 privado transaccional
+en % del PIB
+
+var. % mens.
+real s.e.
+
+% del PIB
+
+Circulante
+20
+
+Vista trans.
+M2 privado transaccional
+
+10
+
+5
+
+8
+
+0
+
+-0,2
+-1,5
+-3,4
+
+-5
+
+abr-19
+
+oct-19
+
+abr-20
+
+oct-20
+
+abr-21
+
+Circulante en poder del público
+
+12
+
+10
+
+oct-18
+
+Depósitos a la vista no remunerados
+
+14
+
+15
+
+-10
+abr-18
+
+M2 privado transaccional
+
+16
+
+25
+
+oct-21
+
+abr-22
+
+Fuente: BCRA.
+
+8,9
+
+6
+5,3
+
+4
+
+3,6
+
+2
+ene-10
+
+may-12
+
+sep-14
+
+ene-17
+
+may-19
+
+sep-21
+
+Fuente: BCRA.
+
+3. Instrumentos de ahorro en pesos
+A mediados de abril, el Directorio del BCRA decidió elevar por cuarta vez en lo que va del año las tasas de
+interés mínimas garantizadas de los depósitos a plazo fijo3. La medida se encuentra en línea con su estrategia de establecer un sendero de tasas de interés que propendan a lograr rendimientos acordes con la
+evolución de la inflación. Así, la tasa mínima garantizada para las colocaciones de personas humanas por
+hasta un monto de $10 millones se incrementó desde 43,5% n.a a 46% n.a. (57,1% e.a.). Para el resto de los
+depositantes del sistema financiero4 la tasa de interés también se elevó en 2,5 p.p. hasta 44% (54,1% e.a.).
+En este contexto, los depósitos a plazo fijo en pesos del sector privado habrían registrado una tasa de expansión mensual en términos reales (1,2% s.e.) y, de este modo, permanecieron en torno a los registros
+
+1 M2 privado excluyendo depósitos a la vista remunerados de empresas y prestadoras de servicios financieros. Se excluyó este
+componente dado que se asemeja más a un instrumento de ahorro que a un medio de pago.
+2 El INDEC difundirá el dato de inflación de abril el 12 de mayo.
+3 Comunicación “A” 7474.
+4 Prestadoras de Servicios Financieros, Empresas y Personas Humanas con depósitos de más de $10 millones.
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 3
+
+máximos de las últimas décadas a precios constantes. En términos del PIB, el guarismo de abril se habría
+mantenido en 6,4%, un registro que también se ubica entre los máximos de los últimos años.
+Cuando analizamos la evolución de las colocaciones a plazo, estratificando según nivel de tasa mínima garantizada, se aprecia que las colocaciones de personas humanas de menos de $10 millones a precios constantes
+se habrían mantenido sin grandes cambios a lo largo del mes (-0,6% s.e.). El resto de los depósitos del sector
+privado no financiero (aquellos constituidos por personas jurídicas, independientemente del monto, y por personas humanas con colocaciones de más de $10 millones) habrían sido los que experimentaron un aumento
+en el mes en términos reales (1,9% s.e.; ver Gráfico 3.1).
+En lo que respecta a los depósitos a plazo de personas jurídicas, el crecimiento observado en el mes se
+explicó por las mayores tenencias de las empresas, excluyendo las Prestadoras de Servicios Financieros
+(PSF). Por su parte, las colocaciones de las PSF registraron un leve aumento en promedio en el mes, que se
+explicó fundamentalmente por el efecto arrastre. De hecho, en la comparación punta las tenencias de las
+PSF registraron una caída en términos reales (ver Gráfico 3.2). Esta contracción se dio en un contexto en que
+disminuyó en términos reales el patrimonio de los Fondos Comunes de Inversión de Money Market (FCI MM),
+que son los principales agentes dentro de las PSF. Finalmente, las Inversiones con opción de cancelación
+anticipada, que no se pueden clasificar por tipo de tenedor, continuaron exhibiendo un descenso en el mes,
+que fue en su totalidad explicado por el segmento no ajustable por CER.
+
+miles de millones
+de $ de 30-abr-22
+
+Plazo fijo de Personas humanas de menos de $10 millones
+
+2.800
+
+Resto de Plazos fijos del sector privado (eje der.)
+
+Millares
+
+miles de millones
+de $ de 30-abr-22
+
+miles de millones
+de $ de 30-abr-22
+2.200
+
+Gráfico 3.2 | Depósitos a plazo fijo de más de $20 millones
+Saldo a precios constantes por tipo de depositante e instrumento
+miles de millones
+de $ de 30-abr-22
+
+600
+
+1.100
+
+550
+
+1.050
+
+2.100
+
+2.700
+
+2.000
+
+2.600
+
+500
+
+1.000
+
+1.900
+
+2.500
+
+450
+
+950
+
+1.800
+
+2.400
+
+400
+
+900
+
+1.700
+
+2.300
+
+350
+
+2.200
+
+300
+sep-21
+
+1.600
+sep-21
+
+oct-21
+
+Fuente: BCRA.
+
+nov-21
+
+dic-21
+
+ene-22
+
+feb-22 mar-22
+
+abr-22
+
+Tradicional Prestadoras de Servicios Financieros
+Inversiones con opción de cancelación anticipada
+Tradicional Otras Personas Jurídicas (eje der.)
+
+850
+800
+
+oct-21
+
+nov-21
+
+dic-21
+
+ene-22
+
+feb-22 mar-22
+
+abr-22
+
+Fuente: BCRA.
+
+A nivel de instrumentos, los depósitos a plazo fijo tradicionales en pesos, no ajustables por CER, explicaron
+la mayor parte del crecimiento total de los depósitos a plazo fijo, mientras que las inversiones con opción
+de cancelación anticipada, que no se actualizan por UVA, evidenciaron un descenso en el mes. En tanto, los
+depósitos en UVA continuaron exhibiendo un creciente dinamismo en abril, aunque su participación en el
+total de instrumentos a plazo sigue siendo acotada, pero creciente (alrededor de 6% del total). Estas colocaciones registraron un crecimiento promedio mensual de 13,9% s.e en términos reales y alcanzaron un
+saldo de $269.873 millones al término de abril. De este modo, se posicionaron a precios constantes en un
+nivel similar al de mediados del año pasado, cuando habían alcanzado un máximo histórico. Esta dinámica
+respondió tanto a las colocaciones en UVA tradicionales como a las precancelables, cuyas tasas de expansión mensual se ubicaron respectivamente en 10,7% s.e. y 19,2% s.e. a precios constantes (ver Gráficos 3.3).
+Discriminando el saldo por tipo de tenedor, se verifica que el impulso provino de las tenencias de personas
+humanas y, en menor medida, de las empresas (excluyendo las PSF; ver Gráfico 3.4).
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 4
+
+Millares
+
+Gráfico 3.1 | Depósitos a plazo fijo en pesos del sector privado
+Saldo a precios constantes por segmento de tasa
+
+Gráfico 3.3 | Depósitos a plazo fijo en UVA del sector privado
+Var. mensual s.e por tipo de instrumento
+
+Gráfico 3.4 | Depósitos a plazo fijo en UVA del sector privado
+Saldo diario a precios constantes por tipo de tenedor
+
+var. mensual s.e.
+
+miles de millones
+de $ de 30-abr-22
+
+40
+
+200
+
+30
+
+PF UVA Tradicional
+
+180
+
+PF UVA Precancelable
+
+160
+
+192
+Personas humanas
+Prestadoras de Servicios Financieros
+Otras Personas Jurídicas
+
+140
+
+20
+
+120
+100
+
+10
+
+79
+
+80
+
+0
+
+60
+40
+
+-10
+
+20
+
+-20
+
+0
+ago-19
+
+ene-21
+
+mar-21
+
+may-21
+
+jul-21
+
+sep-21
+
+nov-21
+
+ene-22
+
+mar-22
+
+3
+dic-19
+
+abr-20
+
+ago-20
+
+dic-20
+
+abr-21
+
+ago-21
+
+dic-21
+
+abr-22
+
+Fuente: BCRA.
+
+Fuente: BCRA.
+
+Con todo, el agregado monetario amplio, M3 privado5, a precios constantes habría registrado en abril una
+disminución mensual de 1,2% s.e., recortando el ritmo de caída del mes pasado. En la comparación interanual este agregado habría experimentado un leve descenso (0,5%). Como porcentaje del Producto habría
+registrado una ligera caída hasta ubicarse en 16,5%, 0,5 p.p. por debajo del valor de marzo.
+
+4. Base monetaria
+En abril, la Base Monetaria se ubicó en $3.628,7 miles de millones, lo que significó una caída nominal
+promedio mensual de 0,9% (-$31,6 miles de millones) en la serie original. De este modo se cumplen dos
+meses consecutivos de contracción nominal. Ajustada por estacionalidad y a precios constantes, la Base
+Monetaria habría presentado una contracción de 5%, registrando en los últimos doce meses una caída del
+orden del 9%. En términos del PIB, la Base Monetaria se ubicaría en 5,3%, 0,4 p.p. por debajo del valor registrado el mes previo y en su mínimo histórico desde 2003 (ver Gráfico 4.1).
+Gráfico 4.1 | Base Monetaria
+
+% del PIB
+
+7.000
+
+12
+Millares
+
+Millares
+
+miles de millones
+de $ de abr-22
+
+Gráfico 4.2 | Base Monetaria y factores de expansión por oferta
+Variación de promedios mensuales
+
+6.500
+
+10
+
+6.000
+
+5.000
+
+6
+
+500
+400
+
+200
+100
+0
+
+4.500
+
+4
+
+4.000
+Base monetaria s.e., a precios constantes
+
+2
+
+Como porcentaje del PIB (eje derecho)
+3.000
+0
+ene-03 oct-04 jul-06 abr-08 ene-10 oct-11 jul-13 abr-15 ene-17 oct-18 jul-20 abr-22
+Fuente: BCRA.
+
+Compra de divisas al s. privado
+Pases y LELIQ
+Sector público
+Resto
+Base Monetaria
+
+300
+
+8
+
+5.500
+
+3.500
+
+miles de
+millones de $
+
+-100
+-200
+-300
+-400
+ene-21
+
+mar-21
+
+may-21
+
+jul-21
+
+sep-21
+
+nov-21
+
+ene-22
+
+mar-22
+
+Fuente: BCRA.
+
+5 Incluye el circulante en poder del público y los depósitos en pesos del sector privado no financiero (a la vista, a plazo y otros).
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 5
+
+Si analizamos los factores de variación por el lado de la oferta, la contracción mensual de la base monetaria estuvo explicada fundamentalmente por la absorción de liquidez a través de los instrumentos de
+regulación monetaria, que más que compensó la expansión asociada a las operaciones del sector público
+vinculada, fundamentalmente, al desarme de sus posiciones a la vista en el BCRA (ver Gráfico 4.2).
+A mediados de abril el Directorio del BCRA dispuso ajustar al alza nuevamente las tasas de interés de los
+instrumentos de política monetaria, en línea con los objetivos de establecer un sendero de la tasa de
+interés de política de manera de propender hacia retornos reales positivos sobre las inversiones en moneda local y de preservar la estabilidad monetaria y cambiaria. Específicamente, se decidió elevar la tasa de
+interés de la LELIQ a 28 días de plazo en 2,5 p.p., que pasó a situarse en 47% n.a. (58,7% e.a.). En tanto, la tasa
+de interés de las LELIQ a 180 días de plazo se fijó en 52% n.a. (58,9% e.a.). Por último, en cuanto a los instrumentos de menor plazo, la tasa de interés de los pases pasivos a 1 día se incrementó 1,5 p.p. hasta 36% n.a.
+(43,3% e.a.); mientras que, la de pases activos a 1 día se situó en 50% n.a. (64,8% e.a.). Finalmente, el spread
+fijo de las NOTALIQ en la última licitación del mes se mantuvo en 5,0 p.p.
+Con la actual configuración de instrumentos, en abril los pasivos remunerados quedaron conformados en
+alrededor de 80% por LELIQ (considerando ambas especies), destacándose aquella de menor plazo que representó aproximadamente un 70% del total de pasivos remunerados. El resto correspondió a pases pasivos
+a 1 día y NOTALIQ, con una creciente participación de estas últimas (ver Gráfico 4.3).
+Estos cambios en la composición relativa de los instrumentos de regulación monetaria permitieron continuar
+con la política de alargamiento de plazos de los pasivos remunerados iniciada por el BCRA desde el comienzo
+de la gestión. En efecto, el plazo promedio de los instrumentos de regulación monetaria (LELIQ, Pases y NOTALIQ)
+se ubicó en aproximadamente 50 días, más que triplicando el vigente a comienzos de este año (ver Gráfico 4.4).
+Gráfico 4.3 | Composición de Pasivos remunerados del BCRA
+Promedio mensual
+%
+
+Pases 1 día
+
+Pases 7 días
+
+LELIQ 28
+
+LELIQ 180
+
+NOTALIQ
+
+100
+
+Gráfico 4.4 | Plazo promedio de los pasivos remunerados
+del BCRA
+Promedio móvil 7 días
+días
+60
+
+90
+80
+
+50
+
+70
+40
+
+60
+50
+
+30
+
+40
+20
+
+30
+20
+
+10
+
+10
+0
+dic-21
+
+ene-22
+
+feb-22
+
+mar-22
+
+abr-22
+
+Fuente: BCRA.
+
+0
+dic-19 mar-20 jun-20 sep-20 dic-20 mar-21 jun-21 sep-21 dic-21 mar-22
+Fuente: BCRA.
+
+5. Préstamos al sector privado
+En abril, los préstamos en pesos al sector privado medidos en términos reales y sin estacionalidad, habrían registrado una nueva contracción mensual (-0,6%). Prácticamente todas las líneas de crédito aportaron negativamente a la variación del mes, con la excepción de los préstamos prendarios que crecieron y las
+financiaciones con tarjetas de crédito que se mantuvieron prácticamente sin cambios (ver Gráfico 5.1). Así,
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 6
+
+en los últimos doce meses los préstamos en pesos acumularon una leve contracción a precios constantes de
+-0,2%. El ratio de préstamos en pesos al sector privado a PIB se habría mantenido en el orden del 7%, sin grandes cambios respecto a los meses previos (ver Gráfico 5.2).
+Gráfico 5.1 | Préstamos en pesos al sector privado
+Real sin estacionalidad; contribución al crecimiento mensual
+
+Gráfico 5.2 | Préstamos en pesos al sector privado
+en % del PIB
+
+%
+3
+
+%
+12
+
+2
+
+9
+6,7
+
+6
+
+1
+
+3
+
+0
+
+0
+
+-0,6
+
+-1
+
+-3
+
+-2
+-3
+
+Documentos
+
+Personales
+
+Adelantos
+
+Tarjetas
+
+Prendarios
+
+Hipotecarios
+
+Resto
+
+Total (var. mens.)
+
+Var. mensual Crédito
+-6
+
+-4
+abr-21
+Fuente: BCRA.
+
+jun-21
+
+ago-21
+
+oct-21
+
+dic-21
+
+Var. PIB
+Crédito / PIB
+
+-9
+
+feb-22
+
+abr-22
+
+-12
+mar-20
+
+ago-20
+
+ene-21
+
+jun-21
+
+nov-21
+
+abr-22
+
+Fuente: BCRA.
+
+Las líneas con destino principalmente comercial habrían exhibido una caída de 0,4% s.e. a precios constantes en abril, ubicándose 8,6% por encima del registro de un año atrás. Esta dinámica resultó homogénea
+por tipo de financiación. En efecto, el financiamiento otorgado mediante adelantos en cuenta corriente registró una contracción mensual de 0,3% s.e. a precios constantes (+9,7% i.a.), mientras que los documentos
+presentaron una merma de 0,4% s.e. en términos reales (+13,2% i.a.). Por tipo de deudor, la disminución
+mensual del crédito comercial, a precios constantes y sin estacionalidad, obedeció tanto al comportamiento
+del segmento MiPyME como al de grandes empresas. No obstante, en términos interanuales, el financiamiento a MiPyMEs creció 25,8% a precios constantes, al tiempo que el destinado a grandes empresas mostró una contracción de 9,3% respecto a un año atrás.
+La Línea de Financiamiento para la Inversión Productiva (LFIP) se mantuvo como el principal vehículo a
+través del cual se canalizaron los préstamos a Micro, Pequeñas y Medianas Empresas (MiPyMEs). A fines
+de abril, los préstamos otorgados en el marco de la LFIP acumularon desembolsos por aproximadamente
+$2 billones desde su puesta en marcha, con un aumento de 8,1% respecto al mes pasado (ver Gráfico 5.3).
+En cuanto a los destinos de estos fondos, alrededor del 85% del total desembolsado corresponde a financiaciones de capital de trabajo y el resto a la línea que financia proyectos de inversión. Con respecto a las primeras, cabe señalar que la tasa de interés máxima se incrementó 2,5 p.p. y pasó a ubicarse en 45,5%, en
+línea con el aumento de las tasas de interés de política monetaria. Al momento de esta publicación, el número de empresas que accedió a la LFIP ascendió a 251.874.
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 7
+
+Gráfico 5.3 | Financiaciones otorgadas mediante la Línea
+de Financiamiento a la Inversión Productiva (LFIP)
+Montos desembolsados acumulados; datos a fin de mes
+
+Gráfico 5.4 | Préstamos Prendarios
+Var. promedio mensual s.e. a precios constantes
+
+miles de
+millones de $
+
+%
+
+%
+
+6
+
+60
+
+4
+
+40
+
+2
+
+20
+
+0
+
+0
+
+-2
+
+-20
+
+2.500
+2.050
+
+Total
+
+2.000
+
+Proyectos de inversión (tasa 35% n.a.)
+1.500
+
+1.000
+
+Var. Mensual
+
+500
+
+309
+
+-4
+
+-40
+
+Var. i.a. (eje derecho)
+
+-6
+
+0
+nov-20 ene-21 mar-21 may-21
+Fuente: BCRA.
+
+jul-21
+
+sep-21 nov-21 ene-22 mar-22
+
+-60
+abr-20
+
+jul-20
+
+oct-20
+
+ene-21
+
+abr-21
+
+jul-21
+
+oct-21
+
+ene-22
+
+abr-22
+
+Fuente: BCRA.
+
+Entre los préstamos asociados al consumo, las financiaciones instrumentadas con tarjetas de crédito se
+habrían mantenido en el mismo nivel de marzo en términos reales, ubicándose 11,7% por debajo del nivel de
+un año atrás. En tanto, los préstamos personales habrían exhibido una baja de 1,7% mensual a precios contantes y se encuentran 2% por debajo del nivel de abril de 2021. La tasa de interés correspondiente a los
+préstamos personales ascendió en abril a 58,0% n.a. (76,3% e.a.), incrementándose 2,1 puntos porcentuales
+frente a marzo.
+En cuanto a las líneas con garantía real, los préstamos prendarios habrían registrado un aumento en términos
+reales (2,4% s.e.), revirtiendo la caída del mes previo. En términos interanuales acumularon un crecimiento de
+43,1% a precios constantes (ver Gráfico 5.4). En cambio, el saldo de los créditos hipotecarios registró en el mes
+una caída de 3,0% s.e. a precios constantes, acumulando una contracción de 14,3% en los últimos doce meses.
+
+6. Liquidez en pesos de las entidades financieras
+En abril, la liquidez bancaria amplia en moneda local6 promedió 66,3% de los depósitos, situándose 1 p.p.
+por encima del nivel de marzo. Así, se mantiene en niveles históricamente elevados.
+En términos de composición de la liquidez bancaria, las NOTALIQ incrementaron su participación al promediar
+5,0% de los depósitos. Por su parte, los títulos públicos ganaron peso en la integración de efectivo mínimo
+(teniendo como contrapartida una caída en la integración en LELIQ). En tanto, el saldo de pases pasivos volvió
+a experimentar una caída. También se produjo una disminución en el saldo de cuentas corrientes en el BCRA,
+en parte debido al peso creciente de las deducciones (ver Gráfico 6.1).
+En cuanto a los cambios normativos con impacto en efectivo mínimo, cabe mencionar que se incrementó
+desde 30% a 34% el porcentaje para determinar la disminución de exigencia de las financiaciones de proyectos
+de inversión en el marco de la “Línea de financiamiento para la inversión productiva de MiPyME”7.
+
+6 Incluye las cuentas corrientes en el BCRA, el efectivo en bancos, los saldos de pases netos concertados con el BCRA, las tenencias
+de LELIQ y los bonos elegibles para integrar encajes.
+7 Comunicación “A” 7491
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 8
+
+Gráfico 6.1 | Liquidez en pesos de las entidades financieras
+Pases Netos
+NOTALIQ
+CC BCRA $
+Integración con Otros Títulos
+Liquidez
+
+% de los
+depósitos
+80
+
+LELIQ - Resto
+Integración en LELIQ
+BOTE 2022
+Efectivo en Bancos $
+
+64,1
+
+64,9
+
+64,7
+
+65,8
+
+67,4
+
+67,5
+
+67,2
+
+67,1
+
+66,3
+
+66,3
+
+66,3
+
+2,8
+0,8
+4,0
+
+2,8
+2,1
+3,8
+
+2,7
+2,7
+3,8
+
+2,7
+3,4
+3,6
+
+2,6
+3,9
+3,7
+
+65,3
+
+2,9
+3,9
+
+2,6
+3,0
+3,8
+
+65,8
+
+3,3
+3,6
+
+2,8
+4,0
+3,8
+
+2,6
+3,9
+3,6
+
+2,6
+4,0
+3,6
+
+2,6
+5,9
+
+50
+
+10,0
+
+9,4
+
+10,1
+
+9,6
+
+9,6
+
+9,1
+
+9,0
+
+2,6
+4,6
+3,8
+
+9,3
+
+9,2
+
+9,8
+
+10,4
+
+9,3
+
+8,5
+
+10,3
+
+9,7
+
+8,1
+
+7,7
+
+7,3
+
+6,9
+
+6,3
+
+40
+
+5,8
+
+5,5
+
+6,1
+0,6
+
+5,6
+3,3
+
+4,5
+
+17,3
+
+17,8
+
+17,8
+
+17,5
+
+16,8
+
+16,3
+
+30,1
+
+31,1
+
+6,1
+
+5,1
+
+70
+60
+
+30
+
+17,3
+
+10,4
+
+17,3
+
+17,1
+
+10
+
+29,6
+
+19,5
+
+21,1
+
+20,3
+
+22,2
+
+23,2
+
+23,9
+
+24,1
+
+24,4
+
+5,0
+
+22,6
+
+20
+24,6
+
+3,6
+
+18,2
+9,0
+
+0
+
+abr-21 may-21 jun-21 jul-21 ago-21 sep-21 oct-21 nov-21 dic-21 ene-22 feb-22 mar-22 abr-22
+
+Fuente: BCRA.
+
+7. Moneda extranjera
+En el segmento en moneda extranjera, los principales activos y pasivos de las entidades financieras presentaron variaciones acotadas. En efecto, el saldo promedio mensual de los depósitos del sector privado
+se ubicó en US$15.334 millones en abril, lo que significó un incremento de US$93 millones respecto a marzo.
+La suba estuvo explicada por los depósitos a la vista de personas humanas de hasta US$250.000 y por las
+colocaciones a plazo de personas jurídicas de más de US$ 1 millón. Por otra parte, el saldo promedio mensual de los préstamos al sector privado fue de US$3.780 millones, lo que implicó una caída de US$74 millones respecto a marzo (ver Gráfico 7.1). Esta contracción se explicó por las líneas destinadas a la prefinanciación de exportaciones y, en menor medida, por las financiaciones con tarjetas de crédito.
+La liquidez de las entidades financieras en el segmento en moneda extranjera se ubicó en 82,5% de los depósitos de abril, registrando un leve descenso (0,7 p.p.). Dentro de sus componentes, la caída se explicó fundamentalmente por la variación del efectivo en bancos, dado que el saldo en cuenta corriente en el BCRA se
+mantuvo prácticamente sin cambios (ver Gráfico 7.2).
+Gráfico 7.1 | Saldo de depósitos y préstamos en moneda
+extranjera del sector privado
+
+Gráfico 7.2 | Liquidez en moneda extranjera de las entidades
+financieras
+
+miles de
+millones de US$
+
+% de los
+depósitos
+
+25
+Préstamos
+
+80
+
+Depósitos
+
+Efectivo en Bancos US$
+
+CC BCRA US$
+
+Liquidez US$
+82,9
+
+82,7
+
+83,2
+
+82,5
+
+76,0
+
+76,4
+
+80,6
+
+75,8
+
+79,8
+
+74,6
+
+78,0
+
+82,0
+
+57,5
+
+54,0
+
+55,8
+
+56,6
+
+58,4
+
+60,5
+
+61,1
+
+62,9
+
+62,2
+
+63,5
+
+64,1
+
+63,6
+
+63,5
+
+19,4
+
+20,6
+
+19,9
+
+19,4
+
+18,0
+
+17,5
+
+18,7
+
+17,8
+
+19,9
+
+19,4
+
+18,6
+
+19,5
+
+19,0
+
+76,9
+
+70
+
+20
+60
+
+15
+
+15,3
+
+50
+40
+
+10
+
+30
+20
+
+5
+
+0
+dic-19 mar-20 jun-20 sep-20 dic-20 mar-21 jun-21 sep-21 dic-21 mar-22
+Fuente: BCRA.
+
+3,7
+
+10
+0
+
+abr-21 may-21 jun-21 jul-21 ago-21 sep-21 oct-21 nov-21 dic-21 ene-22 feb-22 mar-22 abr-22
+
+Fuente: BCRA.
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 9
+
+Durante abril tuvieron lugar algunos cambios normativos en materia cambiaria. Por un lado, con el objetivo de
+mejorar el acceso de divisas para ciertos sectores que alertaban la falta de insumos esenciales, se dispuso que
+las importaciones correspondientes a ciertas posiciones arancelarias que tengan asociada una declaración en
+el Sistema Integral de Monitoreo de Importaciones (SIMI) categoría C en estado “SALIDA”, tendrán acceso al
+mercado de cambios en las mismas condiciones que una SIMI categoría A por un monto límite calculado en
+base a los requerimientos habituales del importador, siempre que se cumplan ciertas condiciones. En caso de
+no cumplirse dichas condiciones, la forma de acceso al mercado de cambios será la correspondiente para una
+SIMI categoría B8.
+Las Reservas Internacionales del BCRA finalizaron abril con un saldo de US$42.007 millones, reflejando una
+disminución de US$1.131 millones respecto al término de marzo (ver Gráfico 7.3). La disminución se explicó
+por las pérdidas por valuación de los activos externos netos (US$1.087 millones) y por el pago de capital
+realizado al Fondo Monetario Internacional (FMI) por US$687 millones al final de mes. Estos efectos se vieron parcialmente compensados por la compra neta de divisas al sector privado y las cuentas de efectivo mínimo.
+Finalmente, el tipo de cambio nominal (TCN) bilateral respecto del dólar estadounidense aumentó 3,5% en
+abril para ubicarse, en promedio, en $113,18/US$ (ver Gráfico 7.4). Dado que a lo largo del mes se aceleró el
+ritmo de depreciación de la moneda doméstica, la variación punta de abril resultó superior (3,9%). De este
+modo, el ritmo de depreciación de la moneda doméstica va convergiendo gradualmente a niveles más compatibles con la tasa de inflación, con el objetivo de preservar el Índice de Tipo de Cambio Real Multilateral
+(ITCRM) en torno a niveles competitivos. Así, se busca fortalecer la posición de Reservas Internacionales,
+sobre la base del ingreso genuino de divisas provenientes del sector externo.
+
+Gráfico 7.3 | Reservas Internacionales
+Saldo diario
+
+4,5
+
+Pago al
+FMI
+
+3,0
+2,5
+
+3,5
+
+3,5
+
+2,8
+
+45
+
+4,0
+
+2,4
+
+Primer
+desembolso PFE
+y Pago al FMI
+
+2,7
+
+Pago al
+FMI
+
+Pago al
+FMI
+
+3,9
+
+Asignación
+DEGs
+
+var. % prom.
+mensual
+Pago al
+FMI
+
+3,4
+
+Pago al
+FMI
+
+50
+
+3,4
+
+miles de
+millones de US$
+
+Gráfico 7.4 | Variación del tipo de cambio nominal bilateral
+con Estados Unidos
+
+1,1
+
+1,1
+
+1,0
+
+1,0
+
+1,0
+
+1,5
+
+1,0
+
+1,2
+
+1,5
+
+1,5
+
+1,8
+
+2,0
+
+2,0
+
+40
+
+0,5
+
+35
+dic-20
+
+0,0
+
+mar-21
+
+jun-21
+
+Fuente: BCRA.
+
+sep-21
+
+dic-21
+
+mar-22
+
+dic-20
+
+abr-21
+
+ago-21
+
+dic-21
+
+abr-22
+
+Fuente: BCRA.
+
+8 Comunicación “A” 7488.
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 10
+
+8. Resumen normativo
+Fecha
+de emisión
+
+7-abr-22
+
+Norma
+
+Com. “A” 7488
+
+Descripción
+Como complemento de la Comunicación "A" 7466, se dispuso que las importaciones correspondientes a ciertas posiciones arancelarias que incluyen exclusivamente insumos y bienes intermedios que tengan asociada una declaración SIMI categoría C en estado “SALIDA”, tendrán acceso al mercado de cambios en las mismas condiciones que una SIMI categoría A por un monto
+límite calculado en base a los requerimientos habituales del importador, en la medida en que se
+cumplan ciertas condiciones. En primer lugar, se deberá dejar constancia de que las existencias
+de las materias primas y/o de los bienes intermedios o finales elaborados a partir de éstas no
+superarán los niveles que se requiere para su actividad normal. Además, para tener acceso al mercado de cambios en las condiciones mencionadas, el importador o su grupo económico no deben
+haber rechazado participar o incumplido las condiciones del acuerdo de precios al que fueran convocados por el Gobierno Nacional, en caso de que les fuera solicitado. Si no se cumpliesen las
+condiciones previstas, la forma de acceso al mercado de cambios será la correspondiente para
+una SIMI categoría B. Cabe recordar que estas categorías hacen referencia a la forma de acceso
+al mercado de cambios cuando se trata de bienes importados para los que se requiere contar con
+la declaración en el Sistema Integral de Monitoreo de Importaciones (SIMI) y no quedan comprendidos en los plazos previstos en la regulación cambiaria.
+Finalmente, se establecen ciertas condiciones bajo las cuales las entidades podrán considerar
+cumplimentado el plazo que debe transcurrir desde el registro de ingreso aduanero de los bienes
+para poder acceder al mercado de cambios para cancelar deudas comerciales con acreedores
+del exterior (o, en caso de que se trate de una entidad local, para cancelar líneas de crédito del
+exterior) aplicadas a la financiación de importaciones de bienes.
+Con vigencia a partir del 18 de abril del 2022, la tasa mínima de interés de los depósitos a plazo
+fijo constituidos por personas humanas en la entidad financiera que no superen en total $10 millones a la fecha de su constitución se elevó de 97,75% a 97,87 % de la tasa de Política Monetaria
+del día anterior a aquél en el que se realicen las imposiciones, o la última divulgada en su caso.
+Para el resto de los depósitos, pasó de 93,26% a 93,62% de dicha tasa. En el caso de los depósitos
+con opción de cancelación anticipada, la tasa fija de precancelación será un 87,23% de la Tasa
+de Política Monetaria (hasta esta normativa, era del 86,52%).
+
+13-abr-22
+
+Com. “A” 7491
+Por su parte, con vigencia para las financiaciones acordadas a partir del 18 de abril del 2022, se
+incrementó del 43% al 45,50 % nominal anual fija la tasa prevista para las financiaciones de capital de trabajo y al descuento de cheques de pago diferido y Facturas de Crédito Electrónicas
+MiPyME, en el marco de la “Línea de financiamiento para la inversión productiva de MiPyME.
+Finalmente, se dispuso que la exigencia en promedio en pesos de efectivo mínimo se reducirá en
+un importe equivalente al 34 % del saldo de las financiaciones destinadas a proyectos de inversión
+en el marco de esa Línea.
+
+28-abr-22
+
+Com. “A” 7497
+
+Se dispuso que la facilidad de refinanciación de cuotas prevista para los clientes que sean empleadores alcanzados por el Programa de Recuperación Productiva II, esto es, la incorporación
+de las cuotas impagas correspondientes a vencimientos que operen desde el 14 de mayo del 2021,
+en el mes siguiente al final de la vida del crédito, comprenda exclusivamente a aquellas cuotas
+pendientes de pago de financiaciones desembolsadas hasta el 28 de abril del 2022. Desde el 1
+de junio del 2022, se excluirá de este tratamiento de refinanciación a las cuotas que ya hubieran
+sido objeto de tal tratamiento.
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 11
+
+9. Indicadores monetarios y financieros
+Cifras en millones, expresadas en la moneda de origen. Cifras provisorias y sujetos a revisión.
+Promedios mensuales
+
+Variaciones porcentuales promedio de abr-22
+
+Principales variables monetarias vinculadas al BCRA
+
+mensual
+abr-22
+
+Base monetaria
+
+mar-22
+
+feb-22
+
+dic-21
+
+% del PIB
+
+acumulado en 2022
+
+interanual
+
+abr-21
+Nominal s.o.
+
+Real s.e.
+
+Nominal s.o.
+
+Real s.e.
+
+Nominal
+
+Real
+
+abr-22
+
+dic-21
+
+3.628.710
+
+3.660.266
+
+3.750.943
+
+3.394.480
+
+2.515.131
+
+-0,9%
+
+-5,0%
+
+6,9%
+
+-7,4%
+
+44,3%
+
+-9,3%
+
+5,3%
+
+6,0%
+
+2.688.459
+
+2.674.269
+
+2.686.579
+
+2.504.731
+
+1.804.298
+
+0,5%
+
+-3,2%
+
+7,3%
+
+-7,4%
+
+49,0%
+
+-6,4%
+
+4,0%
+
+4,5%
+
+Circulante en poder del público
+
+2.393.635
+
+2.392.878
+
+2.416.993
+
+2.230.702
+
+1.569.154
+
+0,0%
+
+-3,4%
+
+7,3%
+
+-6,9%
+
+52,5%
+
+-4,2%
+
+3,6%
+
+4,0%
+
+Efectivo en entidades financieras
+
+294.850
+
+281.392
+
+269.586
+
+274.029
+
+235.144
+
+4,8%
+
+-1,0%
+
+7,6%
+
+-11,4%
+
+25,4%
+
+-21,2%
+
+0,4%
+
+0,5%
+
+940.252
+
+985.997
+
+1.064.364
+
+889.749
+
+710.833
+
+-4,6%
+
+-9,9%
+
+5,7%
+
+-13,0%
+
+32,3%
+
+-16,9%
+
+1,4%
+
+1,6%
+
+5.066.515
+
+4.803.021
+
+4.652.744
+
+4.506.696
+
+3.338.691
+
+5,5%
+
+-0,3%
+
+12,4%
+
+-7,4%
+
+51,8%
+
+-4,6%
+
+7,4%
+
+6,5%
+
+564.228
+
+649.856
+
+922.635
+
+2.366.670
+
+1.379.466
+
+-13,2%
+
+-17,9%
+
+-76,2%
+
+-80,4%
+
+-59,1%
+
+-74,3%
+
+0,8%
+
+3,4%
+
+1 día
+
+564.228
+
+649.856
+
+922.635
+
+110.546
+
+65.734
+
+-13,2%
+
+-17,9%
+
+410,4%
+
+320,2%
+
+758,3%
+
+439,3%
+
+0,8%
+
+0,2%
+
+7 días
+
+0
+
+0
+
+0
+
+2.256.124
+
+1.313.732
+
+-10,0%
+
+-14,9%
+
+-100,0%
+
+-100,0%
+
+-100,0%
+
+-100,0%
+
+0,0%
+
+3,3%
+
+3.952.700
+
+3.804.296
+
+3.667.847
+
+2.140.026
+
+1.959.224
+
+3,9%
+
+-1,8%
+
+84,7%
+
+52,1%
+
+101,7%
+
+26,8%
+
+5,7%
+
+3,1%
+
+Stock de LELIQ a 28 días
+
+3.576.320
+
+3.427.949
+
+3.293.933
+
+2.140.026
+
+1.959.224
+
+4,3%
+
+-1,4%
+
+67,1%
+
+37,6%
+
+82,5%
+
+14,7%
+
+5,2%
+
+3,1%
+
+Stock de LELIQ a 180 días
+
+376.379
+
+376.347
+
+373.914
+
+-
+
+-
+
+0,0%
+
+-5,5%
+
+-
+
+-
+
+-
+
+-
+
+0,5%
+
+-
+
+549.587
+
+348.869
+
+62.263
+
+-
+
+-
+
+57,5%
+
+48,9%
+
+-
+
+-
+
+-
+
+-
+
+0,8%
+
+-
+
+43.011
+
+38.511
+
+37.252
+
+40.584
+
+40.005
+
+11,7%
+
+-
+
+6,0%
+
+-
+
+7,5%
+
+-
+
+7,1%
+
+7,5%
+
+Nominal
+
+Contribución
+
+Nominal
+
+Contribución
+
+Nominal
+
+Contribución
+
+Nominal
+
+Contribución
+
+-31.556
+
+-0,9%
+
+-56.923
+
+-1,5%
+
+234.230
+
+6,9%
+
+1.113.579
+
+44,3%
+
+Compra de divisas al sector privado y otros
+
+-2.803
+
+-0,1%
+
+-3.293
+
+-0,1%
+
+-11.625
+
+-0,3%
+
+178.835
+
+7,1%
+
+Compra de divisas al Tesoro Nacional
+
+-23.532
+
+-0,6%
+
+-147.613
+
+-4,0%
+
+-177.000
+
+-5,2%
+
+-11.066
+
+-0,4%
+
+Adelantos Transitorios y Transferencia de Utilidades al Gob. Nac.
+
+5.333
+
+0,1%
+
+111.591
+
+3,0%
+
+520.633
+
+15,3%
+
+1.676.145
+
+66,6%
+
+Otras operaciones de sector público
+
+132.842
+
+3,6%
+
+-40.705
+
+-1,1%
+
+-79.737
+
+-2,3%
+
+-114.752
+
+-4,6%
+
+Instrumentos de regulación monetaria
+
+-133.608
+
+-3,7%
+
+77.610
+
+2,1%
+
+70.873
+
+2,1%
+
+-127.614
+
+-5,1%
+
+Otros
+
+-9.788
+
+-0,3%
+
+-54.513
+
+-1,5%
+
+-88.913
+
+-2,6%
+
+-487.969
+
+-19,4%
+
+Circulación monetaria
+
+Cuenta corriente en el BCRA
+Pasivos Remunerados del BCRA (VN $)
+Pases Pasivos
+
+Stock de LELIQ
+
+Stock de NOTALIQ
+Reservas internacionales del BCRA en dólares
+
+Factores de variación promedio mensual
+Base monetaria
+
+Reservas Internacionales del BCRA
+
+Mensual
+
+Trimestral
+
+Acumulado 2022
+
+Interanual
+
+4.500
+
+11,7%
+
+4.047
+
+10,4%
+
+2.427
+
+6,0%
+
+3.006
+
+7,5%
+
+Compra de divisas
+
+-25
+
+-0,1%
+
+-37
+
+-0,1%
+
+-118
+
+-0,3%
+
+2.019
+
+5,0%
+
+Organismos internacionales
+
+4.949
+
+12,9%
+
+5.249
+
+13,5%
+
+3.849
+
+9,5%
+
+3.876
+
+9,7%
+
+Otras operaciones del sector público
+
+-8
+
+0,0%
+
+-583
+
+-1,5%
+
+11
+
+0,0%
+
+2.509
+
+6,3%
+
+Efectivo mínimo
+
+-17
+
+0,0%
+
+-201
+
+-0,5%
+
+365
+
+0,9%
+
+1.070
+
+2,7%
+
+Resto (incl. valuación tipo de cambio)
+
+-399
+
+-1,0%
+
+-380
+
+-1,0%
+
+-1.680
+
+-4,1%
+
+-6.468
+
+-16,2%
+
+Nota: El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+
+Requerimiento e Integración de Efectivo Mínimo
+
+abr-22
+
+mar-22
+
+feb-22
+
+% de depósitos totales en pesos
+
+Moneda Nacional
+Exigencia neta de deducciones
+
+22,2
+
+23,0
+
+23,5
+
+Integración en cuentas corrientes
+
+8,4
+
+9,2
+
+10,3
+
+Integración LELIQ
+
+19,5
+
+19,3
+
+19,0
+
+Integración BOTE 2022
+
+3,6
+
+3,8
+
+3,6
+
+Integración Resto Títulos Públicos
+
+5,9
+
+4,6
+
+4,0
+
+Moneda Extranjera
+
+% de depósitos totales en moneda extranjera
+
+Exigencia
+
+24,0
+
+24,0
+
+24,0
+
+Integración (incluye defecto de aplicación de recursos)
+
+63,5
+
+63,6
+
+64,1
+
+Posición (1)
+
+39,5
+
+39,6
+
+40,1
+
+(1) Posición = Integración - Exigencia
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 12
+
+Cifras en millones, expresadas en la moneda de origen. Cifras provisorias y sujetos a revisión.
+Promedios mensuales
+Principales variables monetarias y del sistema financiero
+
+Variaciones porcentuales promedio de abr-22
+
+abr-22
+
+mar-22
+
+feb-22
+
+dic-21
+
+abr-21
+
+10.993.624
+
+10.554.365
+
+10.181.886
+
+9.584.937
+
+8.888.630
+
+8.487.669
+
+8.251.959
+
+7.725.173
+
+Depósitos a la vista del sector privado
+
+4.310.886
+
+4.185.714
+
+4.169.116
+
+No Remunerados (Transaccionales)
+
+3.479.259
+
+3.369.080
+
+Remunerados
+
+831.627
+
+Depósitos a plazo fijo y otros del sector privado
+Plazo fijo
+
+Mensual
+
+% del PIB4
+
+Acumulado en 2022
+
+Interanual
+
+abr-22
+
+dic-21
+
+-1,6%
+
+16,1%
+
+17,3%
+
+0,5%
+
+13,1%
+
+14,0%
+
+62,9%
+
+2,3%
+
+6,5%
+
+7,0%
+
+-2,5%
+
+60,2%
+
+0,7%
+
+5,3%
+
+5,6%
+
+2,5%
+
+-15,7%
+
+75,2%
+
+10,1%
+
+1,2%
+
+1,5%
+
+1,1%
+
+26,1%
+
+-1,8%
+
+57,4%
+
+-1,1%
+
+6,6%
+
+6,9%
+
+6,5%
+
+1,2%
+
+26,8%
+
+-1,5%
+
+57,8%
+
+-0,8%
+
+6,4%
+
+6,7%
+
+2.679.468
+
+5,8%
+
+0,5%
+
+25,4%
+
+-2,6%
+
+55,5%
+
+-2,3%
+
+6,0%
+
+6,3%
+
+159.650
+
+118.502
+
+19,9%
+
+13,9%
+
+56,5%
+
+21,6%
+
+110,9%
+
+32,5%
+
+0,4%
+
+0,3%
+
+117.771
+
+102.680
+
+83.545
+
+16,6%
+
+10,7%
+
+48,2%
+
+15,1%
+
+82,2%
+
+14,5%
+
+0,2%
+
+0,2%
+
+77.866
+
+68.938
+
+56.970
+
+34.957
+
+25,5%
+
+19,2%
+
+71,5%
+
+33,2%
+
+179,5%
+
+75,6%
+
+0,1%
+
+0,1%
+
+162.246
+
+157.150
+
+156.737
+
+148.056
+
+110.871
+
+3,2%
+
+-2,4%
+
+9,6%
+
+-9,8%
+
+46,3%
+
+-8,0%
+
+0,2%
+
+0,3%
+
+2.104.994
+
+2.066.697
+
+1.929.927
+
+1.859.764
+
+1.463.548
+
+1,9%
+
+-3,7%
+
+13,2%
+
+-6,8%
+
+43,8%
+
+-9,6%
+
+3,1%
+
+3,4%
+
+Nominal s.o.
+
+Real s.e.
+
+Nominal s.o.
+
+Real s.e.
+
+Nominal
+
+Real
+
+7.018.952
+
+4,2%
+
+-0,7%
+
+14,7%
+
+-4,2%
+
+56,6%
+
+5.555.404
+
+4,7%
+
+0,1%
+
+15,1%
+
+-3,5%
+
+60,0%
+
+4.094.761
+
+2.646.564
+
+3,0%
+
+-0,9%
+
+5,3%
+
+-5,2%
+
+3.368.058
+
+3.283.024
+
+2.171.867
+
+3,3%
+
+-0,2%
+
+6,0%
+
+816.634
+
+801.058
+
+811.737
+
+474.697
+
+1,8%
+
+-3,7%
+
+4.577.744
+
+4.301.955
+
+4.082.843
+
+3.630.412
+
+2.908.840
+
+6,4%
+
+4.415.498
+
+4.144.804
+
+3.926.106
+
+3.482.356
+
+2.797.970
+
+No Ajustables por CER/UVA
+
+4.165.601
+
+3.936.370
+
+3.739.397
+
+3.322.706
+
+Ajustables por CER/UVA
+
+249.896
+
+208.434
+
+186.709
+
+Tradicionales
+
+152.194
+
+130.569
+
+Precancelables
+
+97.702
+
+Segmento en moneda doméstica
+Depósitos Totales del sector no financiero en pesos 1
+Depósitos del sector privado
+
+Otros depósitos
+Depósitos del sector público 2
+Agregados monetarios
+M2 Total
+
+7.505.986
+
+7.397.935
+
+7.353.617
+
+7.120.609
+
+4.819.702
+
+1,5%
+
+-2,5%
+
+5,4%
+
+-7,3%
+
+55,7%
+
+-2,1%
+
+11,2%
+
+12,4%
+
+M3 Total
+
+13.524.855
+
+13.051.407
+
+12.687.682
+
+11.905.375
+
+8.648.806
+
+3,6%
+
+-1,2%
+
+13,6%
+
+-3,2%
+
+56,4%
+
+-1,7%
+
+19,9%
+
+21,2%
+
+M2 privado
+
+6.704.521
+
+6.578.592
+
+6.586.109
+
+6.325.463
+
+4.215.717
+
+1,9%
+
+-1,9%
+
+6,0%
+
+-7,7%
+
+59,0%
+
+-0,1%
+
+10,0%
+
+11,1%
+
+M2 privado transaccional3
+
+5.872.894
+
+5.761.958
+
+5.785.051
+
+5.513.726
+
+3.741.021
+
+1,9%
+
+-1,5%
+
+6,5%
+
+-4,3%
+
+57,0%
+
+-1,4%
+
+8,9%
+
+9,5%
+
+M3 privado
+
+11.282.265
+
+10.880.546
+
+10.668.951
+
+9.955.875
+
+7.124.558
+
+3,7%
+
+-1,2%
+
+13,3%
+
+-5,4%
+
+58,4%
+
+-0,5%
+
+16,5%
+
+18,0%
+
+4.637.653
+
+4.417.688
+
+4.237.729
+
+4.058.133
+
+2.929.251
+
+5,0%
+
+-0,6%
+
+14,3%
+
+-3,3%
+
+58,3%
+
+-0,5%
+
+6,8%
+
+7,2%
+
+4.583.778
+
+4.367.215
+
+4.186.271
+
+4.003.444
+
+2.885.018
+
+5,0%
+
+-0,6%
+
+14,5%
+
+-3,0%
+
+58,9%
+
+-0,2%
+
+6,7%
+
+7,1%
+
+Adelantos
+
+457.328
+
+444.091
+
+412.402
+
+392.585
+
+261.859
+
+3,0%
+
+-0,3%
+
+16,5%
+
+-1,3%
+
+74,6%
+
+9,7%
+
+0,7%
+
+0,7%
+
+Documentos
+
+1.174.540
+
+1.098.298
+
+1.058.627
+
+1.010.395
+
+651.810
+
+6,9%
+
+-0,4%
+
+16,2%
+
+2,0%
+
+80,2%
+
+13,2%
+
+1,7%
+
+1,8%
+
+Hipotecarios
+
+311.638
+
+302.459
+
+294.738
+
+280.283
+
+228.411
+
+3,0%
+
+-3,0%
+
+11,2%
+
+-8,7%
+
+36,4%
+
+-14,3%
+
+0,4%
+
+0,5%
+
+Prendarios
+
+288.173
+
+267.475
+
+255.206
+
+229.234
+
+126.492
+
+7,7%
+
+2,4%
+
+25,7%
+
+6,9%
+
+127,8%
+
+43,1%
+
+0,4%
+
+0,4%
+
+Personales
+
+776.918
+
+743.063
+
+713.250
+
+665.885
+
+497.919
+
+4,6%
+
+-1,7%
+
+16,7%
+
+-4,9%
+
+56,0%
+
+-2,0%
+
+1,1%
+
+1,2%
+
+Tarjetas de crédito
+
+1.313.827
+
+1.273.477
+
+1.219.582
+
+1.198.243
+
+935.268
+
+3,2%
+
+0,0%
+
+9,6%
+
+-4,4%
+
+40,5%
+
+-11,7%
+
+1,9%
+
+2,1%
+
+Otros
+
+261.355
+
+238.351
+
+232.465
+
+226.818
+
+183.259
+
+9,7%
+
+-0,8%
+
+15,2%
+
+-6,2%
+
+42,6%
+
+-10,4%
+
+0,4%
+
+0,4%
+
+53.876
+
+50.473
+
+51.458
+
+54.689
+
+44.233
+
+6,7%
+
+0,9%
+
+-1,5%
+
+-18,9%
+
+21,8%
+
+-23,5%
+
+0,1%
+
+0,1%
+
+18.433
+
+18.405
+
+18.477
+
+18.237
+
+18.546
+
+0,2%
+
+-
+
+1,1%
+
+-
+
+-0,6%
+
+-
+
+3,1%
+
+3,4%
+
+15.334
+
+15.241
+
+15.249
+
+15.255
+
+15.964
+
+0,6%
+
+-
+
+0,5%
+
+-
+
+-3,9%
+
+-
+
+2,5%
+
+2,8%
+
+a la vista
+
+11.412
+
+11.351
+
+11.313
+
+11.233
+
+11.674
+
+0,5%
+
+-
+
+1,6%
+
+-
+
+-2,2%
+
+-
+
+1,9%
+
+2,1%
+
+a plazo fijo y otros
+
+3.922
+
+3.890
+
+3.937
+
+4.022
+
+4.289
+
+0,8%
+
+-
+
+-2,5%
+
+-
+
+-8,6%
+
+-
+
+0,6%
+
+0,7%
+
+3.099
+
+3.165
+
+3.228
+
+2.982
+
+2.583
+
+-2,1%
+
+-
+
+3,9%
+
+-
+
+20,0%
+
+-
+
+0,6%
+
+0,6%
+
+3.903
+
+3.979
+
+3.974
+
+4.268
+
+5.507
+
+-1,9%
+
+-
+
+-8,5%
+
+-
+
+-29,1%
+
+-
+
+0,6%
+
+0,8%
+
+3.780
+
+3.854
+
+3.847
+
+4.127
+
+5.373
+
+-1,9%
+
+-
+
+-8,4%
+
+-
+
+-29,7%
+
+-
+
+0,6%
+
+0,8%
+
+Documentos
+
+2.518
+
+2.506
+
+2.475
+
+2.729
+
+3.779
+
+0,5%
+
+-
+
+-7,7%
+
+-
+
+-33,4%
+
+-
+
+0,4%
+
+0,5%
+
+Tarjetas de Crédito
+
+190
+
+201
+
+199
+
+137
+
+64
+
+-5,5%
+
+-
+
+38,8%
+
+-
+
+194,8%
+
+-
+
+0,0%
+
+0,0%
+
+Resto
+
+1.072
+
+1.147
+
+1.173
+
+1.261
+
+1.530
+
+-6,5%
+
+-
+
+-15,0%
+
+-
+
+-29,9%
+
+-
+
+0,2%
+
+0,2%
+
+124
+
+125
+
+127
+
+141
+
+134
+
+-0,8%
+
+-
+
+-12,3%
+
+-
+
+-7,8%
+
+-
+
+0,0%
+
+0,0%
+
+Agregados monetarios privados
+
+Préstamos Totales al sector no financiero en pesos
+Préstamos al sector privado no financiero
+
+Préstamos al sector público no financiero
+
+Segmento en moneda extranjera1
+Depósitos del sector no financiero en dólares
+Depósitos del sector privado no financiero en dólares
+
+Depósitos del sector público no financiero en dólares
+Préstamos al sector no financiero en dólares
+Préstamos al sector privado no financiero en dólares
+
+Préstamos al sector público no financiero en dólares
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros.
+2 Neto de la utilización de fondos unificados.
+3 Excluye respecto del M2 privado los depósitos a la vista remunerados.
+4 Se calcula en base a la serie sin estacionalidad del mes y al PIB sin estacionalidad estimado promedio móvil de 3 meses.
+Nota: Las definiciones de los agregados monetarios se pueden encontrar en el Glosario
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 13
+
+Tasas en porcentaje nominal anual (salvo especificación en contrario) y montos en millones. Promedios mensuales, en el caso de tasas ponderado por monto.
+Tasas de Interés de instrumentos de regulación monetaria
+
+abr-22
+
+TEA abr-22
+
+mar-22
+
+feb-22
+
+dic-21
+
+abr-21
+
+35,15
+
+42,10
+
+33,79
+
+32,59
+
+32,00
+
+32,00
+
+48,02
+45,58
+50,58
+
+61,58
+56,52
+64,26
+
+44,87
+43,08
+47,73
+
+43,29
+40,98
+45,18
+
+42,70
+38,00
+
+42,70
+38,00
+abr-21
+
+Tasas de pases BCRA
+Pasivos 1 día
+Activos 1 día
+Tasa LELIQ a 28 días
+Tasa LELIQ a 180 días
+
+abr-22
+
+TEA abr-22
+
+mar-22
+
+feb-22
+
+dic-21
+
+Tasas de pases entre terceros rueda REPO a 1 día
+
+Tasas de Interés del Mercado Interbancario
+
+36,04
+
+43,37
+
+33,35
+
+32,31
+
+30,98
+
+32,90
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+
+26.244
+
+14.420
+
+12.058
+
+4.489
+
+5.724
+
+Call en pesos (a 1 día hábil)
+Tasa
+
+35,06
+
+Monto operado
+
+23.254
+Tasas de Interés Pasivas
+
+41,97
+
+33,14
+
+31,08
+
+30,46
+
+31,33
+
+18.357
+
+17.276
+
+19.687
+
+14.314
+
+abr-22
+
+TEA abr-22
+
+mar-22
+
+feb-22
+
+dic-21
+
+abr-21
+
+30,06
+
+34,57
+
+28,57
+
+27,60
+
+28,87
+
+29,35
+
+Personas humanas hasta $1 millón (30-35 días)1
+
+44,51
+
+54,83
+
+41,80
+
+39,60
+
+36,29
+
+36,34
+
+TM20 Total (más de $20 millones, 30-35 días)
+
+41,84
+
+50,88
+
+39,10
+
+36,83
+
+33,25
+
+33,06
+
+TM20 Bancos Privados (más de $20 millones, 30-35 días)
+
+42,58
+
+51,97
+
+39,84
+
+37,58
+
+33,98
+
+33,87
+
+BADLAR Total (más de $1 millón, 30-35 días)
+
+42,33
+
+51,60
+
+39,60
+
+37,36
+
+33,34
+
+33,13
+
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+43,21
+
+52,91
+
+40,48
+
+38,28
+
+34,20
+
+34,08
+
+41,00
+
+49,67
+
+38,50
+
+36,50
+
+30,50
+
+30,50
+
+abr-22
+
+TEA abr-22
+
+mar-22
+
+feb-22
+
+dic-21
+
+abr-21
+
+44,43
+
+55,90
+
+43,00
+
+42,05
+
+40,46
+
+41,76
+
+38,89
+
+47,32
+
+37,19
+
+35,96
+
+35,36
+
+36,62
+
+Documentos a sola firma
+
+39,60
+
+47,65
+
+36,47
+
+35,74
+
+34,78
+
+36,67
+
+Hipotecarios
+
+32,01
+
+37,16
+
+32,66
+
+30,87
+
+29,71
+
+30,50
+
+Prendarios
+
+29,67
+
+34,06
+
+28,25
+
+29,19
+
+28,16
+
+29,06
+
+Personales
+
+58,02
+
+76,26
+
+55,92
+
+55,84
+
+53,00
+
+55,44
+
+Tarjetas de crédito
+
+47,86
+
+59,91
+
+46,15
+
+45,82
+
+42,87
+
+42,53
+
+abr-22
+
+TEA abr-22
+
+mar-22
+
+feb-22
+
+dic-21
+
+abr-21
+
+Depósitos a plazo fijo en dólares (30 a 44 días)
+
+0,34
+
+0,34
+
+0,38
+
+0,36
+
+0,37
+
+0,38
+
+Documentos a sola firma en dólares
+
+3,49
+
+3,55
+
+3,04
+
+3,70
+
+5,97
+
+3,92
+
+abr-22
+
+Var. Mensual (%)
+
+mar-22
+
+feb-22
+
+dic-21
+
+abr-21
+
+113,18
+115,31
+
+3,48
+3,36
+
+109,37
+111,56
+
+106,38
+108,77
+
+101,88
+104,27
+
+92,73
+95,28
+
+23,83
+122,51
+
+8,39
+1,74
+
+21,99
+120,42
+
+20,47
+120,74
+
+18,01
+115,14
+
+16,64
+110,86
+
+Depósitos a la Vista
+Remunerados
+Plazo Fijo
+
+Tasa de precancelación de depósitos en UVA
+Tasas de Interés Activas
+Préstamos al sector privado no financiero en pesos
+Adelantos en cuenta corriente
+1 a 7 días —con acuerdo a empresas— más de $10 millones
+
+Tasas de interés del segmento en moneda extranjera
+
+Tipo de Cambio
+TCN peso/ dólar
+Mayorista (Com. "A" 3.500)
+Minorista2
+TCN peso/ real
+TCN peso/ euro
+ITCNM
+
+775,00
+
+3,99
+
+745,24
+
+721,96
+
+672,89
+
+625,75
+
+ITCRM
+
+100,55
+
+-0,94
+
+101,51
+
+103,02
+
+102,60
+
+117,80
+
+1 La tasa de interés observada no coincide necesariamiente con la tasa de interés mínima garantizada porque incluye los depósitos de hasta $1 millón de personas que, en total, en la entidad financiera superan el millón de pesos.
+La tasa de interés mínima garantizada aplica a todos los plazos fijos de un depositante en la medida en que el total de plazos fijos en dicha entidad no supere el millón de pesos.
+2 El Tipo de Cambio Minorista de Referencia ofrecido en la Ciudad Autónoma de Buenos Aires se calcula considerando los tipos de cambio comprador y vendedor anotados por las entidades adheridas, ponderados por su
+participación en el mercado minorista. (Comunicación "B " 9791)
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 14
+
+Glosario
+ANSES: Administración Nacional de Seguridad Social.
+AFIP: Administración Federal de Ingresos Públicos.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35
+días de plazo.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en el BCRA.
+CC BCRA: Depósitos en cuenta corriente en el BCRA.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEG: Derechos Especiales de Giro.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+FCI: Fondo Común de Inversión.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales.
+IPC: Índice de Precios al Consumidor.
+ITCNM: Índice de Tipo de Cambio Nominal Multilateral.
+ITCRM: Índice de Tipo de Cambio Real Multilateral.
+LEBAC: Letras del Banco Central.
+LELIQ: Letras de Liquidez del BCRA.
+LFIP: Línea de Financiamiento a la Inversión Productiva.
+M2 Total: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en
+pesos y los depósitos a la vista en pesos del sector público y privado no financiero.
+M2 privado: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en
+pesos y los depósitos a la vista en pesos del sector privado no financiero.
+M2 privado transaccional: Medios de pago, comprende el circulante en poder del público, los cheques
+cancelatorios en pesos y los depósitos a la vista no remunerados en pesos del sector privado no financiero.
+M3 Total: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques
+cancelatorios en pesos y el total de depósitos en pesos del sector público y privado no financiero.
+M3 privado: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques
+cancelatorios en pesos y el total de depósitos en pesos del sector privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+MM: Money Market.
+n.a.: nominal annual.
+e.a.: efectiva anual.
+NOCOM: Notas de Compensación de efectivo.
+ON: Obligación Negociable.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+PSP: Proveedor de Servicios de Pago.
+p.p.: Puntos porcentuales.
+MiPyMEs: Micro, Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+s.e.: sin estacionalidad.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+SIMPES: Sistema Integral de Monitoreo de Pagos al Exterior de Servicios.
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 15
+
+TCN: Tipo de Cambio Nominal.
+TIR: Tasa Interna de Retorno.
+TM20: Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35
+días de plazo.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo.
+
+Informe Monetario Mensual | Abril de 2022 | BCRA | 16
+
+

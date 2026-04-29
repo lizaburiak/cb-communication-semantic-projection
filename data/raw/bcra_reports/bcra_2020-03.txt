@@ -1,0 +1,2142 @@
+Informe Monetario
+Mensual
+Marzo de 2020
+
+Informe Monetario Mensual
+Marzo 2020
+
+1. Síntesis
+
+
+Tras la declaración del llamado coronavirus (COVID-19) como pandemia, en nuestro país, comenzaron a adoptarse medidas para mitigar
+la propagación del virus. Entre ellas, el 16 de marzo se dispuso el otorgamiento de licencias y la modalidad de trabajo remoto para empleados de los sectores público y privado y a partir del 20 de marzo se dispuso el “aislamiento social, preventivo y obligatorio”.
+
+
+
+En este marco, a partir de mediados de marzo la evolución de los agregados monetarios comenzó a diferenciarse de lo habitual para esta parte del año, observándose un crecimiento más elevado del agregado monetario amplio M3 privado. El Gobierno Nacional dispuso un
+conjunto de medidas para atenuar el impacto económico de la menor actividad sobre distintos sectores y, a su vez, el sector privado no
+financiero -en particular, las empresas- aceleró el uso de préstamos en pesos para afrontar sus necesidades de liqudez, lo que aumentó
+la participación de la creación secundaria de dinero en el crecimiento de los agregados monetarios.
+
+
+
+A partir de la segunda quincena de marzo, se observó un aumento de la demanda de dinero transaccional como resultado de la combinación de diferentes factores: motivos precautorios, la imposibilidad de concertar depósitos a plazo de manera presencial, y el cobro del
+subsidio extraordinario destinado a beneficiarios de asignaciones sociales y jubilados durante los últimos días. Así, en términos reales y
+desestacionalizados, el circulante en poder del público completó un aumento promedio mensual de 2,6%, mientras que los depósitos a la
+vista en pesos del sector privado registraron un crecimiento promedio mensual de 6,6%.
+
+
+
+Entre el 20 y el 31 de marzo parte de los depósitos a plazo en pesos no fue renovado. El 65% de la caída del stock de las colocaciones a
+plazo durante ese período se tradujo en un crecimiento de saldos inmovilizados, lo que reflejaría la concentración de este comportamiento en los titulares que habitualmente realizan sus operaciones de manera presencial. El saldo promedio mensual de los depósitos a
+plazo del sector privado creció 4,0% respecto a febrero en términos nominales (1,4% en términos reales), mientras que la suma de plazos fijos y saldos inmovilizados completó un crecimiento promedio mensual de 4,8%.
+
+
+
+Los préstamos en pesos al sector privado aceleraron su ritmo de crecimiento. En términos nominales y sin estacionalidad presentaron
+un aumento promedio mensual de 3,4%, el mayor de los últimos cuatro meses, con una variación interanual de 25,2%. Las líneas destinadas esencialmente a las empresas (adelantos, documentos y otros préstamos) fueron las que traccionaron el crecimiento del mes,
+debido a la mayor necesidad de fondos que ocasionó la interrupción de muchas actividades productivas como consecuencia del “aislamiento social, preventivo y obligatorio”.
+
+
+
+Las tasas de interés activas mostraron comportamientos disímiles en marzo, aunque en todos los casos completaron caídas en el mes.
+Las aplicadas sobre las líneas comerciales tuvieron un período de aumento transitorio, la tercera semana, y luego retomaron trayectorias
+decrecientes. La tasa de descuento de documentos promedió 36,63%, descendiendo 2,2 p.p. respecto a febrero, mientras que la tasa
+aplicada a los documentos a sola firma promedió 40,1%, mostrando una caída mensual de 1,5 p.p.
+
+
+
+El BCRA adoptó un conjunto de medidas tendientes a morigerar el impacto económico de la emergencia sanitaria. Entre ellas, dispuso
+una baja de encajes para aquellas entidades financieras que otorguen préstamos con una tasa de interés máxima del 24% n.a. a MiPyMES -debiendo destinarse al menos el 50 % del monto de esas financiaciones a líneas de capital de trabajo- o a prestadores de servicios
+de salud para comprar insumos y equipamiento médico. A su vez, acentuó los incentivos para los créditos a MiPyMEs destinados al pago de sueldos, otorgándoles mayor ponderación al calcular la reducción sobre la exigencia de encajes. Complementariamente, estableció que las entidades financieras comenzaran a reducir sus tenencias de LELIQ excedentes -las que superen las admitidas como integración de la exigencia de Efectivo Mínimo- a partir del 20 de marzo.
+
+
+
+En términos nominales y sin estacionalidad, las financiaciones con tarjetas de crédito crecieron 1,9% en marzo. Durante el próximo mes
+la evolución de esta línea estará influida por diversas medidas. En primer lugar, debido a la prolongación de la cuarentena obligatoria
+hasta el 12 de abril, se postergaron los vencimientos de las tarjetas de crédito hasta el dia13 del mismo mes. También se dispuso una
+reducción de la tasa máxima de financiamiento desde 55% n.a. a 49% n.a. Adicionalmente, el programa Ahora 12 se extendió por 3 meses, hasta el 30 de junio, y se agregaron nuevos rubros, como alimentos y medicamentos, además de compras online en cuotas fijas.
+
+El cierre estadístico de este informe fue el 6 de abril de 2020.
+Todas las cifras son provisorias y están sujetas a revisión.
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA
+
+Informe Monetario | Marzo de 2020 | BCRA | 1
+
+2. Agregados monetarios
+El 11 de marzo la Organización Mundial de la Salud declaró el brote del llamado coronavirus (COVID-19) como una pandemia. En nuestro país, tras el primer caso registrado, el 3 de marzo, comenzaron a adoptarse medidas para mitigar la propagación del virus. Entre ellas, el 16 de marzo
+se dispuso el otorgamiento de licencias y la modalidad de trabajo remoto para empleados de los
+sectores público y privado1 y a partir del 20 de marzo se dispuso el “aislamiento social, preventivo
+y obligatorio”2.
+En este contexto, a partir de mediados de marzo la evolución de los agregados monetarios comenzó a diferenciarse de lo habitual para esta parte del año, observándose un crecimiento más
+elevado del M3 privado3, impulsado principalmente por el M2 privado4. Cabe mencionar que el
+Gobierno Nacional dispuso un conjunto de medidas para atenuar el impacto económico de la menor actividad sobre distintos sectores5. A su vez, el sector privado no financiero -en particular, las
+empresas- aceleró el uso de préstamos en pesos para afrontar sus necesidades de liquidez, lo que
+aumentó la participación de la creación secundaria de dinero en el crecimiento de los agregados
+monetarios.
+
+Específicamente, a partir de la segunda quincena de marzo, se observó un aumento de la demanda
+de dinero transaccional como resultado de la combinación de diferentes factores: motivos precautorios, la imposibilidad de concertar depósitos a plazo de manera presencial, y el cobro del subsidio extraordinario destinado a beneficiarios de asignaciones sociales y jubilados6 durante los últimos días (ver Gráficos 2.1 y 2.2). Así, el circulante en poder del público completó un aumento
+promedio mensual de 2,2% nominal y de 2,6% en términos reales y desestacionalizados, mientras
+que los depósitos a la vista en pesos del sector privado registraron un crecimiento promedio mensual nominal de 8,5%, que alcanzó a 6,6% al ajustarlo por la inflación esperada y la estacionalidad
+
+1
+
+Resolución 207/2020 del Ministerio de Trabajo, Empleo y Seguridad Social.
+El Decreto 297/2020 estableció el período inicial de “aislamiento social preventivo y obligatorio” entre el 20 y el
+31 de marzo. Posteriormente, fue prorrogado hasta el 12 de abril.
+3
+Incluye el circulante en poder del público y depósitos en pesos del sector privado no financiero.
+4
+Incluye el circulante en poder del público y depósitos a la vista en pesos del sector privado no financiero.
+5
+https://www.argentina.gob.ar/coronavirus/medidas-gobierno
+6
+Decreto 309/2020.
+2
+
+Informe Monetario | Marzo de 2020 | BCRA | 2
+
+del mes. En definitiva, el M2 privado mostró un crecimiento mensual de 4,8% mensual en términos
+reales y desestacionalizados.
+Si bien la concertación de depósitos a plazo por canales electrónicos ganó participación en el total
+de operaciones realizadas, todavía hay una proporción significativa que habitualmente se efectúa
+en las sucursales. A partir del 20 de marzo las sucursales bancarias estuvieron cerradas para el
+público en general7, lo que explicaría el notorio aumento que tuvieron los saldos inmovilizados del
+sector privado a partir de esa fecha. Este tipo de depósito refleja los saldos de depósitos a plazo
+que no fueron renovados a su vencimiento y que no cuentan con una orden de ser transferidos
+automáticamente a algún depósitos en caja de ahorro o cuenta corriente en ese momento. En
+efecto, entre el 20 y el 31 de marzo, el aumento de los saldos inmovilizados en pesos del sector
+privado fue equivalente al 56% de la caída de los plazos fijos en pesos (ver Gráfico 2.3). Así, el
+saldo promedio mensual de los depósitos a plazo del sector privado creció 4,0% respecto a febrero en términos nominales (1,4% en términos reales), mientras que la suma de plazos fijos y saldos
+inmovilizados completó un crecimiento promedio mensual de 4,8%. En total, el M3 privado registró
+un aumento promedio mensual, real y desestacionalizado, de 4,2% (ver Gráfico 2.4).
+
+En el segmento en moneda extranjera, el saldo de los depósitos del sector privado finalizó marzo
+en US$18.100 millones, 2,3% por debajo del nivel que presentó al término de febrero. La mayor
+parte de la caída estuvo concentrada entre el 13 y el 20 de marzo.
+
+3. Préstamos al sector privado
+En marzo, los préstamos en pesos al sector privado aceleraron su ritmo de crecimiento. En términos nominales y sin estacionalidad presentaron un aumento promedio mensual de 3,4%, el mayor
+de los últimos cuatro meses, con una variación interanual de 25,2% (ver Gráfico 3.1). Las líneas
+destinadas esencialmente a las empresas (adelantos, documentos y otros préstamos) fueron las
+que traccionaron el crecimiento del mes (ver Gráfico 3.2), debido a la mayor necesidad de fondos
+
+7
+
+A partir del 3 de abril se habilitó la atención en sucursales a beneficiarios de prestaciones de la ANSES.
+
+Informe Monetario | Marzo de 2020 | BCRA | 3
+
+que ocasionó la interrupción de muchas actividades productivas como consecuencia del “aislamiento social, preventivo y obligatorio”.
+Gráfico 3.2
+
+Gráfico 3.1
+5
+
+%
+
+miles de
+millones de $
+
+Préstamos Pesos al Sec. Priv. - Sin Estacionalidad
+(contribución por línea de crédito al crecimiento mensual)
+
+710
+
+4
+
+690
+
+3
+
+670
+
+2
+
+650
+
+1
+
+630
+
+0
+
+610
+
+2020
+
+2019
+
+2018
+
+2017
+
+590
+
+-1
+-2
+
+Documentos
+Adelantos
+Garantía Real
+
+Personales
+Tarjetas
+Otros préstamos
+
+jun-19
+
+dic-19
+
+-3
+mar-18
+jun-18
+Fuente: BCRA
+
+Líneas Comerciales en Pesos al Sector Privado
+
+sep-18
+
+dic-18
+
+mar-19
+
+sep-19
+
+mar-20
+
+570
+550
+29-feb
+
+31-mar
+
+30-abr
+
+31-may
+
+Fuente: BCRA
+
+En este contexto, el BCRA adoptó un conjunto de medidas tendientes a morigerar el impacto económico de la emergencia sanitaria8. Entre ellas, dispuso una baja de encajes para aquellas entidades financieras que otorguen préstamos con una tasa de interés máxima del 24% n.a. a MiPyMES debiendo destinarse al menos el 50 % del monto de esas financiaciones a líneas de capital de trabajo- o a prestadores de servicios de salud para comprar insumos y equipamiento médico9. A su
+vez, acentuó los incentivos para los créditos a MiPyMEs destinados al pago de sueldos, otorgándoles mayor ponderación al calcular la reducción sobre la exigencia de encajes10. Complementariamente, estableció que las entidades financieras comenzaran a reducir sus tenencias de LELIQ
+excedentes -las que superen las admitidas como integración de la exigencia de Efectivo Mínimo- a
+partir del 20 de marzo11.
+Considerando los valores promedio mensuales sin estacionalidad, los préstamos con destino mayormente comercial presentaron una tasa de crecimiento mensual de 9,7% nominal, una de las
+más elevadas de los últimos años, con un crecimiento interanual cercano a 52%. Entre ellas, la
+línea de adelantos fue la que mantuvo una tendencia creciente sostenida durante la segunda quincena del mes, lo que podría reflejar las condiciones de acceso más fáciles en términos operativos
+frente al resto. Así, los adelantos crecieron 11,5% en el mes y su variación interanual se aceleró 18
+p.p. respecto a febrero, al alcanzar 69,6%. Por su parte, las nuevas financiaciones instrumentadas
+mediante documentos se concentraron en la tercera semana del mes y el saldo promedio mensual
+completó un aumento de 6,3%, totalizando un crecimiento interanual quese ubicó en 35,4%. Por
+último, el resto de los préstamos comerciales (incluidos bajo la denominación de “otros” préstamos en las estadísticas del BCRA) anotaron una suba de 17,7% en marzo.
+8
+Las medidas adoptadas por el BCRA se pueden consultar en
+http://www.bcra.gob.ar/noticias/coronavirus-BCRA.asp
+9
+Comunicaciones “A” 6937 y 6943.
+10
+Comunicación “A” 6949.
+11
+Comunicación “A” 6937.
+
+Informe Monetario | Marzo de 2020 | BCRA | 4
+
+En cuanto a las líneas destinadas al consumo, en términos nominales y sin estacionalidad, las
+financiaciones con tarjetas de crédito crecieron 1,9% en marzo, y en los últimos doce meses acumularon un aumento de 52%. Debe señalarse que durante el próximo mes la evolución de esta
+línea estará influida por diversas medidas. En primer lugar, debido a la prolongación de la cuarentena obligatoria hasta el 12 de abril, se postergaron los vencimientos de las tarjetas de crédito
+hasta el 13 del mismo mes; los clientes de las entidades podrán cancelarlos hasta esa fecha sin
+ningún recargo. También se dispuso una reducción de la tasa máxima de financiamiento desde
+55% n.a. a 49% n.a.12. Adicionalmente, el programa Ahora 12 se extendió por 3 meses, hasta el 30
+de junio, y se agregaron nuevos rubros, como alimentos y medicamentos, además de compras
+online en cuotas fijas. Por su parte, los préstamos personales mantuvieron su tasa de crecimiento
+mensual de 0,6%.
+En lo que respecta a los préstamos con garantía real, los hipotecarios reflejaron una caída nominal
+de 0,6%, revirtiendo la suba del mes anterior. Vale señalar que el Gobierno Nacional dispuso el
+congelamiento de la cuota mensual de los créditos hipotecarios hasta el día 30 de septiembre,
+siempre que se trate de vivienda única y que la misma se encuentre ocupada. La cuota no podrá
+superar el importe de la correspondiente al mes de marzo. Esta medida alcanza también a los créditos UVA. Adicionalmente, cabe mencionar que el Ministerio de Vivienda relanzará el plan Procrear para impulsar el sector de la construcción y hacer posible la compra o refacción de hogares.
+Por otra parte, los préstamos con garantía prendaria continuaron disminuyendo. En marzo, estos
+créditos, ajustados por estacionalidad, retrocedieron 0,9% en términos nominales.
+En definitiva, en términos reales y ajustados por
+estacionalidad, los préstamos totales en pesos
+al sector privado reflejaron un aumento de 0,8%
+en el mes, tras 23 meses consecutivos de caídas. En términos interanuales, acumularon una
+disminución de 17,2% real (ver Gráfico 3.3).
+
+Gráfico 3.3
+Prestamos Totales en Pesos - Real Sin Estacionalidad
+Variación del saldo promedio mensual
+4
+
+%
+
+%
+
+40
+
+2
+
+20
+
+0
+
+0
+
+-2
+Por otra parte, los préstamos en moneda extranVar. Mensual
+-4
+jera al sector privado continuaron disminuyendo.
+Var. i.a. (eje der.)
+En el último mes retrocedieron 5% (US$490 mi-6
+llones), acumulando una contracción de alrede-8
+mar-17
+sep-17
+mar-18
+dor de 40% respecto de julio pasado (último máxi- Fuente:
+BCRA
+mo de la serie). La caída de los préstamos en dólares estuvo compuesta por la línea de documentos a sola firma.
+
+-20
+-40
+-60
+
+sep-18
+
+mar-19
+
+sep-19
+
+-80
+mar-20
+
+4. Liquidez de las entidades financieras
+Si bien el crecimiento de los préstamos en pesos al sector privado se aceleró en marzo, su magnitud continuó siendo menor que la del aumento de los depósitos en pesos. De este modo, la liqui12
+
+Comunicación “A” 6949.
+
+Informe Monetario | Marzo de 2020 | BCRA | 5
+
+dez bancaria amplia en moneda local13 se incrementó por el equivalente a 0,4 p.p. de los depósitos, hasta promediar 64,5%. (ver Gráfico 4.1).
+Su composición estuvo influida por diferentes
+Gráfico 4.1
+Liquidez en Pesos de las Entidades Financieras
+cambios normativos. En primer lugar, debe re- % de los
+Pases Netos
+Leliq - Resto
+Leliq - Exigencia Encajes
+CC BCRA $
+Bono 2020
+Efectivo en Bancos $
+cordarse que a fines de febrero se dispusieron 70depósitos
+NOCOM
+Liquidez
+modificaciones en algunas de las deducciones 60
+sobre la exigencia de Efectivo Mínimo, que en50
+traron en vigencia en el mes bajo análisis. Espe40
+cíficamente, se amplió el alcance de las deducciones por financiaciones en el marco del pro- 30
+grama AHORA 12 y por los préstamos otorgados 20
+a MiPyMEs a menores tasas de interés14. En el 10
+transcurso de marzo, como se mencionó en la 0 mar-19 abr-19 may-19 jun-19 jul-19 ago-19 sep-19 oct-19 nov-19 dic-19 ene-20 feb-20 mar-20
+sección “Préstamos al sector privado”, para Fuente: BCRA
+alentar préstamos más específicamente destinados a paliar los efectos de la pandemia de coronavirus sobre las MiPyMEs, se agregó una nueva deducción por el financiamiento destinado a capital de trabajo, compra de insumos sanitarios y el pago sueldos. También volvió a aumentarse el
+límite de la disminución de la exigencia de Efectivo Mínimo admitida por el financiamiento AHORA
+12 (de 4% a 6% de los depósitos). Todas estas medidas implican menores saldos de cuentas corrientes en el BCRA.
+61,5
+3,9
+
+4,5
+
+18,3
+
+9,4
+
+63,4
+
+63,0
+
+63,1
+
+4,0
+
+3,7
+
+3,6
+
+4,6
+
+4,5
+
+4,2
+
+18,3
+
+18,2
+
+16,9
+
+9,4
+
+9,5
+
+9,4
+
+64,6
+
+63,7
+
+3,7
+
+3,5
+
+4,2
+
+4,2
+
+16,0
+
+10,7
+
+60,8
+3,5
+
+4,2
+
+59,3
+3,7
+
+4,2
+
+13,3
+
+13,9
+
+62,2
+
+57,2
+3,6
+
+4,3
+
+4,0
+
+10,4
+
+3,8
+3,6
+
+64,1
+
+64,5
+
+3,5
+3,5
+
+3,7
+3,7
+
+19,1
+
+18,9
+
+5,6
+
+5,9
+
+31,8
+
+31,8
+
+3,9
+
+15,6
+
+14,7
+
+20,6
+
+10,8
+
+58,8
+
+20,5
+
+5,7
+
+11,3
+
+6,4
+
+6,2
+
+21,9
+
+25,3
+
+27,0
+
+26,8
+
+28,7
+
+30,0
+
+30,7
+
+1,6
+
+25,4
+
+3,1
+
+22,3
+
+3,1
+
+16,4
+
+20,0
+
+2,4
+
+7,7
+
+11,6
+
+A su vez, para liberar fondos que puedan destinarse al financiamiento de algunos de los sectores
+más afectados por la pandemia de coronavirus,
+Gráfico 4.2
+se dispuso que a partir del 20 de marzo las
+Liquidez en Dólares de las Entidades Financieras
+entidades financieras debían desprendenderse
+Efectivo en Bancos USD
+CC BCRA USD
+Liquidez USD
+% de los
+depósitos
+de parte de las LELIQ que excedan las admiti70
+das para la integración de Efectivo Mínimo en
+60
+pesos. Esta obligación significó un traslado de
+50
+fondos desde LELIQ hacia cuentas corrientes
+40
+en el BCRA durante los últimos días del mes.
+30
+La combinación de estos factores hizo que el
+saldo de las cuentas corrientes en el BCRA y el
+20
+stock de LELIQ excedentes en términos de los
+10
+depósitos promediaran un nivel similar al de
+0
+mar-19 abr-19 may-19 jun-19 jul-19 ago-19 sep-19 oct-19 nov-19 dic-19 ene-20 feb-20 mar-20
+febrero.
+61,6
+
+54,8
+
+55,2
+
+57,2
+
+56,7
+
+55,0
+
+54,7
+
+54,2
+
+56,4
+
+63,5
+
+65,3
+
+58,1
+
+50,5
+
+44,6
+
+45,2
+
+47,7
+
+46,6
+
+44,7
+
+42,8
+
+10,2
+
+10,0
+
+9,5
+
+10,1
+
+10,3
+
+11,9
+
+33,1
+
+38,3
+
+17,4
+
+15,9
+
+37,2
+
+40,4
+
+19,2
+
+17,6
+
+43,6
+
+18,1
+
+48,4
+
+49,8
+
+15,1
+
+15,5
+
+Fuente: BCRA
+
+Por otra parte, en el segmento en moneda extranjera, la caída promedio mensual de los préstamos
+excedió levemente la de los depósitos, por lo que la liquidez bancaria15 se mantuvo en términos
+absolutos y aumentó en relación a los depósitos. De esta manera, la liquidez en dólares promedió
+
+13
+
+Incluye las cuentas corrientes en el BCRA, el efectivo en bancos, los saldos de pases concertados con el BCRA,
+las tenencias de LELIQ, el bono elegible para integrar encajes y las NOCOM.
+14
+Para más detalles ver Informe Monetario Mensual de Febrero 2020.
+15
+Incluye cuentas corrientes en el BCRA y efectivo en bancos.
+
+Informe Monetario | Marzo de 2020 | BCRA | 6
+
+65,3% de los depósitos en febrero, principalmente a través de cuentas corrientes en el BCRA (ver
+Gráfico 4.2).
+
+5. Tasas de interés
+Durante el mes bajo análisis, el Directorio del BCRA
+decidió bajar el límite inferior de la tasa de política
+monetaria en una oportunidad, de 40% a 38% n.a.16
+Además, a partir del 20 de marzo redujo la tasa con
+la que remunera los pases pasivos de 1 día en 4
+p.p. a 11,4% n.a.
+
+Gráfico 5.1.
+TNA; %
+
+90
+
+Tasaspasivas y depolítica monetaria
+PFdePersonas Físicas hasta$100mil (hasta35 días)
+Tasadepolíticamonetaria
+
+80
+
+TM20Bcos. Priv
+BADLARBcos. Privados
+
+70
+60
+50
+
+Las tasa de interés pagadas por los depósitos a
+plazo mostron una trayectoria descendente, aunque 40
+no homogénea a los largo del mes. En general, para 30
+el total de operaciones y en el segmento mayorista, 20
+mar-19
+may-19
+jul-19
+sep-19
+nov-19
+ene-20
+mar-20
+ene-19
+las caídas mensuales observadas se distribuyeron
+en partes similares durante la primera semana del
+mes, tras la baja de la tasa de política monetaria, y durante los últimos dos días del mes, tras la
+reducción de las tenencias de los activos remunerados (LELIQ) de las entidades financieras y la
+caída de la tasa de pases del BCRA. En particular, la TM20 – tasa de interés por depósitos a plazo
+fijo de $20 millones o más, de 30 a 35 días de plazo – de bancos privados finalizó marzo en 27%,
+5,6 p.p. por debajo de su nivel a término de febrero. En el segmento minorista la caída fue menor:
+la tasa de interés pagada por los depósitos a
+Gráfico 5.2.
+plazo fijo de hasta $100 mil y hasta 35 días
+TasasdeinterésActivas
+TNA; %
+DocumentosDescontados
+100
+también terminó marzo en 27%, 2,1 p.p. menos
+Préstamos Personales
+que a fines del mes previo (ver Gráfico 5.1).
+DocumentosaSolaFirma
+90
+Fuente BCRA
+
+Total Adelantos
+80
+
+Adelantoshasta 7D. - +$10M - Bcos. Privados
+
+Las tasas de interés activas mostraron comportamientos disímiles en marzo, aunque en todos
+60
+los casos completaron caídas en el mes. Las
+50
+aplicadas sobre las líneas comerciales tuvieron
+un período de aumento transitorio, la tercera
+40
+semana, y luego retomaron trayectorias decre30
+jul-19
+sep-19
+nov-19
+ene-20
+mar-20
+ene-19
+mar-19
+may-19
+cientes. La tasa de descuento de documentos
+promedió 36,6%, descendiendo 2,2 p.p. respecto a febrero, mientras que la tasa aplicada a los documentos a sola firma promedió 40,1%, mostrando una caída mensual de 1,5 p.p. En tanto, la tasa de adelantos totales promedio 47,8% mostrando un descenso de 5,6 p.p en promedio mensual.
+70
+
+Fuente BCRA
+
+16
+
+http://www.bcra.gob.ar/Noticias/Tasa-politica-monetaria-050320.asp
+
+Informe Monetario | Marzo de 2020 | BCRA | 7
+
+La tasa de interés de los préstamos personales mostró una trayectoria descendente en el transcurso de todo el mes y promedió 59,6%, mostrando una caída de 4,4 p.p. (ver Gráfico 5.2).
+
+6. Reservas internacionales y mercado de divisas
+Al cierre de marzo, el saldo de reservas internacionales se ubicó en US$43.561 millones, lo que
+implicó una disminución de US$1.229 millones respecto al cierre del mes previo (ver Gráfico 6.1).
+En el mes, el BCRA fue comprador neto de divisas por US$135 millones, mientras que los pagos de
+deuda del Gobierno Nacional y del BCRA fueron las operaciones que explicaron la mayor parte de
+la caída mensual de las reservas internacionales.
+Gráfico 6.1
+17-dic-15=100
+Gráfico
+6.2
+
+Reservas Internacionales
+
+miles de
+millones de u$s
+
+Índice de Tipo de Cambio Real Multilateral
+
+170
+
+datos diarios
+
+90
+
+160
+
+80
+
+150
+
+70
+
+140
+130
+
+60
+
+120
+
+50
+
+113,7
+
+110
+40
+
+100
+
+30
+
+90
+
+20
+
+80
+
+10
+
+70
+
+0
+ene-03
+
+ene-05
+
+ene-07
+
+ene-09
+
+ene-11
+
+ene-13
+
+ene-15
+
+ene-17
+
+ene-19
+
+Promedio
+jun-16 / mar-18:
+89,8
+
+60
+ago-07 dic-08 abr-10 ago-11 dic-12 abr-14 ago-15 dic-16 abr-18 ago-19
+Fuente: BCRA en base a datos de INDEC, DPECSL, DEGCBA y Datastream
+
+Durante el mes el tipo de cambio nominal peso/dólar estadounidense se incrementó un 3,6%,
+concluyendo marzo en 64,47. El tipo de cambio real multilateral, por su parte, registró un descenso
+hasta 113,7 a finales del mes, producto de la mayor depreciación realizada por parte de los
+principales socios comerciales del país. De todas formas, se mantuvo por encima de los valores
+que registró entre mediados de 2016 y principios de 2018 (ver Gráfico 6.2).
+
+Informe Monetario | Marzo de 2020 | BCRA | 8
+
+7. Indicadores Monetarios y Financieros
+C ifras en millones, expresadas en la moneda de origen.
+Variacion es po rcen tu ales
+p ro m ed io
+
+Prom edio s m en su ales
+Prin cip ales variab les m o n etarias y del sistem a fin an ciero
+m ar-20
+
+feb-20
+
+en e-20
+
+m ar-19
+
+Men su al
+
+U ltim o s 12
+m eses
+
+B ase m on etaria
+C irculación monetaria
+B illetes y Monedas en poder del público
+B illetes y Monedas en entidades financieras
+C heques C ancelatorios
+C uenta corriente en el B C R A
+
+1.941.048
+1.179.646
+1.032.194
+147.452
+0, 3
+761.402
+
+1.860.024
+1.141.869
+1.009.833
+132.035
+0,3
+718.156
+
+1.692.948
+1.136.813
+1.002.339
+134.473
+0, 3
+556.135
+
+1.314.388
+807.136
+698.403
+108.732
+0, 3
+507.253
+
+4,4%
+3, 3%
+2, 2%
+11, 7%
+0, 0%
+6, 0%
+
+47,7%
+46, 2%
+47, 8%
+35, 6%
+0, 0%
+50, 1%
+
+S to ck de Pases del B C R A
+Pasivos
+Activos
+
+17.612
+0
+
+20.051
+0
+
+482.227
+0
+
+3.412
+0
+
+- 12, 2%
+
+416, 1%
+
+S to ck de L E L IQ (en v alor n om in al)
+
+1.503.406
+
+1.404.754
+
+993.128
+
+963.936
+
+7, 0%
+
+56, 0%
+
+R eserv as in tern acio n ales del B C R A
+
+44.263
+
+44.731
+
+45.196
+
+67.958
+
+-1,0%
+
+-34,9%
+
+(1)
+
+D ep ósito s d el secto r privad o y d el secto r pú blico en p eso s
+D epósitos del sector privado
+(2)
+
+C uenta corriente
+C aja de ahorro
+Plazo fijo no ajustable por C E R / UVA
+Plazo fijo ajustable por C E R / UVA
+(3)
+O tros depósitos
+D epósitos del sector público
+D ep ósito s d el secto r privad o y d el secto r pú blico en d ó lares
+
+(1)
+
+(1)
+
+3.935.945
+
+3.707.090
+
+3.501.567
+
+2.750.834
+
+6,2%
+
+43,1%
+
+3.239.853
+
+3.038.883
+
+2.841.938
+
+2.128.057
+
+6, 6%
+
+52, 2%
+
+764.160
+868.107
+1.453.457
+57.070
+97.059
+
+698.045
+806.034
+1.400.966
+51.336
+82.502
+
+685.280
+724.188
+1.323.478
+30.210
+78.782
+
+396.971
+521.166
+1.118.716
+28.300
+62.903
+
+9, 5%
+7, 7%
+3, 7%
+11, 2%
+17, 6%
+
+92, 5%
+66, 6%
+29, 9%
+101, 7%
+54, 3%
+
+696.092
+
+668.207
+
+659.628
+
+622.778
+
+4, 2%
+
+11, 8%
+
+20.724
+
+21.150
+
+21.592
+
+34.153
+
+-2,0%
+
+-39,3%
+
+1.960.593
+
+1.905.387
+
+1.891.242
+
+1.539.600
+
+2,9%
+
+27,3%
+
+1.896.899
+243.740
+309.169
+213.198
+74.824
+408.268
+566.515
+81.185
+
+1.838.905
+219.035
+289.837
+213.952
+75.670
+403.929
+565.127
+71.354
+
+1.826.811
+220.577
+291.326
+214.586
+77.256
+401.046
+553.012
+69.007
+
+1.514.987
+143.986
+228.241
+211.675
+90.681
+422.052
+372.946
+45.405
+
+3, 2%
+11, 3%
+6, 7%
+- 0, 4%
+- 1, 1%
+1, 1%
+0, 2%
+13, 8%
+
+25, 2%
+69, 3%
+35, 5%
+0, 7%
+- 17, 5%
+- 3, 3%
+51, 9%
+78, 8%
+
+63.694
+
+66.482
+
+64.431
+
+24.613
+
+- 4, 2%
+
+158, 8%
+
+9.366
+
+9.854
+
+10.161
+
+15.850
+
+-5,0%
+
+-40,9%
+
+M1 (B illetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en 2.030.720
+
+1.928.032
+
+1.937.258
+
+1.280.801
+
+5, 3%
+
+58, 6%
+
+M2 (M1 + caja de ahorro en pesos)
+
+2.968.782
+
+2.803.371
+
+2.728.157
+
+1.849.705
+
+5, 9%
+
+60, 5%
+
+M3 (B illetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos
+totales en pesos)
+
+4.968.139
+
+4.716.924
+
+4.503.906
+
+3.449.238
+
+5, 3%
+
+44, 0%
+
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ C E D IN)
+
+6.281.018
+
+6.016.538
+
+5.801.357
+
+4.858.834
+
+4, 4%
+
+29, 3%
+
+Préstam o s al secto r p riv ad o y al sector pú blico en p eso s
+Préstamos al sector privado
+Adelantos
+D ocumentos
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+O tros
+Préstamos al sector público
+
+Préstam o s al secto r p riv ad o y al sector pú blico en d ólares
+Agreg ad os m o n etarios to tales
+
+(1)
+
+(1)
+
+Agreg ad os m o n etarios privad os
+M1 ((B illetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte.
+priv. en pesos)
+
+1.796.354
+
+1.707.878
+
+1.687.620
+
+1.095.375
+
+5, 2%
+
+64, 0%
+
+2.664.461
+
+2.513.913
+
+2.411.808
+
+1.616.541
+
+6, 0%
+
+64, 8%
+
+4.272.047
+
+4.048.717
+
+3.844.278
+
+2.826.461
+
+5, 5%
+
+51, 1%
+
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ C 5.428.957
+
+5.193.177
+
+4.988.741
+
+4.058.485
+
+4, 5%
+
+33, 8%
+
+M2 (M1 + caja de ahorro privada en pesos)
+M3 ((B illetes y Monedas en poder del público + cheques cancelatorios en pesos+
+depósitos totales priv. en pesos)
+
+Informe Monetario | Marzo de 2020 | BCRA | 9
+
+Variacio n es p ro m ed io
+F acto res d e v ariació n
+
+B ase m o n etaria
+C ompra de divisas al sector privado y otros
+C ompra de divisas al Tesoro Nacional
+Adelantos Transitorios y Transferencia de Utilidades
+O tras operaciones de sector público
+E sterilización (Pases y LE LIQ )
+O tros
+R eserv as In tern acio n ales d el B C R A
+Intervención en el mercado cambiario
+Pago a organismos internacionales
+O tras operaciones del sector público
+E fectivo mínimo
+R esto (incl. valuación tipo de cambio)
+
+Men su al
+
+T rim estral
+
+No m in al
+
+C o n trib u ció n
+
+81.023
+4.189
+0
+163.008
+- 28.179
+- 60.494
+2.500
+-469
+68
+- 254
+294
+86
+- 662
+
+(4)
+
+Acu m u lad o 2020
+
+No m in al
+
+C o n trib u ció n
+
+4,4%
+0, 2%
+0, 0%
+8, 8%
+- 1, 5%
+- 3, 3%
+0, 1%
+
+206.974
+65.873
+-9.423
+338.935
+-8.320
+- 180.605
+514
+
+-1,0%
+0, 2%
+- 0, 6%
+0, 7%
+0, 2%
+- 1, 5%
+
+-90
+1.103
+- 726
+478
+1.941
+-2.886
+
+(4)
+
+No m in al
+
+C o n trib u ció n
+
+11,9%
+3,8%
+- 0,5%
+19, 5%
+- 0,5%
+- 10, 4%
+0,0%
+
+206.974
+65.873
+- 9.423
+338.935
+- 8.320
+- 180.605
+514
+
+-0,2%
+2,5%
+- 1,6%
+1,1%
+4,4%
+- 6,5%
+
+-90
+1.103
+- 726
+478
+1.941
+- 2.886
+
+U ltim o s 12 m eses
+(4)
+
+No m in al
+
+C o n trib u ció n
+
+11,9%
+3, 8%
+- 0, 5%
+19, 5%
+- 0, 5%
+- 10,4%
+0, 0%
+
+626.659
+- 201.537
+- 84.165
+769.632
+- 57.068
+185.469
+14.328
+
+47,7%
+- 15, 3%
+- 6, 4%
+58,6%
+- 4, 3%
+14,1%
+1, 1%
+
+-0,2%
+2, 5%
+- 1, 6%
+1, 1%
+4, 4%
+- 6, 5%
+
+-23.696
+- 3.403
+13.417
+- 26.536
+- 4.924
+- 2.250
+
+-34,9%
+- 5, 0%
+19,7%
+- 39, 0%
+- 7, 2%
+- 3, 3%
+
+(4)
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. C ifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de B O D E N contabilizado.
+4 E l campo "C ontribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+F uentes: C ontabilidad del B anco C entral de la R epública Argentina y R égimen Informativo S IS C E N.
+
+Requerimiento e Integración de Efectivo Mínimo
+mar-20
+
+Moneda Nacional
+
+feb-20
+
+ene-20
+Integración bimestral
+Dic-Ene
+% de depósitos totales en pesos
+
+Exigencia
+
+28,4
+
+28,2
+
+27,4
+
+Integración en cuentas corrientes
+
+18,9
+
+19,1
+
+17,9
+
+Integración Leliq
+
+26,9
+
+26,5
+
+16,4
+
+Integración BOTE
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizado para el cálculo de la exigencia (1)
+Hasta 29 días
+
+3,7
+
+3,3
+
+3,8
+
+72,3
+
+72,3
+
+72,3
+
+30 a 59 días
+
+19,0
+
+19,0
+
+19,0
+
+60 a 89 días
+
+5,3
+
+5,3
+
+5,3
+
+90 a 179 días
+
+2,8
+
+2,8
+
+2,8
+
+más de 180 días
+
+0,6
+
+0,6
+
+0,6
+
+Moneda Extranjera
+
+%
+
+% de depósitos totales en moneda extranjera
+
+Exigencia
+
+24,0
+
+24,0
+
+24,0
+
+Integración (incluye defecto de aplicación de recursos)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizada para el cálculo de la exigencia (1)
+Hasta 29 días
+
+49,8
+
+48,4
+
+43,6
+
+60,7
+
+60,7
+
+60,7
+
+30 a 59 días
+
+19,3
+
+19,3
+
+19,3
+
+60 a 89 días
+
+8,8
+
+8,8
+
+8,8
+
+90 a 179 días
+
+8,8
+
+8,8
+
+8,8
+
+180 a 365 días
+
+2,4
+
+2,4
+
+2,4
+
+más de 365 días
+
+0,0
+
+0,0
+
+0,0
+
+%
+
+(1) Excluye depósitos a plazo fijo judiciales.
+* Los datos son provisorios.
+** Los datos correspondientes al bimestre Diciembre-Enero son estimados para exigencia y plazo residual.
+Fuente: BCRA
+
+Informe Monetario | Marzo de 2020 | BCRA | 10
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+T asas de In terés Pasiv as
+
+m ar-20
+
+feb -20
+
+en e-20
+
+d ic-19
+
+m ar-19
+
+C all en p eso s (a 15 días)
+Tasa
+M onto operado
+
+30, 60
+8.795
+
+34, 81
+9.590
+
+39, 48
+8.425
+
+50, 09
+7.385
+
+55, 06
+11.765
+
+Plazo F ijo
+E n pesos
+30- 44 días
+60 días o más
+B AD LAR Total (más de $1 millón, 30- 35 días)
+B AD LAR B ancos Privados (más de $1 millón, 30-35 días)
+
+28, 23
+29, 31
+30, 63
+29, 49
+
+32, 25
+32, 81
+32, 39
+33, 52
+
+35, 29
+36, 12
+35, 35
+36, 48
+
+40, 89
+41, 26
+41, 10
+41, 75
+
+39, 09
+39, 75
+40, 23
+41, 27
+1, 25
+
+E n dólares
+30- 44 días
+
+0, 82
+
+1, 19
+
+1, 35
+
+1, 56
+
+60 días o más
+
+1, 08
+
+1, 65
+
+1, 87
+
+2, 34
+
+1, 82
+
+B AD LAR Total (más de US $1 millón, 30-35 días)
+B AD LAR B ancos privados (más de US $1 millón, 30- 35 días)
+
+0, 70
+1, 40
+
+1, 32
+1, 20
+
+1, 50
+1, 27
+
+1, 89
+1, 42
+
+1, 37
+1, 35
+
+m ar-20
+
+feb -20
+
+en e-20
+
+d ic-19
+
+m ar-19
+
+31, 37
+43.069
+
+35, 21
+41.987
+
+35, 33
+29.656
+
+41, 10
+18.780
+
+42, 79
+2.978
+
+47, 41
+40, 00
+30, 59
+23, 88
+59, 51
+59, 47
+
+53, 12
+41, 60
+38, 34
+24, 12
+63, 99
+68, 56
+
+60, 12
+50, 49
+44, 08
+31, 54
+69, 07
+76, 46
+
+66, 45
+56, 99
+47, 51
+30, 54
+71, 63
+81, 77
+
+62, 96
+56, 07
+44, 94
+22, 60
+60, 80
+64, 98
+
+Adelantos en cuenta corriente - 1 a 7 días- con acuerdo a empresas - más de $10 m
+
+38, 62
+
+43, 08
+
+50, 62
+
+58, 80
+
+61, 23
+
+T asas d e In terés In tern acio n ales
+
+m ar-20
+
+feb -20
+
+en e-20
+
+d ic-19
+
+m ar-19
+
+L IB O R
+1 mes
+6 meses
+
+0, 91
+0, 95
+
+1, 64
+1, 69
+
+1, 67
+1, 84
+
+1, 75
+1, 90
+
+2, 49
+2, 67
+
+U S T reasu ry B o n d
+2 años
+10 años
+
+0, 48
+0, 90
+
+1, 35
+1, 53
+
+1, 52
+1, 76
+
+1, 61
+1, 85
+
+2, 40
+2, 55
+
+F E D F u n ds R ate
+
+0, 80
+
+1, 75
+
+1, 75
+
+1, 75
+
+2, 50
+
+S E L IC (a 1 añ o)
+
+4, 07
+
+4, 28
+
+4, 50
+
+4, 68
+
+6, 50
+
+T asas de In terés Activas
+C au cio n es en p eso s
+Tasa de interés bruta a 30 días
+M onto operado (total de plazos)
+Préstam o s al secto r p riv ad o en p eso s
+Adelantos en cuenta corriente
+D ocumentos a sóla firma
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+
+(1)
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual S IS C E N 08, en tanto que a partir de julio 2010 corresponden
+al requerimiento informativo diario S IS C E N 18.
+
+Informe Monetario | Marzo de 2020 | BCRA | 11
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+T asas de In terés d e R eferen cia
+
+m ar-20
+
+feb -20
+
+en e-20
+
+d ic-19
+
+m ar-19
+
+15, 29
+
+22, 72
+
+41, 08
+
+53, 70
+
+50, 53
+
+T asas d e p ases en tre tercero s ru ed a R E PO
+1 día
+
+29, 53
+
+36, 04
+
+27, 60
+
+39, 91
+
+55, 18
+
+Monto operado de pases entre terceros rueda R E PO (promedio diario)
+
+21.787
+
+18.445
+
+10.025
+
+3.792
+
+17.708
+
+T asa L E L IQ
+
+38, 63
+
+45, 44
+
+51, 82
+
+61, 37
+
+62, 43
+
+m ar-20
+
+feb -20
+
+en e-20
+
+d ic-19
+
+m ar-19
+
+63, 12
+
+61, 35
+
+60, 01
+
+59, 87
+
+41, 51
+
+62, 75
+
+61, 13
+
+60, 53
+
+60, 53
+
+41, 55
+
+65, 96
+65, 86
+23.644
+
+63, 91
+63, 61
+22.362
+
+62, 11
+62, 06
+13.732
+
+64, 26
+63, 75
+15.870
+
+42, 89
+44, 89
+49.776
+
+T asas d e p ases B C R A
+Pasivos 1 día
+
+Mercad o C am b iario
+D ó lar S p ot
+
+M ayorista
+M inorista
+D ó lar F u tu ro
+ND F 1 mes
+R O F E X 1 mes
+Monto operado (total de plazos, millones de pesos)
+R eal (Pesos x R eal)
+
+13, 04
+
+14, 13
+
+14, 46
+
+14, 57
+
+10, 80
+
+E u ro (Pesos x E uro)
+
+69, 99
+
+66, 93
+
+66, 60
+
+66, 51
+
+46, 89
+
+m ar-20
+
+feb -20
+
+en e-20
+
+d ic-19
+
+m ar-19
+
+ME R VAL
+Indice
+M onto operado (millones de pesos)
+
+29.123
+904
+
+39.096
+904
+
+41.294
+904
+
+37.141
+885
+
+33.511
+829
+
+B o n o s d el G o b iern o (en parid ad)
+D IS C O UNT (US $ - Leg. NY )
+B O NAR 24 (US $)
+D IS C O UNT ($)
+
+43, 7
+35, 7
+58, 9
+
+59, 5
+44, 0
+65, 0
+
+64, 7
+49, 9
+64, 3
+
+70, 2
+52, 1
+52, 0
+
+83, 8
+91, 9
+83, 3
+
+R iesgo País (pu n to s b ásicos)
+E MB I+ Argentina
+E MB I+ Latinoamérica
+
+3.254
+606
+
+2.012
+420
+
+1.928
+416
+
+2.073
+431
+
+749
+539
+
+Mercad o d e C ap itales
+
+(1) C orresponden a promedios de los resultados de las licitaciones de cada mes.
+
+Informe Monetario | Marzo de 2020 | BCRA | 12
+
+8. Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35
+días de plazo.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en
+el BCRA.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEG: Derechos Especiales de Giro.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+FCI: Fondo Común de Inversión.
+FF: Fideicomiso Financiero.
+GBA: Gran Buenos Aires.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+LELIQ: Letras de Liquidez del BCRA.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos
+y los depósitos a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios
+en pesos y el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques cancelatorios y el total de depósitos en pesos y en moneda extranjera del sector público y privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+NDF: Non deliverable forward.
+NOCOM: Notas de Compensación de efectivo.
+ON: Obligación Negociable.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+TIR: Tasa Interna de Retorno.
+TM20: Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35
+días de plazo.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo
+VN: Valor Nominal.
+
+Informe Monetario | Marzo de 2020 | BCRA | 13
+
+

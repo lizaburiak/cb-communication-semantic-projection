@@ -1,0 +1,2777 @@
+Informe Monetario
+Mensual
+Septiembre de 2024
+
+Contenidos
+Pág. 2
+
+|
+
+1. Resumen ejecutivo
+
+Pág. 4
+
+|
+
+2. Demanda de dinero
+
+Pág. 4
+
+|
+
+3. Creación de dinero
+
+Pág. 7
+
+|
+
+4. Moneda extranjera
+
+Pág. 9
+
+|
+
+5. Resumen normativo
+
+Pág. 10 |
+
+6. Indicadores monetarios y financieros
+
+Pág. 13 |
+
+Glosario
+
+El cierre estadístico de este informe fue el 7 octubre de 2024. Todas las cifras son provisorias y están sujetas a revisión.
+Las consultas y/o los comentarios deben dirigirse a: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA.
+
+7,7
+
+10
+8
+
+7,0
+
+6
+
+4
+
+1.2 Resumen ejecutivo
+0
+
+M2 Priv. No remunerado
+
+Plazo Fijo S. Priv.
+
+Plazo Fijo UVA S. Priv.
+
+M3 Privado
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+1
+3
+5
+7
+9
+11
+13
+15
+17
+19
+21
+23
+25
+27
+29
+31
+33
+35
+37
+39
+41
+43
+45
+47
+49
+51
+53
+55
+57
+59
+61
+63
+65
+67
+69
+
+Base Monetaria
+
+Nota: incluye la cuenta en dólares y en pesos. Fuente: BCRA
+
+1,6%
+
+1,0%
+
+4,6%
+
+Cuenta Especial de Regularización de Activos (CERA)
+
+-0,5%
+
+1,0%
+Préstamos al S. Priv.
+var. mens. real s.e.
+
+7,7%
+Tasa de Política Monetaria
+nominal anual
+
+40,0%
+TCN $/USD
+Referencia - fin de mes
+
+970,92
+Reservas Internacionales
+millones de USD; fin de mes
+
+27.172
+La demanda de dinero, medida a través del M3 privado, registró un aumento de 1,0% en términos
+reales y sin estacionalidad, similar al del mes previo e inferior al observado entre mayo y julio. Al
+igual que el mes pasado, los depósitos a plazo fijo y, en menor medida, el circulante en poder del
+público, fue ron los que explicaron la suba.
+La Base Monetaria, a precios constantes y sin estacionalidad, presentó una dinámica similar a la
+demanda de dinero, con un crecimiento de 1,6% en el mes. En el acumulado del mes, la Base Monetaria creció $0,4 billones. La expansión estuvo asociada a la última licitación del Tesoro Nacional,
+dado que parte de los vencimientos se afrontaron con fondos de la cuenta en pesos del Tesoro en
+el BCRA. Esto ocurrió en un contexto en el que las entidades financieras esperan que se sostenga
+la demanda de crédito, por lo que decidieron posicionarse en instrumentos de menor plazo, como
+las LEFI. De este modo se esterilizó parte del efecto expansivo recién mencionado.
+Los préstamos en pesos al sector privado crecieron por sexto mes consecutivo en términos reales y
+ajustados por estacionalidad (7,7%). Al igual que en julio, el crecimiento se extendió a todas las líneas
+de crédito. Para encontrar un período con una dinámica similar hay que remontarse a fines de 2017.
+En particular, se destacó el desempeño de los préstamos personales e hipotecarios, con tasas de
+expansión mensuales de dos dígitos.
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 2
+
+Desde que se reglamentó el “Régimen de Regularización de Activos" los depósitos en moneda extranjera del sector privado presentaron un fuerte aumento. El saldo de la “Cuenta Especial de Regularización de Activos” (CERA) se ubicó a fin de mes en USD 11.900 millones. De este modo, ya
+se superó el saldo que había alcanzado en el blanqueo de capitales de 2016 (USD7.700 millones).
+Debido al éxito de la medida el Gobierno Nacional decidió prorrogar hasta el 31 de octubre el plazo
+para la manifestación de adhesión a la etapa 1 del régimen. En la misma dirección, también se
+extendió un mes más el plazo de adhesión de las siguientes etapas.
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 3
+
+2. Demanda de dinero
+El agregado monetario amplio, M3 privado1 registró un aumento de 1,0% mensual a precios constantes y
+ajustado por estacionalidad, similar al del mes previo, aunque algo menos intenso que el observado entre
+mayo y julio. Así, la demanda de dinero continuó mostrando señales de recuperación desde niveles mínimos históricos, en un contexto de consolidación del descenso de la inflación por debajo de los niveles del
+primer cuatrimestre y cierta mejoría de los indicadores adelantados de actividad. Así, volvió a situarse en
+11,5% del PIB, aunque todavía exhibe un descenso de 22,0% en la comparación interanual.
+A nivel de los componentes de la demanda de dinero, el crecimiento se vio impulsado principalmente por
+los depósitos a plazo fijo (ver Gráfico 2.1). En particular, estas colocaciones crecieron a una tasa promedio
+mensual de 4,6% s.e. a precios constantes. Por tipo de titular, el crecimiento se concentró en las colocaciones
+de personas humanas y jurídicas (excluyendo las Prestadoras de Servicios Financieros). La tasa de interés
+pagada por las colocaciones a plazo fijo se ubicó a lo largo del mes en torno a la tasa de política monetaria (ver
+Gráfico 2.2). Por su parte, los depósitos a la vista remunerados experimentaron una contracción mensual en
+términos reales de 5,8% s.e., lo cual se explicó fundamentalmente por la caída observada en la posición en
+cuenta corriente de los Fondos Comunes de Inversión de Money Market (FCI MM). Por su parte, en el segmento
+no remunerado, se observaron variaciones de menor magnitud, con una caída en términos reales de los depósitos a la vista no remunerados de 0,2% s.e. y una suba de 2,2% s.e. del circulante en poder del público.
+Gráfico 2.1 | Contribución a la var. mens. del M3 privado
+A precios constantes y sin estacionalidad
+
+Gráfico 2.2 | Tasas de interés de referencia y depósitos
+a plazo fijo en pesos del sector privado
+Datos diarios
+
+Fuente: BCRA.
+
+Fuente: BCRA.
+
+3. Creación de dinero
+3.1. Creación primaria
+La Base Monetaria registró en septiembre un aumento entre saldos a fin de mes de $443,1 mil millones (ver
+Gráfico 3.1.1). La expansión estuvo asociada a la licitación del Tesoro Nacional realizada hacia el final del
+mes. En efecto, parte de los vencimientos se afrontaron con fondos de la cuenta en pesos del Tesoro en el
+BCRA. Esto ocurrió en un contexto en el que las entidades financieras esperan que se sostenga la demanda
+
+1
+
+El M3 privado incluye el circulante en poder del público y los depósitos en pesos del sector privado no financiero (a la vista, a plazo y otros).
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 4
+
+de crédito, por lo que tendieron a posicionarse en instrumentos de menor plazo, como las LEFI. Esto esterilizó
+parte de la expansión monetaria.
+Por último, cabe mencionar que se efectuó una venta de dólares al Tesoro Nacional con fondos de la cuenta
+del Tesoro en pesos en el BCRA, por lo que el efecto monetario de esta operación fue neutro.
+Así, la Base Monetaria registró un aumento promedio mensual de 1,6% a precios constantes y sin estacionalidad. Al igual que en agosto, se trató de un crecimiento marcadamente inferior al observado en el período
+abril-julio (ver Gráfico 3.1.2). La menor demanda de Base Monetaria está en línea con la evolución del M3
+privado, que mostró una moderación en su ritmo de crecimiento de los últimos meses (a lo que se sumó un
+cambio de composición a favor de depósitos a plazo fijo, cuyo encaje es integrable con títulos públicos).
+Gráfico 3.1.1 | Base Monetaria y factores de variación
+desde el lado de la oferta
+Var. de saldos a fin de mes
+
+Fuente: BCRA.
+
+Gráfico 3.1.2 | Base Monetaria
+A precios constantes y sin estacionalidad
+
+Fuente: BCRA.
+
+3.2. Creación secundaria
+En septiembre los préstamos en pesos al sector privado registraron un aumento cercano a $4 billones, consistente con un crecimiento mensual de 7,7% a precios constantes y sin estacionalidad. Así, acumulan 6
+meses consecutivos de crecimiento y se encuentran en términos reales casi un 60% por encima del mínimo
+registrado en enero de 2024. El crecimiento de los préstamos se extendió a todas las líneas de crédito, al
+igual que en julio. Para encontrar un período con estas características hay que remontarse a fines de 2017.
+En particular, en septiembre se destacó la performance de los créditos personales e hipotecarios que crecieron a tasas mensuales de dos dígitos (ver Gráfico 3.2.1). En términos del PIB, el crédito al sector privado
+alcanzó un ratio de 5,9%, acumulando un aumento de 1,5 p.p. en los últimos 5 meses (ver Gráfico 3.2.2).
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 5
+
+Gráfico 3.2.1 | Contribución a la var. mensual
+de los préstamos en pesos al sector privado
+A precios constantes y sin estacionalidad
+
+Gráfico 3.2.2 | Préstamos al sector privado en términos
+del Producto
+
+Fuente: BCRA.
+
+El crecimiento en el mes fue impulsado en buena medida por los préstamos comerciales, que en conjunto
+exhibieron un incremento de 7,3% real s.e. y explicaron aproximadamente la mitad del crecimiento del mes.
+Dentro de los préstamos comerciales se destacaron los créditos instrumentados a través de documentos, que
+crecieron 8,8% mensual s.e. en términos reales y se encuentran 13,1% por encima del nivel registrado un año
+atrás. Tanto los documentos a sola firma como los documentos descontados mostraron una evolución favorable en el mes. Por su parte, los adelantos registraron en septiembre un aumento mensual de 4,3% s.e. en
+términos reales (+17,3% i.a.).
+Asimismo, el crédito al consumo continuó expandiéndose en septiembre y mostró una mejora de 7,6% mensual
+a precios constantes (12% i.a.). Los préstamos personales aumentaron 13,8% s.e. en términos reales frente a
+agosto, resultando la línea más dinámica en el mes, con un crecimiento interanual de 38,1% (ver Gráfico 3.2.3).
+Por su parte, las financiaciones en tarjetas de crédito moderaron su ritmo de expansión, exhibiendo un incremento mensual de 4,1% a precios constantes. De este modo, se ubican en un nivel similar al de septiembre de
+2023, previo a la caída iniciada a fin de ese año.
+Gráfico 3.2.3 | Préstamos personales
+A precios constantes y sin estacionalidad
+
+Gráfico 3.2.4 | Préstamos hipotecarios
+Monto otorgado promedio diario, a precios constantes
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 6
+
+Los préstamos con garantía real también mostraron un buen desempeño, impulsados por los préstamos hipotecarios, que exhibieron una suba mensual de 14,2% real s.e., la mayor expansión en los últimos 22 años. Aunque el stock de préstamos hipotecarios se mantiene 39,4% por debajo de su nivel de un año atrás, la evolución
+en los últimos meses está siendo impulsada por el otorgamiento de créditos ajustables por UVA, que exhiben
+un peso creciente en el monto total de préstamos hipotecarios otorgados. En particular, durante septiembre el
+otorgamiento de nuevos créditos para la vivienda prácticamente se duplicó y dicho crecimiento fue explicado
+casi en su totalidad por el otorgamiento de préstamos en UVA (ver Gráfico 3.2.4). Por su parte, los prendarios
+crecieron en el mes 8,8% real s.e. (-3,3% i.a.), en línea con el aumento de los patentamientos de automóviles.
+
+4. Moneda extranjera
+En el segmento en moneda extranjera, los principales activos y pasivos de las entidades financieras registraron aumentos. Influenciados por el “Régimen de Regularización de Activos”2, los depósitos del sector privado
+exhibieron un crecimiento de unos USD12.226 millones en septiembre y de USD12.780 millones desde mediados de agosto. Cabe destacar que el Gobierno Nacional decidió prorrogar hasta el 31 de octubre el plazo
+para la manifestación de adhesión a la etapa 1 del régimen (inicialmente tenía como fecha límite el 30 de septiembre).3 En la misma dirección, también se extendió un mes más el plazo de adhesión y pago adelantado
+obligatorio de las siguientes etapas. La medida se tomó con la finalidad de permitir que una mayor cantidad de
+sujetos interesados puedan adherir al Régimen. El alto grado de interés se reflejó en los volúmenes de depósitos
+en dólares, que hacia el final del mes superaron incluso los USD 1.000 millones diarios. Al 30 de septiembre, el
+saldo de la Cuenta Especial de Regularización de Activos (CERA) fue de aproximadamente USD11.900 millones.4
+Así, el saldo de depósitos en moneda extranjera del sector privado se ubicó en USD 31.445 millones, un nivel
+similar al máximo alcanzado en 2019 (ver Gráfico 4.1). Por su parte, los préstamos al sector privado presentaron
+un aumento de alrededor de USD400 millones, cerrando el mes en USD 7.511 millones.
+Las Reservas Internacionales del BCRA finalizaron septiembre con un saldo de USD27.172 millones, con un
+aumento de USD454 millones respecto a fines de agosto. Entre los factores de variación se destacó el aumento de la cuenta corriente de las entidades financieras en el BCRA, en un contexto de fuerte crecimiento de
+los depósitos en moneda extranjera del sector privado (ver Gráfico 4.2).
+
+2 Comunicación “A” 8090.
+3 Decreto 864/2024. Ver https://www.boletinoficial.gov.ar/detalleAviso/primera/314801/20240930
+4 Incluye saldo en pesos y dólares. Este último representa el 97% del total.
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 7
+
+Gráfico 4.1 | Depósitos en moneda extranjera
+del sector privado
+
+Gráfico 4.2 | Factores de variación de las reservas brutas
+(variación entre saldos a fin de mes)
+
+El BCRA siguió manteniendo una suba mensual del 2% del tipo de cambio nominal (TCN) bilateral respecto del
+dólar estadounidense, finalizando el mes en $970,92/USD. Esta política, tal como fue implementada, sigue
+siendo un ancla complementaria en el frente fiscal, contribuyendo a la reducción de la inflación.
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 8
+
+5. Resumen normativo
+Fecha
+de emisión
+
+19-sep-24
+
+19-sep-24
+
+30-sep-24
+
+Norma
+
+Descripción
+
+Com. “A” 8106
+
+Se incorpora al texto ordenado sobre Depósitos de Ahorro, Cuenta Sueldo y Especiales (apertura
+y titulares) que los titulares podrán vincular las cuentas a una tarjeta de débito y/o a otros medios
+electrónicos de pago para las operaciones autorizadas. Dichas operaciones se realizarán en la
+misma moneda de la cuenta. Asimismo, se sustituye que, se podrán efectuar movimientos de fondos hacia otras Cuentas Especiales de Regularización de Activos o cuentas aprobadas por AFIP,
+así como compras documentadas, hasta un monto regularizado de USD100.000 y para la adquisición de bienes muebles para inversión productiva.
+
+Com. “A” 8108
+
+1) Se estableció el acceso al mercado de cambios para pagar importaciones oficializadas a partir
+del 20 de septiembre del 2024 relacionadas con bienes específicos, 60 días después del registro
+de ingreso aduanero. 2) Se estableció que las entidades podrán permitir el acceso al mercado de
+cambios para repatriar inversiones de no residentes, siempre que se cumplan los requisitos normativos aplicables. 3) Se establece un plazo de 90 días para la confección de declaraciones juradas relacionadas con títulos valores, sin importar si están emitidos bajo legislación argentina o
+extranjera. 4) Se dispuso que las transferencias de títulos valores a entidades del exterior, con el
+fin de participar en operaciones de recompra de deuda, no deberán considerarse en las declaraciones juradas vinculadas.
+
+Com. “A” 8110
+
+Se sustituyó en el texto sobre sobre Depósitos de Ahorro, Cuenta Sueldo y Especiales (Movimientos de Fondos): “Los fondos depositados deberán permanecer indisponibles hasta el 30/09/24 o
+31/10/24 inclusive. En el caso de que el importe total regularizado sea de hasta USD100.000 y el
+titular decida transferir el importe depositado en esta cuenta hacia otra cuenta propia antes de las
+fechas límites previstas para la manifestación de adhesión de la Etapa 1, la entidad financiera deberá requerir que este último manifieste con carácter de declaración jurada.
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 9
+
+6. Indicadores monetarios y financieros
+Cifras en miles de milliones, expresadas en la moneda de origen. Cifras provisorias y sujetos a revisión.
+Promedios mensuales
+
+Variaciones porcentuales promedio de sep-24
+
+Principales variables monetarias vinculadas al BCRA
+
+mensual
+sep-24
+
+Base monetaria
+
+ago-24
+
+jul-24
+
+dic-23
+
+% del PIB
+
+acumulado en 2024
+
+interanual
+
+sep-23
+Nominal s.o.
+
+Real s.e.
+
+Nominal s.o.
+
+Real s.e.
+
+Nominal
+
+Real
+
+sep-24
+
+dic-23
+3,2%
+
+22.787,4
+
+22.520,8
+
+21.504,7
+
+9.209,6
+
+6.533,0
+
+1,2%
+
+1,6%
+
+147,4%
+
+38,4%
+
+248,8%
+
+16,9%
+
+3,6%
+
+14.584,9
+
+14.177,1
+
+13.482,5
+
+6.836,4
+
+5.267,6
+
+2,9%
+
+3,0%
+
+113,3%
+
+18,0%
+
+176,9%
+
+-7,2%
+
+2,3%
+
+2,4%
+
+Circulante en poder del público
+
+13.077,9
+
+12.749,0
+
+12.183,7
+
+6.031,4
+
+4.737,6
+
+2,6%
+
+2,2%
+
+116,8%
+
+18,2%
+
+176,0%
+
+-7,5%
+
+2,0%
+
+2,1%
+
+Efectivo en entidades financieras
+
+1.507,0
+
+1.428,1
+
+1.298,8
+
+805,0
+
+530,0
+
+5,5%
+
+9,4%
+
+87,2%
+
+15,9%
+
+184,4%
+
+-4,7%
+
+0,2%
+
+0,3%
+
+8.202,5
+
+8.343,7
+
+8.022,1
+
+2.373,2
+
+1.265,4
+
+-1,7%
+
+-4,8%
+
+245,6%
+
+83,4%
+
+548,2%
+
+117,3%
+
+1,3%
+
+0,8%
+
+10.501,7
+
+10.341,6
+
+17.728,3
+
+26.862,6
+
+21.346,1
+
+1,5%
+
+-1,7%
+
+-60,9%
+
+-79,3%
+
+-50,8%
+
+-83,5%
+
+1,6%
+
+9,5%
+
+0,0
+
+0,0
+
+7.583,0
+
+20.468,6
+
+5.778,1
+
+-
+
+-
+
+-100,0%
+
+-100,0%
+
+-100,0%
+
+-100,0%
+
+0,0%
+
+7,2%
+
+BOPREAL
+
+9.601,4
+
+9.410,5
+
+9.219,8
+
+-
+
+-
+
+2,0%
+
+-1,2%
+
+-
+
+-
+
+-
+
+-
+
+1,5%
+
+-
+
+LEDIV
+
+735,1
+
+759,4
+
+758,5
+
+2.544,0
+
+676,7
+
+-3,2%
+
+-6,3%
+
+-71,1%
+
+-84,7%
+
+8,6%
+
+-63,6%
+
+0,1%
+
+0,9%
+
+LEGAR
+
+165,3
+
+171,6
+
+167,0
+
+165,4
+
+81,8
+
+-3,7%
+
+-6,8%
+
+-0,1%
+
+-47,0%
+
+102,0%
+
+-32,3%
+
+0,0%
+
+0,1%
+
+Otros
+
+0,0
+
+0,0
+
+0,0
+
+3.684,6
+
+14.809,5
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+0,0%
+
+1,3%
+
+13.403,8
+
+11.702,0
+
+5.565,7
+
+-
+
+-
+
+14,5%
+
+10,9%
+
+-
+
+-
+
+-
+
+-
+
+2,1%
+
+-
+
+27,6
+
+27,5
+
+28,1
+
+21,9
+
+27,5
+
+0,2%
+
+-
+
+25,9%
+
+-
+
+0,3%
+
+-
+
+4,1%
+
+4,9%
+
+Circulación monetaria
+
+Cuenta corriente en el BCRA
+Pasivos Remunerados del BCRA (VN $)
+Pases Pasivos
+
+LEFI en BCRA (valor técnico)
+Reservas internacionales del BCRA en dólares
+
+Mensual
+
+Factores de variación promedio mensual
+
+Trimestral
+
+Acumulado 2024
+
+Interanual
+
+Nominal
+
+Contribución
+
+Nominal
+
+Contribución
+
+Nominal
+
+Contribución
+
+Nominal
+
+Contribución
+
+266,7
+
+1,2%
+
+4.601,6
+
+25,3%
+
+13.577,8
+
+147,4%
+
+16.254,4
+
+248,8%
+
+-844,6
+
+-3,8%
+
+-4.391,3
+
+-24,1%
+
+5.187,6
+
+56,3%
+
+5.525,3
+
+84,6%
+
+Sector Público
+
+7,8
+
+0,0%
+
+-3.321,8
+
+-18,3%
+
+-23.375,1
+
+-253,8%
+
+-24.949,5
+
+-381,9%
+
+Saldo Pasivos remunerados en moneda extranjera
+
+39,6
+
+0,2%
+
+90,3
+
+0,5%
+
+-5.510,9
+
+-59,8%
+
+-5.955,2
+
+-91,2%
+
+Saldo Pasivos remunerados en pesos
+
+36,5
+
+0,2%
+
+17.833,0
+
+98,1%
+
+23.859,1
+
+259,1%
+
+19.413,9
+
+297,2%
+
+Base monetaria (en billones $)
+Sector Externo (incluye compras netas al S. Público)
+
+Intereses de Pasivos Remunerados
+
+-0,6
+
+0,0%
+
+591,8
+
+3,3%
+
+12.150,4
+
+131,9%
+
+18.976,0
+
+290,5%
+
+LEFI
+
+1.282,2
+
+5,7%
+
+-7.416,4
+
+-40,8%
+
+-7.416,4
+
+-80,5%
+
+-7.416,4
+
+-113,5%
+
+Otros
+
+-254,2
+
+-1,1%
+
+1.216,0
+
+6,7%
+
+8.683,1
+
+94,3%
+
+10.660,2
+
+163,2%
+
+Reservas Internacionales del BCRA
+
+43,2
+
+0,2%
+
+-1.819,3
+
+-6,2%
+
+5.677,7
+
+25,9%
+
+90,9
+
+0,3%
+
+Compra de divisas
+
+90,6
+
+0,3%
+
+52,6
+
+0,2%
+
+16.292,0
+
+74,4%
+
+16.979,9
+
+61,8%
+
+Organismos internacionales5
+
+-349,3
+
+-1,3%
+
+-843,7
+
+-2,9%
+
+-3.455,3
+
+-15,8%
+
+-7.962,1
+
+-29,0%
+
+Otras operaciones del sector público
+
+-150,4
+
+-0,5%
+
+-3.307,0
+
+-11,2%
+
+-5.059,5
+
+-23,1%
+
+-5.257,9
+
+-19,1%
+
+Efectivo mínimo
+
+389,5
+
+1,4%
+
+2.242,8
+
+7,6%
+
+1.646,3
+
+7,5%
+
+1.401,7
+
+5,1%
+
+Tipo de pase
+
+427,4
+
+1,6%
+
+803,6
+
+2,7%
+
+1.132,6
+
+5,2%
+
+1.755,3
+
+6,4%
+
+Otros
+
+-364,6
+
+-1,3%
+
+-767,6
+
+-2,6%
+
+-4.878,3
+
+-22,3%
+
+-6.826,0
+
+-24,8%
+
+Nota: El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+5 No incluye al Banco de Desarrollo de América Latina (CAF) ni al Banco Centroamericano de Integración Económica (BCIE).
+Requerimiento e Integración de Efectivo Mínimo
+
+sep-24
+
+ago-24
+
+jul-24
+
+% de depósitos totales en pesos
+
+Moneda Nacional
+Exigencia neta de deducciones
+
+22,9
+
+23,3
+
+23,4
+
+Integración en cuentas corrientes
+
+10,1
+
+10,8
+
+10,8
+
+Integración BOTE 2027
+
+3,6
+
+3,7
+
+3,9
+
+Integración Resto Títulos Públicos
+
+17,3
+
+19,4
+
+19,9
+
+Moneda Extranjera
+
+% de depósitos totales en moneda extranjera
+
+Exigencia
+
+24,0
+
+24,0
+
+Integración (incluye defecto de aplicación de recursos)
+
+42,7
+
+49,2
+
+47,3
+
+Posición (1)
+
+18,7
+
+25,2
+
+23,3
+
+(1) Posición = Integración - Exigencia
+
+24,0
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 10
+
+Cifras en miles de millones, expresadas en la moneda de origen. Cifras provisorias y sujetos a revisión.
+Promedios mensuales
+Principales variables monetarias y del sistema financiero
+
+% del PIB4
+
+Variaciones porcentuales promedio de sep-24
+
+sep-24
+
+ago-24
+
+jul-24
+
+dic-23
+
+sep-23
+
+80.728,5
+
+77.198,6
+
+74.182,0
+
+39.811,0
+
+61.566,2
+
+59.329,5
+
+57.348,9
+
+32.826,7
+
+Depósitos a la vista del sector privado
+
+32.104,1
+
+31.997,9
+
+31.936,5
+
+No Remunerados
+
+21.559,8
+
+21.159,9
+
+Remunerados
+
+10.544,4
+
+Depósitos a plazo fijo y otros del sector privado
+Plazo fijo
+
+Mensual
+
+Acumulado en 2024
+
+Interanual
+
+sep-24
+
+dic-23
+
+-18,9%
+
+12,4%
+
+13,7%
+
+-24,3%
+
+9,5%
+
+11,3%
+
+146,5%
+
+-17,4%
+
+5,0%
+
+6,4%
+
+1,1%
+
+151,4%
+
+-15,7%
+
+3,4%
+
+4,1%
+
+61,0%
+
+-14,6%
+
+137,1%
+
+-20,5%
+
+1,6%
+
+2,3%
+
+4,3%
+
+116,6%
+
+14,9%
+
+106,7%
+
+-30,7%
+
+4,5%
+
+4,8%
+
+8,1%
+
+4,6%
+
+117,6%
+
+15,4%
+
+105,6%
+
+-31,1%
+
+4,4%
+
+4,7%
+
+13.592,1
+
+8,3%
+
+4,9%
+
+115,9%
+
+14,6%
+
+102,5%
+
+-32,1%
+
+4,2%
+
+4,5%
+
+374,3
+
+268,8
+
+2,8%
+
+-0,5%
+
+193,9%
+
+55,9%
+
+309,3%
+
+37,2%
+
+0,2%
+
+0,1%
+
+109,3
+
+146,7
+
+130,4
+
+63,3%
+
+58,1%
+
+77,4%
+
+-5,9%
+
+99,5%
+
+-33,1%
+
+0,0%
+
+0,1%
+
+910,4
+
+946,8
+
+227,6
+
+138,3
+
+-7,8%
+
+-10,7%
+
+269,0%
+
+95,8%
+
+507,0%
+
+103,5%
+
+0,1%
+
+0,1%
+
+839,1
+
+858,2
+
+780,0
+
+446,5
+
+335,5
+
+-2,2%
+
+-5,4%
+
+87,9%
+
+-0,3%
+
+150,1%
+
+-16,1%
+
+0,1%
+
+0,2%
+
+19.162,4
+
+17.869,0
+
+16.833,1
+
+6.984,3
+
+6.080,0
+
+7,2%
+
+3,8%
+
+174,4%
+
+45,6%
+
+215,2%
+
+5,7%
+
+2,9%
+
+2,5%
+
+M2 Total
+
+53.081,0
+
+51.934,4
+
+50.915,6
+
+28.769,4
+
+19.989,0
+
+2,2%
+
+-0,4%
+
+84,5%
+
+2,8%
+
+165,6%
+
+-11,0%
+
+8,2%
+
+9,8%
+
+M3 Total
+
+94.157,5
+
+90.281,5
+
+86.715,7
+
+46.163,4
+
+38.318,9
+
+4,3%
+
+1,5%
+
+104,0%
+
+10,6%
+
+145,7%
+
+-17,6%
+
+14,5%
+
+16,0%
+
+M2 privado
+
+45.182,1
+
+44.746,9
+
+44.120,2
+
+25.255,7
+
+17.761,8
+
+1,0%
+
+-1,0%
+
+78,9%
+
+1,5%
+
+154,4%
+
+-14,7%
+
+7,1%
+
+8,5%
+
+M2 privado no remunerado3
+
+34.637,7
+
+33.908,9
+
+33.678,0
+
+18.707,5
+
+13.313,8
+
+2,1%
+
+1,0%
+
+85,2%
+
+6,9%
+
+160,2%
+
+-12,8%
+
+5,4%
+
+6,2%
+
+M3 privado
+
+74.644,1
+
+72.078,6
+
+69.532,6
+
+38.858,1
+
+32.018,7
+
+3,6%
+
+1,0%
+
+92,1%
+
+2,4%
+
+133,1%
+
+-21,8%
+
+11,5%
+
+13,7%
+
+39.009,1
+
+34.933,5
+
+30.405,2
+
+15.601,3
+
+11.885,0
+
+11,7%
+
+7,7%
+
+150,0%
+
+35,9%
+
+228,2%
+
+10,0%
+
+5,9%
+
+5,3%
+
+38.617,6
+
+34.612,5
+
+30.116,9
+
+15.413,5
+
+11.736,9
+
+11,6%
+
+7,7%
+
+150,5%
+
+36,3%
+
+229,0%
+
+10,3%
+
+5,9%
+
+5,3%
+
+Adelantos
+
+4.340,4
+
+4.261,5
+
+4.273,5
+
+1.626,3
+
+1.240,2
+
+1,9%
+
+4,3%
+
+166,9%
+
+47,5%
+
+250,0%
+
+17,3%
+
+0,7%
+
+0,6%
+
+Documentos
+
+12.182,0
+
+10.654,8
+
+9.198,3
+
+4.741,8
+
+3.611,1
+
+14,3%
+
+8,8%
+
+156,9%
+
+37,0%
+
+237,3%
+
+13,1%
+
+1,8%
+
+1,6%
+
+Hipotecarios
+
+873,6
+
+734,8
+
+647,7
+
+594,4
+
+483,6
+
+18,9%
+
+14,2%
+
+47,0%
+
+-20,3%
+
+80,6%
+
+-39,4%
+
+0,1%
+
+0,2%
+
+Prendarios
+
+2.228,4
+
+1.952,6
+
+1.561,2
+
+942,4
+
+772,4
+
+14,1%
+
+8,8%
+
+136,5%
+
+25,9%
+
+188,5%
+
+-3,3%
+
+0,3%
+
+0,3%
+
+Personales
+
+6.573,7
+
+5.538,2
+
+4.519,2
+
+1.927,1
+
+1.595,8
+
+18,7%
+
+13,8%
+
+241,1%
+
+75,4%
+
+311,9%
+
+38,1%
+
+1,0%
+
+0,7%
+
+Tarjetas de crédito
+
+10.485,6
+
+9.698,0
+
+8.383,9
+
+4.857,9
+
+3.509,4
+
+8,1%
+
+4,1%
+
+115,8%
+
+22,8%
+
+198,8%
+
+0,2%
+
+1,6%
+
+1,6%
+
+Otros
+
+1.933,9
+
+1.772,7
+
+1.533,1
+
+723,6
+
+524,4
+
+9,1%
+
+5,7%
+
+167,2%
+
+46,8%
+
+268,8%
+
+23,6%
+
+0,3%
+
+0,2%
+
+391,5
+
+320,9
+
+288,2
+
+187,8
+
+148,1
+
+22,0%
+
+18,1%
+
+108,5%
+
+10,6%
+
+164,4%
+
+-11,4%
+
+0,1%
+
+0,1%
+
+25,7
+
+21,1
+
+20,4
+
+16,9
+
+17,1
+
+21,4%
+
+-
+
+52,1%
+
+-
+
+49,9%
+
+-
+
+3,8%
+
+3,9%
+
+23,6
+
+18,8
+
+18,2
+
+14,5
+
+15,0
+
+25,5%
+
+-
+
+62,4%
+
+-
+
+57,2%
+
+-
+
+3,5%
+
+3,3%
+
+a la vista
+
+19,8
+
+15,1
+
+14,8
+
+11,6
+
+11,7
+
+30,8%
+
+-
+
+70,5%
+
+-
+
+69,1%
+
+-
+
+2,9%
+
+2,6%
+
+a plazo fijo y otros
+
+3,8
+
+3,6
+
+3,5
+
+2,9
+
+3,3
+
+3,6%
+
+-
+
+29,7%
+
+-
+
+14,6%
+
+-
+
+0,6%
+
+0,7%
+
+2,1
+
+2,4
+
+2,2
+
+2,4
+
+2,1
+
+-11,5%
+
+-
+
+-11,4%
+
+-
+
+-1,5%
+
+-
+
+0,3%
+
+0,6%
+
+7,4
+
+6,9
+
+6,7
+
+3,7
+
+4,1
+
+7,3%
+
+-
+
+101,7%
+
+-
+
+82,8%
+
+-
+
+1,1%
+
+0,8%
+
+7,2
+
+6,7
+
+6,5
+
+3,5
+
+3,9
+
+7,5%
+
+-
+
+107,9%
+
+-
+
+87,6%
+
+-
+
+1,1%
+
+0,8%
+
+Documentos
+
+5,1
+
+4,8
+
+4,7
+
+2,2
+
+2,5
+
+7,1%
+
+-
+
+130,3%
+
+-
+
+101,6%
+
+-
+
+0,8%
+
+0,5%
+
+Tarjetas de Crédito
+
+0,4
+
+0,4
+
+0,4
+
+0,3
+
+0,3
+
+-1,6%
+
+-
+
+37,5%
+
+-
+
+40,8%
+
+-
+
+0,1%
+
+0,1%
+
+Resto
+
+1,7
+
+1,5
+
+1,4
+
+1,0
+
+1,0
+
+11,6%
+
+-
+
+78,2%
+
+-
+
+66,5%
+
+-
+
+0,3%
+
+0,2%
+
+0,2
+
+0,2
+
+0,2
+
+0,2
+
+0,2
+
+-2,6%
+
+-
+
+-9,0%
+
+-
+
+-11,1%
+
+-
+
+0,0%
+
+0,0%
+
+Nominal s.o.
+
+Real s.e.
+
+Nominal s.o.
+
+Real s.e.
+
+Nominal
+
+Real
+
+33.361,0
+
+4,6%
+
+1,0%
+
+102,8%
+
+10,7%
+
+142,0%
+
+27.281,1
+
+3,8%
+
+0,2%
+
+87,5%
+
+3,1%
+
+125,7%
+
+19.224,4
+
+13.024,2
+
+0,3%
+
+-3,3%
+
+67,0%
+
+-5,8%
+
+21.494,3
+
+12.676,1
+
+8.576,2
+
+1,9%
+
+0,3%
+
+70,1%
+
+10.838,0
+
+10.442,2
+
+6.548,3
+
+4.448,1
+
+-2,7%
+
+-5,8%
+
+29.462,0
+
+27.331,7
+
+25.412,4
+
+13.602,3
+
+14.256,8
+
+7,8%
+
+28.622,9
+
+26.473,4
+
+24.632,4
+
+13.155,8
+
+13.921,3
+
+No Ajustables por CER/UVA/Tipo de cambio
+
+27.522,9
+
+25.403,6
+
+23.576,3
+
+12.745,3
+
+Ajustables por CER/UVA
+
+1.100,0
+
+1.069,8
+
+1.056,1
+
+Tradicionales
+
+260,3
+
+159,4
+
+Precancelables
+
+839,7
+
+Otros depósitos
+Depósitos del sector público2
+
+Segmento en moneda doméstica
+Depósitos Totales del sector no financiero en pesos1
+Depósitos del sector privado
+
+Agregados monetarios
+
+Agregados monetarios privados
+
+Préstamos Totales al sector no financiero en pesos
+Préstamos al sector privado no financiero
+
+Préstamos al sector público no financiero
+1
+
+Segmento en moneda extranjera
+
+Depósitos del sector no financiero en dólares
+Depósitos del sector privado no financiero en dólares
+
+Depósitos del sector público no financiero en dólares
+Préstamos al sector no financiero en dólares
+Préstamos al sector privado no financiero en dólares
+
+Préstamos al sector público no financiero en dólares
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros.
+2 Neto de la utilización de fondos unificados.
+3 Excluye respecto del M2 privado los depósitos a la vista remunerados.
+4 Se calcula en base a la serie sin estacionalidad del mes y al PIB sin estacionalidad estimado promedio móvil de 3 meses.
+Nota: Las definiciones de los agregados monetarios se pueden encontrar en el Glosario
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 11
+
+Tasas en porcentaje nominal anual (salvo especificación en contrario) y montos en miles de millones. Promedios mensuales.
+Tasas de Interés de instrumentos de regulación monetaria
+
+sep-24
+
+TEA sep-24
+
+ago-24
+
+jul-24
+
+dic-23
+
+sep-23
+
+Tasa de Politica Monetaria
+
+40,00
+
+49,15
+
+40,00
+
+40,00
+
+110,06
+
+111,00
+
+Activos 1 día
+
+45,50
+
+57,57
+
+48,00
+
+54,58
+
+160,00
+
+140,00
+
+sep-24
+
+TEA sep-24
+
+ago-24
+
+jul-24
+
+dic-23
+
+sep-23
+
+Tasas de pases entre terceros rueda REPO a 1 día
+
+42,34
+
+52,67
+
+41,05
+
+35,52
+
+84,61
+
+90,47
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+
+180,0
+
+96,5
+
+91,1
+
+31,6
+
+27,0
+
+41,99
+
+37,73
+
+98,07
+
+105,52
+
+107,6
+
+87,6
+
+38,0
+
+21,1
+
+Tasas de pases BCRA
+
+Tasas de Interés del Mercado Interbancario
+
+Call en pesos (a 1 día hábil)
+Tasa
+
+43,68
+
+Monto operado (promedio diario)
+
+115,6
+
+Tasas de Interés Pasivas
+
+54,73
+
+sep-24
+
+TEA sep-24
+
+ago-24
+
+jul-24
+
+dic-23
+
+sep-23
+
+32,78
+
+38,77
+
+31,59
+
+30,09
+
+85,05
+
+93,33
+
+Personas humanas hasta $1 millón (30-35 días)
+
+35,66
+
+42,11
+
+35,25
+
+32,90
+
+124,45
+
+117,55
+
+TM20 Total (más de $20 millones, 30-35 días)
+
+40,66
+
+49,18
+
+39,86
+
+37,50
+
+117,06
+
+109,37
+
+TM20 Bancos Privados (más de $20 millones, 30-35 días)
+
+41,25
+
+50,03
+
+40,56
+
+38,69
+
+120,56
+
+111,19
+
+BADLAR Total (más de $1 millón, 30-35 días)
+
+39,20
+
+47,08
+
+38,50
+
+36,17
+
+119,95
+
+112,43
+
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+39,44
+
+47,42
+
+38,75
+
+37,00
+
+122,44
+
+114,19
+
+sep-24
+
+TEA sep-24
+
+ago-24
+
+jul-24
+
+dic-23
+
+sep-23
+
+53,22
+
+70,20
+
+51,91
+
+50,90
+
+126,03
+
+117,01
+
+48,07
+
+61,37
+
+46,79
+
+45,61
+
+111,53
+
+113,52
+
+Documentos a sola firma
+
+37,65
+
+44,89
+
+37,66
+
+34,83
+
+114,74
+
+104,70
+
+Hipotecarios
+
+33,21
+
+38,77
+
+27,89
+
+32,76
+
+113,17
+
+91,62
+
+Prendarios
+
+39,32
+
+47,25
+
+33,23
+
+32,52
+
+76,72
+
+78,82
+
+Personales
+
+68,75
+
+95,19
+
+68,15
+
+63,43
+
+139,73
+
+97,67
+
+Tarjetas de crédito
+
+82,12
+
+121,37
+
+82,06
+
+86,82
+
+120,47
+
+92,47
+
+sep-24
+
+TEA sep-24
+
+ago-24
+
+jul-24
+
+dic-23
+
+sep-23
+
+Depósitos a plazo fijo en dólares (30 a 44 días)
+
+0,44
+
+0,45
+
+0,47
+
+0,39
+
+0,31
+
+0,33
+
+Documentos a sola firma en dólares
+
+4,28
+
+4,36
+
+5,08
+
+4,96
+
+3,80
+
+6,94
+
+sep-24
+
+Var. Mensual (%)
+
+ago-24
+
+jul-24
+
+dic-23
+
+sep-23
+
+Depósitos a la Vista
+Remunerados
+Plazo Fijo
+
+Tasas de Interés Activas
+Préstamos al sector privado no financiero en pesos
+Adelantos en cuenta corriente
+1 a 7 días —con acuerdo a empresas— más de $10 millones
+
+Tasas de interés del segmento en moneda extranjera
+
+Tipo de Cambio
+TCN peso/ dólar
+Mayorista (Com. "A" 3.500)
+Minorista1
+TCN peso/ real
+TCN peso/ euro
+
+962,06
+967,55
+
+2,03
+1,57
+
+942,93
+952,62
+
+923,82
+932,90
+
+633,76
+649,57
+
+350,00
+357,25
+
+173,76
+1.068,75
+
+2,35
+2,86
+
+169,77
+1.039,04
+
+166,69
+1.002,26
+
+130,24
+696,97
+
+70,85
+373,72
+
+ITCNM
+
+6.137,05
+
+2,44
+
+5.991,02
+
+5.836,09
+
+4.224,91
+
+2.291,32
+
+ITCRM
+
+86,20
+
+-1,08
+
+87,15
+
+87,84
+
+124,87
+
+100,66
+
+1 El Tipo de Cambio Minorista de Referencia ofrecido en la Ciudad Autónoma de Buenos Aires se calcula considerando los tipos de cambio comprador y vendedor anotados por las entidades
+adheridas, ponderados por su participación en el mercado minorista. (Comunicación "B " 9791)
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 12
+
+Glosario
+ANSES: Administración Nacional de Seguridad Social.
+AFIP: Administración Federal de Ingresos Públicos.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35
+días de plazo.
+BCRA: Banco Central de la República Argentina.
+BIS: Banco internacional de pagos, por sus siglas en inglés.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en el BCRA.
+BOPREAL: Bonos para la Reconstrucción de una Argentina Libre.
+CC BCRA: Depósitos en cuenta corriente en el BCRA.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEG: Derechos Especiales de Giro.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+FCI: Fondo Común de Inversión.
+FMI: Fondo Monetario Internacional.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales.
+IPC: Índice de Precios al Consumidor.
+ITCNM: Índice de Tipo de Cambio Nominal Multilateral.
+ITCRM: Índice de Tipo de Cambio Real Multilateral.
+LECAP: Letras del Tesoro Nacional Capitalizables en Pesos
+LFIP: Línea de Financiamiento a la Inversión Productiva.
+M2 Total: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos
+y los depósitos a la vista en pesos del sector público y privado no financiero.
+M2 privado: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en
+pesos y los depósitos a la vista en pesos del sector privado no financiero.
+M2 privado transaccional: Medios de pago, comprende el circulante en poder del público, los cheques
+cancelatorios en pesos y los depósitos a la vista no remunerados en pesos del sector privado no financiero.
+M3 Total: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques
+cancelatorios en pesos y el total de depósitos en pesos del sector público y privado no financiero.
+M3 privado: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques
+MiPyMEs: Micro, Pequeñas y Medianas Empresas.
+cancelatorios en pesos y el total de depósitos en pesos del sector privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+MM: Money Market.
+MLC: Mercado Libre de Cambios.
+n.a.: nominal annual.
+e.a.: efectiva anual.
+NOCOM: Notas de Compensación de efectivo.
+ON: Obligación Negociable.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+PSP: Proveedor de Servicios de Pago.
+p.p.: Puntos porcentuales.
+ROFEX: Mercado a término de Rosario.
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 13
+
+s.e.: sin estacionalidad.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+SIMPES: Sistema Integral de Monitoreo de Pagos al Exterior de Servicios.
+TCN: Tipo de Cambio Nominal.
+TIR: Tasa Interna de Retorno.
+TM20: Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35
+días de plazo.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo.
+
+Informe Monetario Mensual | Septiembre de 2024 | BCRA | 14
+
+

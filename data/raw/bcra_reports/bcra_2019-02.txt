@@ -1,0 +1,1929 @@
+Informe Monetario
+Mensual
+Febrero de 2019
+
+Informe Monetario Mensual
+Febrero 2019
+
+1. Síntesis
+
+
+El Banco Central de la República Argentina (BCRA) sobrecumplió nuevamente la meta de Base Monetaria (BM) en febrero.
+El saldo promedio de la BM fue $1.343 mil millones, $41 mil millones (3%) por debajo de la meta de $1.384 mil millones.
+La meta de febrero incluyó un incremento de $33,5 mil millones por la compra de US$560 millones de enero más el efecto
+promedio de los US$418 millones adquiridos en febrero.
+
+
+
+La tasa promedio de LELIQ bajó significativamente durante los primeros días del mes, acelerada por el ingreso de capitales
+del exterior. El 8 de febrero, el BCRA dispuso que la tenencia de LELIQ de cada entidad financiera estaría acotada por los
+depósitos que capte o por su Responsabilidad Patrimonial Computable. Esto significó un límite al posicionamiento en
+pasivos del BCRA para los flujos de capitales externos de muy corto plazo, lo que produjo la reversión parcial de la baja de
+la tasa de interés de referencia.
+
+
+
+Al término de febrero, la tasa promedio de LELIQ fue 50,13%, 3,6 p.p. menor que su nivel a fines de enero. Las tasas de
+interés pagadas por los depósitos a plazo replicaron parcialmente la trayectoria de la tasa del BCRA, con un leve aumento
+durante los últimos días del mes. Así, por ejemplo, la BADLAR de bancos privados se ubicó en 37,1% a fin de mes, mostrando un descenso mensual de 7,4 p.p.
+
+
+
+El saldo promedio mensual de los depósitos a plazo fijo en pesos del sector privado creció 6,8% en términos nominales
+($71 mil millones), y completó un aumento de 77% en los últimos 12 meses. En términos reales y ajustados por estacionalidad subieron 1,7%, completando cinco meses de crecimiento ininterrumpido.
+
+
+
+En términos nominales y ajustado por estacionalidad, el saldo de préstamos en pesos al sector privado aumentó 0,5%, tras
+cuatro meses consecutivos de variaciones negativas. En el mes hubo un crecimiento de los préstamos más orientados al
+consumo y una caída de los comerciales. En términos reales y ajustados por estacionalidad, los préstamos en pesos al
+sector privado disminuyeron 2,6% respecto a enero.
+
+
+
+Las tasas de interés de los préstamos comerciales mantuvieron una trayectoria persistentemente decreciente. La aplicada
+a los documentos a sola firma promedió 52,3% y la correspondiente al descuento de documentos se ubicó en 49,8%, con
+caídas mensuales de 12,9 p.p. y 7,9 p.p., respectivamente. Entre las entidades que otorgan préstamos personales se observó mayor dispersión de tasas de interés y una concentración del aumento de los montos otorgados en aquellas entidades que presentaron las mayores reducciones de las tasas.
+
+El cierre estadístico de este informe fue el 8 de marzo de 2019.
+Todas las cifras son provisorias y están sujetas a revisión.
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA
+
+Informe Monetario | Febrero de 2019 | BCRA | 1
+
+2. Agregados monetarios
+El Banco Central de la República Argentina Gráfico 2.1
+(BCRA) sobrecumplió nuevamente la meta de
+Base Monetaria (BM) en febrero. El saldo promedio de la BM fue $1.343 mil millones, lo que
+implicó un sobrecumplimiento de $41 mil millones (3%) respecto de la meta de $1.384 mil
+millones (ver Gráfico 1). La meta de febrero
+incluyó un incremento de $33,5 mil millones
+respecto a la original por las compras de dólares del BCRA: $20,9 mil millones producto
+del efecto pleno de los US$560 millones adquiridos en enero, más $12,6 mil millones correspondiente al efecto promedio de los
+US$418 millones de febrero. Para moderar el
+impacto de la dinámica inflacionaria de corto plazo sobre las expectativas de inflación, el Comité
+de Política Monetaria del BCRA anunció que mantendrá el sobrecumplimiento de la meta de base
+monetaria durante los próximos tres meses, hasta mayo inclusive.1
+El saldo promedio mensual de la BM disminuyó 0,2% respecto a enero, con una caída de la circulación monetaria (circulante en poder del público y efectivo en bancos), asociada principalmente a su
+comportamiento estacional, parcialmente compensada por el aumento del saldo en cuentas corrientes en el BCRA, para atender los requerimientos de encajes. En efecto, el circulante en poder del
+público disminuyó 2,7% en términos nominales, pero al ajustar por estacionalidad mostró un crecimiento mensual de 0,3%. A su vez, el crecimiento de la integración de encajes estuvo vinculado
+fundamentalmente al aumento de los depósitos a plazo del sector privado.
+Gráfico 2.2
+
+Gráfico 2.3
+miles de
+millones $
+
+Depósitos a plazo en UVA del sector privado
+saldos diarios
+Febrero
+
+22
+20
+18
+16
+
+De $1 millón y más
+Menos de $1 millón
+
+14
+12
+10
+8
+6
+4
+2
+0
+sep-17
+dic-17
+Fuente: BCRA
+
+mar-18
+
+jun-18
+
+sep-18
+
+dic-18
+
+Los depósitos a plazo fijo en pesos del sector privado crecieron en febrero 6,8% en términos nominales ($71 mil millones), incremento concentrado en el segmento de mayores montos (más de $1
+1
+
+http://www.bcra.gob.ar/Noticias/Comunicado-28-febrero-2019.asp
+
+Informe Monetario | Febrero de 2019 | BCRA | 2
+
+millón), y alcanzaron un aumento de 77% en los últimos 12 meses. En términos reales y ajustados
+por estacionalidad crecieron 1,7%, completando cinco meses de crecimiento ininterrumpido (ver
+Gráfico 2.2). Si bien no tuvieron una participación significativa en el aumento del saldo promedio
+mensual del total de colocaciones, los depósitos a plazo denominados en UVA mostraron un cambio
+de trayectoria en el transcurso de febrero, en un período en el que las tasas de interés pagadas en
+el segmento también aumentaron. La pagada por los depósitos de 90 días promedió 5,8%, 1 p.p. por
+encima del mes previo, mientras que la tasa pagada por depósitos en torno a 180 días alcanzó 7,6%,
+incrementándose 0,3 p.p. respecto a enero.
+En cambio, el saldo promedio mensual de los
+depósitos a la vista del sector privado cayó 0,5%
+en términos nominales, mientras que, al desestacionalizar aumentaron 1,6% respecto a enero.
+
+Gráfico 2.4
+
+Al considerar los saldos en términos reales y
+ajustados por estacionalidad, el M2 privado,
+que incluye el circulante en poder del público y
+los depósitos a la vista en pesos del sector privado, disminuyó 2,1%, mientras que el M3 privado, que agrega el resto de los depósitos del
+sector privado en pesos, presentó una reducción de 0,2% en el mes, debido a que el crecimiento de los depósitos a plazo contrarrestó la
+mayor parte de la caída del M2 privado (ver Gráfico 2.4).
+
+3. Administración de la liquidez y tasas de interés pasivas
+La tasa promedio de las LELIQ fue más volátil
+que en los meses anteriores. A comienzos de
+Tasas pasivas y de política monetaria
+TNA; %
+febrero se registró una caída significativa de la
+78
+PF de Personas Físicas hasta $100 mil (hasta 35 días)
+tasa de interés de referencia, acelerada por el
+72
+Tasa de política monetaria
+ingreso de capitales del exterior. El 8 de feTM20 Bcos. Priv
+66
+BADLAR Bcos. Privados
+brero, el BCRA dispuso que la posición en LELIQ
+60
+que podrían mantener cada entidad financiera
+54
+estaría acotada por los depósitos que capte o
+48
+por su Responsabilidad Patrimonial Compu42
+table.2 En la práctica, esto significó un límite al
+36
+posicionamiento en pasivos del BCRA para los
+30
+flujos de capitales externos de muy corto plazo
+24
+y revirtió parcialmente la baja de la tasa de in18
+terés de referencia. Al término de febrero, la
+31-ene-18 01-abr-18 31-may-18 30-jul-18 28-sep-18 27-nov-18 26-ene-19
+tasa promedio de LELIQ fue 50,13%, 3,6 p.p.
+Fuente: BCRA
+menor que su nivel a fines de enero. Las tasas
+de interés pagadas por los depósitos a plazo replicaron parcialmente la trayectoria de la tasa del
+Gráfico 3.1
+
+2
+
+Comunicación A 6647.
+
+Informe Monetario | Febrero de 2019 | BCRA | 3
+
+BCRA, con un leve aumento durante los últimos días del mes. Así, por ejemplo, la BADLAR –tasa de
+interés por depósitos a plazo fijo de $1 millón y más, de 30 a 35 días de plazo– de bancos privados
+se ubicó en 37,1% a fin de mes, mostrando un descenso de 7,4 p.p. respecto a fin de enero (ver
+Gráfico 3.1).
+
+4. Préstamos al sector privado y tasas de interés activas
+En términos nominales y ajustado por estacionalidad, el saldo de préstamos en pesos al sector
+privado aumentó 0,5%, tras cuatro meses consecutivos de variaciones negativas. No obstante, el
+crecimiento interanual continuó desacelerándose y se ubicó en 11% (ver Gráfico 4.1). Las líneas que
+crecieron en febrero fueron las destinadas mayormente al consumo de las familias: las financiaciones con tarjetas aumentaron 2,5% y los préstamos personales 0,5%. En tanto, los préstamos con
+destino mayormente comercial continuaron disminuyendo, aunque a un ritmo menor que en los meses previos, tanto los otorgados mediante documentos como mediante adelantos cayeron alrededor
+de 2% en febrero. Entre los préstamos con garantía real, prácticamente se compensó el incremento
+0,8% de los hipotecarios con la disminución de 0,7% de los créditos prendarios (ver Gráfico 4.2).3
+Gráfico 4.2
+
+Gráfico 4.1
+%
+
+Préstamos en Pesos al Sec. Priv. - Sin Estacionalidad
+Variación del saldo promedio mensual
+
+Préstamos Pesos al Sec. Priv. - Sin Estacionalidad
+(contribución por línea de crédito al crecimiento mensual)
+
+%
+%
+
+6
+
+4,5
+60
+
+3,5
+
+Var. Mensual
+
+5
+
+50
+Var. i.a. (eje der.)
+
+2,5
+
+4
+
+40
+
+3
+
+30
+
+2
+
+20
+
+1
+
+10
+
+0
+
+0
+
+-1,5
+
+-1
+
+-10
+
+-2,5
+
+-2
+
+-20
+
+-3,5
+
+1,5
+0,5
+
+feb-15
+
+ago-15
+
+feb-16
+
+ago-16
+
+feb-17
+
+ago-17
+
+feb-18
+
+ago-18
+
+Fuente: BCRA
+
+feb-19
+
+-0,5
+
+Comercial
+Garantía Real
+Consumo
+feb-17
+
+jun-17
+
+oct-17
+
+feb-18
+
+jun-18
+
+oct-18
+
+feb-19
+
+Fuente: BCRA
+
+Gráfico 4.4
+
+Gráfico 4.3
+
+Tasas de interés Activas
+
+TNA,%
+
+TNA; %
+80
+75
+
+Documentos Descontados
+
+85
+
+Documentos a Sola Firma
+
+80
+
+70
+
+Tasa de interés de Préstamos Personales en pesos
+(cada punto indica la tasa de una entidad financiera)
+
+75
+
+65
+
+70
+
+60
+
+65
+
+55
+
+60
+
+50
+
+55
+
+45
+
+50
+
+40
+
+45
+
+35
+30
+01-oct-18
+Fuente: BCRA
+
+3
+
+01-nov-18
+
+01-dic-18
+
+01-ene-19
+
+01-feb-19
+
+40
+1-oct-18
+31-oct-18
+Fuente: BCRA
+
+30-nov-18
+
+30-dic-18
+
+29-ene-19
+
+28-feb-19
+
+Las variaciones mencionadas en este párrafo están calculadas sobre los valores desestacionalizados.
+
+Informe Monetario | Febrero de 2019 | BCRA | 4
+
+Las tasas de interés cobradas por los préstamos comerciales continuaron cayendo. La aplicada a
+los documentos a sola firma promedió 52,3% y la correspondiente al descuento de documentos se
+ubicó en 49,8%, con caídas de 12,9 p.p. y 7,9 p.p., respectivamente (ver Gráfico 4.3). Por otra parte,
+la tasa de interés de los préstamos personales promedió 62,3%, 1,8 p.p. por debajo de la observada
+en enero. En este segmento hubo un aumento de las dispersión de tasas cobradas por las distintas
+entidades financieras, observándose que aquellos bancos que aplicaron menores niveles fueron
+también los que más aumentaron los montos otorgados.
+En términos reales y ajustados por estacionalidad, los préstamos en pesos al sector privado presentaron una caída mensual de 2,6%.
+
+5. Liquidez de las entidades financieras
+Gráfico 5.1
+
+Liquidez en Pesos de las Entidades Financieras
+
+LEBAC
+Leliq - Resto
+CCBCRA
+Efectivo
+Liquidez Amplia
+
+% de los
+depósitos
+
+60
+
+50
+42,6
+
+42,8
+
+41,5
+
+40
+
+41,4
+
+41,6
+
+Pases Netos
+Leliq - Exigencia encajes
+Bono 2020
+NOCOM
+
+43,7
+
+46,0
+
+47,2
+4,1
+4,6
+
+50,7
+4,0
+4,4
+
+20,1
+
+30
+
+53,1
+
+3,9
+4,2
+
+19,7
+
+54,9
+3,9
+4,1
+
+20,1
+
+21,0
+
+20
+5,3
+
+10
+
+7,7
+4,2
+
+0
+
+9,9
+
+10,7
+
+11,3
+
+13,0
+
+10,7
+
+15,7
+
+57,2
+4,3
+4,1
+
+18,6
+
+10,6
+
+19,1
+
+60,2
+3,9
+4,0
+
+19,6
+
+9,6
+
+22,8
+
+1,1
+
+feb-18 mar-18 abr-18 may-18 jun-18 jul-18 ago-18 sep-18 oct-18 nov-18 dic-18 ene-19 feb-19
+* LEBAC a valor efectivo.
+Fuente: BCRA
+
+Como en los meses anteriores, las entidades financieras destinaron el aumento de depósitos en
+pesos principalmente a integrar los encajes –en
+cuentas corrientes y en LELIQ– y a la compra de
+LELIQ “de libre disponibilidad”, que no están vinculadas con el cumplimiento de los requerimientos de Efectivo Mínimo. Así, el aumento de la liquidez amplia en pesos de las entidades financieras –que incluye los saldos en cuentas corrientes
+en el BCRA, efectivo, LELIQ y el bono del Tesoro
+Nacional admitido para integrar encajes– estuvo
+explicado por la mayor tenencia de LELIQ (ver
+Gráfico 5.1).
+
+Por otra parte, la liquidez en moneda extranjera promedió 54,8% de los depósitos en febrero, registrando un descenso de 1,2 p.p. respecto a enero, fundamentalmente por la caída de los depósitos
+del sector público.
+
+6. Reservas internacionales y mercado de divisas
+Durante la primera quincena de febrero, el tipo de cambio peso/dólar estadounidense se ubicó levemente por debajo de la zona de no intervención, lo que permitió que el BCRA comprara divisas en el
+mercado de cambios mediante subastas diarias, de acuerdo a los lineamientos establecidos en el
+comunicado del Comité de Política Monetaria del BCRA del 31 de enero (ver Gráfico 6.1). 4 El precio
+del dólar finalizó el mes en $39, registrando una suba de 5,3% respecto al nivel alcanzado a fines de
+
+4
+
+http://www.bcra.gob.ar/Noticias/Comunicado-31-enero-2019.asp
+
+Informe Monetario | Febrero de 2019 | BCRA | 5
+
+enero.5 El tipo de cambio real si bien se ubicó por debajo del máximo que había alcanzado en septiembre de 2018, estuvo por encima del promedio que registró entre mediados de 2016 y marzo de
+2018 (ver Gráfico 6.2).
+Gráfico 6.1
+Zonas de intervención cambiaria
+
+$/US$
+52
+
+Gráfico 6.2
+millones de US$
+200
+175
+
+48
+
+150
+125
+
+40
+
+36
+
+75
+
+110
+
+50
+
+Zona de no intervención
+
+117,9
+
+100
+90
+
+Compra de Divisas (eje der.)
+
+21-oct 10-nov 30-nov 20-dic
+
+130
+120
+
+25
+
+9-ene
+
+0
+29-ene 18-feb 10-mar 30-mar
+
+Fuente: BCRA
+
+Las compras de dólares del BCRA totalizaron
+US$418 millones, lo que contribuyó a que las reservas internacionales finalizaran el mes en
+US$68.015 millones, US$1.204 millones por encima de su nivel al término de enero. El saldo actual de reservas internacionales casi triplica el de
+los pasivos remunerados en pesos del BCRA (LELIQ y pases). A su vez, las reservas internacionales netas de los pasivos en dólares del BCRA promediaron en febrero un saldo equivalente al 74%
+de los pasivos remunerados en pesos, el nivel
+más alto de los últimos años (ver Gráfico 6.3)
+
+5
+
+150
+
+100
+
+TC Referencia (A 3500)
+28
+1-oct
+
+160
+
+140
+
+44
+
+32
+
+Índice de Tipo de Cambio Real Multilateral
+
+17-dic-15=100
+170
+
+Promedio
+jun-16 / mar-18:
+89,8
+
+80
+
+70
+ago-07 dic-08 abr-10 ago-11 dic-12 abr-14 ago-15 dic-16 abr-18
+Fuente: BCRA en base a datos de INDEC, DPECSL, DEGCBA y Datastream
+
+Gráfico 6.3
+%
+400
+350
+300
+250
+200
+
+Reservas Internacionales y Pasivos Remunerados
+Reservas Internacionales / Pasivos
+remunerados del BCRA
+Reservas Internacionales Netas*/
+Pasivos remunerados del BCRA
+
+150
+
+100
+50
+0
+-50
+ene-15
+ene-16
+ene-17
+ene-18
+ene-19
+*Reservas internacionales menos pasivos en moneda extranjera del BCRA.
+Fuente: BCRA
+
+Tipo de cambio de Referencia, Comunicación A 3500.
+
+Informe Monetario | Febrero de 2019 | BCRA | 6
+
+7. Indicadores Monetarios y Financieros
+Cifras en millones, expresadas en la moneda de origen.
+Variaciones porcentuales
+promedio
+
+Promedios mensuales
+Principales variables monetarias y del sistema financiero
+feb-19
+
+ene-19
+
+dic-18
+
+feb-18
+
+Mensual
+
+Ultimos 12
+meses
+
+1.343.229
+805.740
+698.110
+107.629
+0,3
+537.490
+
+1.345.587
+835.837
+717.677
+118.159
+0,3
+509.751
+
+1.336.800
+794.347
+688.289
+106.058
+0,3
+542.453
+
+1.028.710
+772.941
+679.092
+93.849
+0,3
+255.769
+
+-0,2%
+-3,6%
+-2,7%
+-8,9%
+0,0%
+5,4%
+
+30,6%
+4,2%
+2,8%
+14,7%
+-14,5%
+110,1%
+
+Stock de Pases del BCRA
+Pasivos
+Activos
+
+3.172
+0
+
+13.202
+0
+
+9.270
+0
+
+16.714
+350
+
+-76,0%
+
+-81,0%
+
+Stock de LELIQ (en valor nominal)
+
+893.070
+
+815.782
+
+709.981
+
+-
+
+9,5%
+
+-
+
+Stock de LEBAC (en valor nominal)
+
+0
+
+0
+
+40.269
+
+1.244.611
+
+-
+
+-100,0%
+
+0
+0
+0
+
+0
+0
+0
+
+40.269
+2.953
+0
+
+1.244.611
+403.552
+0
+
+-
+
+-100,0%
+-100,0%
+-
+
+66.984
+
+66.172
+
+56.978
+
+62.300
+
+1,2%
+
+7,5%
+
+2.748.478
+
+2.721.931
+
+2.676.142
+
+1.969.996
+
+1,0%
+
+39,5%
+
+2.069.972
+
+2.000.921
+
+1.950.421
+
+1.415.920
+
+3,5%
+
+46,2%
+
+Cuenta corriente (2)
+Caja de ahorro
+Plazo fijo no ajustable por CER / UVA
+Plazo fijo ajustable por CER / UVA
+Otros depósitos (3)
+
+382.455
+501.248
+1.109.103
+17.046
+60.120
+
+379.902
+508.046
+1.037.692
+17.096
+58.185
+
+374.838
+542.527
+945.164
+27.380
+60.513
+
+303.352
+421.363
+629.566
+6.782
+54.856
+
+0,7%
+-1,3%
+6,9%
+-0,3%
+3,3%
+
+26,1%
+19,0%
+76,2%
+151,3%
+9,6%
+
+Depósitos del sector público
+
+Base monetaria
+Circulación monetaria
+Billetes y Monedas en poder del público
+Billetes y Monedas en entidades financieras
+Cheques Cancelatorios
+Cuenta corriente en el BCRA
+
+En pesos
+En bancos
+
+En dólares
+Reservas internacionales del BCRA
+Depósitos del sector privado y del sector público en pesos
+Depósitos del sector privado
+
+(1)
+
+678.506
+
+721.010
+
+725.721
+
+554.076
+
+-5,9%
+
+22,5%
+
+Depósitos del sector privado y del sector público en dólares (1)
+
+33.043
+
+33.352
+
+32.722
+
+31.258
+
+-0,9%
+
+5,7%
+
+Préstamos al sector privado y al sector público en pesos (1)
+
+1.542.813
+
+1.549.350
+
+1.566.387
+
+1.392.787
+
+-0,4%
+
+10,8%
+
+1.516.809
+145.165
+227.655
+211.497
+95.713
+420.215
+371.556
+45.008
+
+1.522.738
+144.438
+237.958
+211.002
+96.475
+418.225
+366.261
+48.379
+
+1.539.259
+154.378
+249.443
+210.494
+97.859
+420.187
+359.803
+47.094
+
+1.365.565
+139.056
+275.928
+145.156
+91.586
+368.649
+295.015
+50.175
+
+-0,4%
+0,5%
+-4,3%
+0,2%
+-0,8%
+0,5%
+1,4%
+-7,0%
+
+11,1%
+4,4%
+-17,5%
+45,7%
+4,5%
+14,0%
+25,9%
+-10,3%
+
+Préstamos al sector privado
+Adelantos
+Documentos
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+Otros
+Préstamos al sector público
+
+26.004
+
+26.612
+
+27.128
+
+27.222
+
+-2,3%
+
+-4,5%
+
+15.792
+
+15.605
+
+15.542
+
+15.750
+
+1,2%
+
+0,3%
+
+M1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos)
+
+1.287.243
+
+1.309.150
+
+1.291.523
+
+1.171.908
+
+-1,7%
+
+9,8%
+
+M2 (M1 + caja de ahorro en pesos)
+
+1.824.643
+
+1.879.358
+
+1.861.881
+
+1.625.885
+
+-2,9%
+
+12,2%
+
+3.446.588
+
+3.439.609
+
+3.364.431
+
+2.649.088
+
+0,2%
+
+30,1%
+
+4.715.697
+
+4.689.069
+
+4.606.888
+
+3.271.149
+
+0,6%
+
+44,2%
+
+1.080.565
+
+1.097.580
+
+1.063.127
+
+982.444
+
+-1,6%
+
+10,0%
+
+1.581.813
+
+1.605.625
+
+1.605.653
+
+1.403.808
+
+-1,5%
+
+12,7%
+
+M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+priv. en pesos)
+
+2.768.082
+
+2.718.599
+
+2.638.710
+
+2.095.012
+
+1,8%
+
+32,1%
+
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+3.909.067
+
+3.824.129
+
+3.721.274
+
+2.603.557
+
+2,2%
+
+50,1%
+
+Préstamos al sector privado y al sector público en dólares (1)
+Agregados monetarios totales (1)
+
+M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales en
+pesos)
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+Agregados monetarios privados
+M1 ((Billetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte. priv. en
+pesos)
+M2 (M1 + caja de ahorro privada en pesos)
+
+Informe Monetario | Febrero de 2019 | BCRA | 7
+
+Variaciones promedio
+Factores de variación
+
+Mensual
+
+Trimestral
+
+Acumulado 2019
+
+Ultimos 12 meses
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Base monetaria
+Compra de divisas al sector privado y otros
+Compra de divisas al Tesoro Nacional
+Adelantos Transitorios y Transferencia de Utilidades
+Otras operaciones de sector público
+Esterilización (Pases, LEBAC y LELIQ)
+Otros
+
+-2.358
+26.709
+0
+0
+905
+-31.148
+1.175
+
+-0,2%
+2,0%
+0,0%
+0,0%
+0,1%
+-2,3%
+0,1%
+
+86.972
+33.501
+43.699
+0
+-1.364
+9.777
+1.358
+
+6,9%
+2,7%
+3,5%
+0,0%
+-0,1%
+0,8%
+0,1%
+
+6.429
+33.501
+38.060
+248
+-547
+-63.538
+-1.296
+
+0,5%
+2,5%
+2,8%
+0,0%
+0,0%
+-4,8%
+-0,1%
+
+314.519
+-377.252
+-137.471
+7.200
+-3.712
+810.037
+15.716
+
+30,6%
+-36,7%
+-13,4%
+0,7%
+-0,4%
+78,7%
+1,5%
+
+Reservas Internacionales del BCRA
+Intervención en el mercado cambiario
+Pago a organismos internacionales
+Otras operaciones del sector público
+Efectivo mínimo
+Resto (incl. valuación tipo de cambio)
+
+812
+715
+-251
+-215
+-178
+741
+
+1,2%
+1,1%
+-0,4%
+-0,3%
+-0,3%
+1,1%
+
+14.353
+897
+551
+480
+1.496
+10.929
+
+27,3%
+1,7%
+1,0%
+0,9%
+2,8%
+20,8%
+
+10.006
+897
+249
+2.098
+528
+6.234
+
+17,6%
+1,6%
+0,4%
+3,7%
+0,9%
+10,9%
+
+4.684
+-15.071
+19.289
+-11.859
+176
+12.148
+
+7,5%
+-24,2%
+31,0%
+-19,0%
+0,3%
+19,5%
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. Cifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de BODEN contabilizado.
+4 El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+Fuentes: Contabilidad del Banco Central de la República Argentina y Régimen Informativo SISCEN.
+
+Requerimiento e Integración de Efectivo Mínimo
+feb-19
+Moneda Nacional
+
+ene-19
+
+dic-18
+
+% de depósitos totales en pesos
+
+Exigencia
+
+32,2
+
+33,7
+
+35,2
+
+Integración en cuentas corrientes
+
+19,4
+
+18,6
+
+20,1
+
+Integración Leliq
+
+22,3
+
+21,0
+
+20,3
+
+Integración BOTE
+Estructura de plazo residual de los depósitos a plazo fijo
+
+4,0
+
+4,1
+
+4,1
+
+%
+
+utilizado para el cálculo de la exigencia (1)
+Hasta 29 días
+
+66,0
+
+30 a 59 días
+
+23,1
+
+60 a 89 días
+
+5,7
+
+90 a 179 días
+
+4,0
+
+más de 180 días
+
+1,2
+
+Moneda Extranjera
+
+% de depósitos totales en moneda extranjera
+
+Exigencia
+
+24,1
+
+24,1
+
+23,7
+
+Integración (incluye defecto de aplicación de recursos)
+Estructura de plazo residual de los depósitos a plazo fijo
+
+43,4
+
+43,3
+
+41,8
+
+%
+
+utilizada para el cálculo de la exigencia (1)
+Hasta 29 días
+
+58,4
+
+30 a 59 días
+
+18,9
+
+60 a 89 días
+
+12,2
+
+90 a 179 días
+
+8,8
+
+180 a 365 días
+
+1,6
+
+más de 365 días
+
+0,1
+
+(1) Excluye depósitos a plazo fijo judiciales.
+** Los datos correspondientes a octubre y noviembre son estimados.
+Fuente: BCRA
+
+Informe Monetario | Febrero de 2019 | BCRA | 8
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés Pasivas
+
+feb-19
+
+ene-19
+
+dic-18
+
+feb-18
+
+Call en pesos (a 15 días)
+Tasa
+Monto operado
+
+45,76
+8.847
+
+55,95
+9.355
+
+58,68
+9.817
+
+26,99
+5.094
+
+Plazo Fijo
+En pesos
+30-44 días
+60 días o más
+BADLAR Total (más de $1 millón, 30-35 días)
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+37,49
+38,85
+38,15
+37,91
+
+44,30
+45,39
+46,07
+45,90
+
+46,13
+46,57
+48,29
+48,57
+
+21,37
+22,29
+22,05
+22,74
+
+En dólares
+30-44 días
+
+1,37
+
+1,40
+
+1,40
+
+0,50
+
+60 días o más
+
+1,96
+
+1,80
+
+1,72
+
+0,73
+
+BADLAR Total (más de US$1 millón, 30-35 días)
+BADLAR Bancos privados (más de US$1 millón, 30-35 días)
+
+1,56
+1,41
+
+1,50
+1,45
+
+1,82
+1,68
+
+0,51
+0,81
+
+feb-19
+
+ene-19
+
+dic-18
+
+feb-18
+
+Cauciones en pesos
+Tasa de interés bruta a 30 días
+Monto operado (total de plazos)
+
+38,25
+2.429
+
+43,06
+2.424
+
+44,04
+2.465
+
+25,16
+1.260
+
+Préstamos al sector privado en pesos (1)
+Adelantos en cuenta corriente
+Documentos a sóla firma
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+
+60,80
+52,28
+42,34
+25,59
+62,32
+s/d
+
+67,90
+65,13
+47,02
+26,10
+64,08
+62,06
+
+70,80
+64,73
+47,60
+24,98
+63,92
+61,11
+
+33,35
+26,66
+20,21
+16,02
+40,49
+43,13
+
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones
+
+51,80
+
+61,13
+
+65,06
+
+28,70
+
+Tasas de Interés Internacionales
+
+feb-19
+
+ene-19
+
+dic-18
+
+feb-18
+
+LIBOR
+1 mes
+6 meses
+
+2,49
+2,74
+
+2,51
+2,85
+
+2,45
+2,89
+
+1,60
+2,09
+
+US Treasury Bond
+2 años
+10 años
+
+2,51
+2,67
+
+2,55
+2,71
+
+2,70
+2,85
+
+2,18
+2,86
+
+FED Funds Rate
+
+2,50
+
+2,50
+
+2,33
+
+1,50
+
+SELIC (a 1 año)
+
+6,50
+
+6,50
+
+6,50
+
+6,81
+
+Tasas de Interés Activas
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden al
+requerimiento informativo diario SISCEN 18.
+
+Informe Monetario | Febrero de 2019 | BCRA | 9
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés de Referencia
+
+feb-19
+
+ene-19
+
+dic-18
+
+feb-18
+
+37,60
+
+44,91
+
+46,32
+
+25,25
+
+Tasas de pases entre terceros rueda REPO
+1 día
+
+41,55
+
+51,12
+
+55,85
+
+25,76
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+
+8.620
+
+4.215
+
+8.728
+
+7.110
+
+Tasa LELIQ
+
+47,57
+
+57,43
+
+59,35
+
+-
+
+Tasas de pases BCRA
+Pasivos 1 día
+
+Tasas de LEBAC en pesos
+1 mes
+
+(1)
+
+s/o
+
+s/o
+
+s/o
+
+2 meses
+
+s/o
+
+s/o
+
+s/o
+
+26,5
+
+3 meses
+
+s/o
+
+s/o
+
+s/o
+
+26,30
+
+0
+
+0
+
+469
+
+35509
+
+feb-19
+
+ene-19
+
+dic-18
+
+feb-18
+
+Mayorista
+
+38,40
+
+37,38
+
+37,83
+
+19,83
+
+Minorista
+
+38,46
+
+37,45
+
+37,87
+
+19,88
+
+Dólar Futuro
+NDF 1 mes
+ROFEX 1 mes
+Monto operado (total de plazos, millones de pesos)
+
+39,42
+40,83
+39.549
+
+38,72
+40,18
+34.528
+
+39,56
+41,01
+39.431
+
+17,40
+20,20
+14.714
+
+Real (Pesos x Real)
+
+10,32
+
+10,01
+
+9,75
+
+6,11
+
+Euro (Pesos x Euro)
+
+43,58
+
+42,68
+
+43,04
+
+24,49
+
+feb-19
+
+ene-19
+
+dic-18
+
+feb-18
+
+MERVAL
+Indice
+Monto operado (millones de pesos)
+
+36.599
+798
+
+34.072
+716
+
+30.540
+578
+
+32.363
+1036
+
+Bonos del Gobierno (en paridad)
+DISCOUNT (US$ - Leg. NY)
+BONAR 24 (US$)
+DISCOUNT ($)
+
+87,7
+96,7
+88,2
+
+85,8
+95,8
+84,3
+
+81,7
+92,3
+80,8
+
+110,2
+112,0
+112,2
+
+Riesgo País (puntos básicos)
+Spread BONAR 24 vs. US Treasury Bond
+EMBI+ Argentina
+EMBI+ Latinoamérica
+
+774
+680
+527
+
+814
+700
+550
+
+950
+766
+586
+
+279
+397
+467
+
+Monto operado de LEBAC en el mercado secundario (promedio diario)
+Mercado Cambiario
+
+26,8
+
+Dólar Spot
+
+Mercado de Capitales
+
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+
+Informe Monetario | Febrero de 2019 | BCRA | 10
+
+8. Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35
+días de plazo.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en
+el BCRA.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEG: Derechos Especiales de Giro.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+FCI: Fondo Común de Inversión.
+FF: Fideicomiso Financiero.
+GBA: Gran Buenos Aires.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+LELIQ: Letras de Liquidez del BCRA.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos
+y los depósitos a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios
+en pesos y el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques cancelatorios y el total de depósitos en pesos y en moneda extranjera del sector público y privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+NDF: Non deliverable forward.
+NOCOM: Notas de Compensación de efectivo.
+ON: Obligación Negociable.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+TIR: Tasa Interna de Retorno.
+TM20: Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35
+días de plazo.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo
+VN: Valor Nominal.
+
+Informe Monetario | Febrero de 2019 | BCRA | 11
+
+

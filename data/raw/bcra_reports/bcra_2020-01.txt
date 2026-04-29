@@ -1,0 +1,2155 @@
+Informe Monetario
+Mensual
+Enero de 2020
+
+Informe Monetario Mensual
+Enero 2020
+
+1. Síntesis
+
+
+En enero continuaron plasmándose medidas que aumentaron los ingresos de sectores que habitualmente hacen un uso más intensivo del
+circulante, como los jubilados y los beneficiarios de asignaciones sociales. Es así que, el circulante en poder del público registró un
+aumento promedio mensual de 5,1% en términos nominales y desestacionalizados.
+
+
+
+El Directorio del BCRA dispuso una reducción gradual de la tasa de interés de los pases de Fondos Comunes de Inversión (FCI) en esta
+institución en el transcurso de enero y la eliminación de este tipo de operación a partir de febrero. En enero, esta medida se tradujo en un
+traslado paulatino de fondos desde el BCRA hacia depósitos en entidades financieras, principalmente a la vista. Así, el crecimiento nominal
+desestacionalizado de los depósitos a la vista en pesos del sector privado ascendió a 8,2% y estuvo conformado principalmente por
+depósitos de $20 millones o más.
+
+
+
+Una proporción de los pases de FCI también nutrió el crecimiento de los depósitos a plazo en pesos, junto a las colocaciones de familias
+y empresas. En el mes, el saldo promedio mensual de los plazos fijos en pesos del sector privado subió 10,1% en términos nominales. El
+segmento de colocaciones ajustables por Unidades de Valor Adquisitivo (UVAs) creció a una tasa mucho mayor, pero desde un nivel
+reducido y explicó el 7% del aumento mensual.
+
+
+
+A partir de febrero está disponible un nuevo instrumento de ahorro: los plazos fijos ajustables por UVAs con opción de precancelación a
+partir de los 30 días. Este tipo de depósito ofrece una tasa de interés mínima de 1% nominal anual + UVA. Si el depositante decidiera
+precancelar, recibirá un rendimiento similar a la tasa de plazo fijo tradicional, definido como el 70% de la tasa de política monetaria.
+
+
+
+En enero, el saldo promedio mensual de los préstamos en pesos al sector privado registró un aumento nominal desestacionalizado de
+0,9%, conformado por las líneas más asociadas a la actividad comercial y a las financiaciones con tarjetas de crédito.
+
+
+
+Para alentar el financiamiento a las micro, pequeñas y medianas empresas (MiPyMEs) con tasas de interés más favorables, el 9 de enero
+se dispuso la implementación de una nueva deducción sobre la exigencia de Efectivo Mínimo en pesos asociada a los préstamos que las
+entidades financieras otorguen a este tipo de empresas con tasas que no superen el 40% nominal anual. Tras el anuncio de la medida,
+comenzó a observarse un aumento de la participación del segmento promovido en los montos operados de financiamiento mediante
+descuento de documentos. A partir de entonces, la tasa de interés promedio a la que se financiaron las empresas de menor tamaño
+descendió más rápidamente que la del resto de las empresas. Un patrón similar comenzó a observarse en los préstamos otorgados mediante documentos a sola firma a partir de los últimos días del mes.
+
+
+
+Con el objetivo de aumentar gradualmente el plazo de sus pasivos, a partir de enero el BCRA comenzó a licitar LELIQ de mayor duración.
+En la tercera semana del mes licitó LELIQ de 7 y 14 días y la última semana adjudicó LELIQ de 14 y 21 días. La tasa nominal anual (TNA)
+de la LELIQ de 7 días había finalizado 2019 en 55% y en el transcurso de enero se dispusieron disminuciones del nivel mínimo para las
+tasas de LELIQ por un total de 5 p.p. Las dos LELIQ colocadas en la última semana de enero fueron adjudicadas en el nivel mínimo vigente,
+con tasas nominales anuales de 50%. A partir de la tercera semana de enero también se dispuso la disminución de la tasa de pases pasivos
+de 1 día de las entidades financieras, que pasó a definirse como la mitad de la tasa de política monetaria.
+
+
+
+En línea con el comportamiento de las tasas de LELIQ, las tasas de interés pasivas mostraron descenso a lo largo de enero. Por ejemplo,
+la BADLAR de bancos privados finalizó el mes en 34%, 5,4 p.p. por debajo de su nivel a fines de 2019. Entre las tasas activas, las cobradas
+por las líneas de financiamiento más asociadas a préstamos comerciales siguieron una tendencia similar. La tasa de descuento de documentos promedió enero 44,9%, descendiendo 7 p.p. respecto a diciembre.
+
+El cierre estadístico de este informe fue el 6 de febrero de 2020.
+Todas las cifras son provisorias y están sujetas a revisión.
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA
+
+Informe Monetario | Enero de 2020 | BCRA | 1
+
+2. Agregados monetarios
+En enero, el saldo promedio mensual desestacio- Gráfico 2.1
+nalizado del M3 privado1 aumentó 4,4% en térmiM3 Privado - Real Sin Estacionalidad
+%, p.p.
+(variación mensual y contribución por componente al crecimiento)
+6
+nos reales2. Entre sus componentes, el circulante
+Plazo Fijo y Otros (p.p.)
+Depósitos a la Vista (p.p.)
+en poder del público creció por segundo mes con4
+Circulante en poder del público (p.p.)
+M3 privado (variación mensual)
+secutivo tanto en términos nominales y ajustado
+2
+por estacionalidad (5,1%), como en términos
+reales (ver Gráfico 2.1). Cabe recordar que en el
+0
+transcurso de este mes tuvieron efecto algunas
+-2
+medidas que favorecieron los ingresos de sectores que típicamente hacen un uso más intensivo
+-4
+de circulante. En particular, se efectivizó el pago
+-6
+ene-18
+abr-18
+jul-18
+oct-18
+ene-19
+abr-19
+jul-19
+oct-19
+ene-20
+del segundo tramo de un subsidio extraordinario3
+a jubilados y pensionados con haber mínimo y,
+además, la ANSES decidió que las cuotas de los préstamos que otorgó tanto a jubilados como a
+beneficiarios de la Asignación Universal por Hijo no sean descontadas en el primer trimestre de este
+año.
+Gráfico 2.2
+miles de
+millones de
+$
+
+250
+
+Cuenta corriente remunerada y pases nocturnos FCI
+Monto operado CC Remunerada Prestadoras de Serv. Fin. (PSF)
+Monto Operado FCI en Pases Nocturnos
+Tasa CC Remunerada PSF (eje der.)
+Tasa FCI Pases Nocturos (eje der.)
+
+200
+
+%;
+TNA
+
+60
+50
+40
+
+150
+
+Gráfico 2.3
+
+Depósitos a la Vista en Pesos del Sector privado
+
+miles de saldo diario - índice base prom. 7 días al 30-sep-19
+millones de $
+
+1.600
+
+Años Anteriores
+1.500
+1.400
+
+Promedio Años Anteriores
+2019-2020
+
+30
+
+1.300
+
+20
+
+1.200
+
+10
+
+1.100
+
+0
+
+1.000
+30-sep
+Fuente: BCRA
+
+100
+50
+0
+1-sep-19
+Fuente: BCRA
+
+1-oct-19
+
+1-nov-19
+
+1-dic-19
+
+1-ene-20
+
+31-oct
+
+30-nov
+
+31-dic
+
+31-ene
+
+Otra de las medidas con impacto sobre los agregados monetarios fue la reducción gradual de la
+tasa de interés de los pases de Fondos Comunes de Inversión (FCI) en el BCRA a partir del 10 de
+enero4. La tasa de interés de los pases de FCI pasó de 33,7% el 9 de enero, hasta 5% entre el 27 de
+enero y el último día del mes. A partir de febrero, este tipo de operación quedó sin efecto. Los FCI
+alcanzados por esta medida tenían su cartera distribuida entre los pases en el BCRA y depósitos en
+bancos comerciales, a plazo o bien colocaciones a la vista remuneradas. Así, a la par de la caída de
+la tasas de interés de los pases de FCI se produjo un traspaso de los fondos desde el BCRA hacia
+depósitos en entidades financieras.
+1
+
+El M3 Privado incluye el circulante en poder del público y los depósitos en pesos del sector privado no financiero.
+Las variaciones en términos reales se calculan considerando las expectativas de inflación del Relevamiento de Expetativas de Mercado del BCRA.
+3
+Este subsidio se instrumentó mediante el Decreto 73/2019. Para el caso de jubilados y pensionados el subsidio es de
+$10.000 pesos, de los cuales $5.000 se cobraron el 27 de diciembre pasado y el resto se percibió en enero.
+4
+Comunicación “A” 6861.
+2
+
+Informe Monetario | Enero de 2020 | BCRA | 2
+
+La mayor parte de los fondos liberados se dirigió hacia colocaciones a la vista remuneradas (ver
+Gráficos 2.2). A nivel agregado, este traslado de fondos se tradujo en un crecimiento de los depósitos a la vista en pesos del sector privado por encima de lo habitual para esta parte del año (ver
+Gráfico 2.3). Así, el saldo promedio de las colocaciones a la vista en pesos del sector privado aumentó 6,5% en términos nominales respecto a diciembre y 8,2% al desestacionalizar la serie. El aumento mensual de este tipo de colocaciones estuvo conformado casi completamente por depósitos
+de más de $20 millones; segmento que concentra las operaciones de FCI.
+
+Gráfico 2.4
+miles de
+millones de $
+1.500
+
+Depósitos a Plazo Fijo en Pesos del Sector Privado
+saldo diario
+
+1.400
+
+1.353
+
+1.300
+1.229
+1.188
+
+1.200
+1.100
+
+1.000
+900
+ene-19
+
+mar-19
+
+may-19
+
+jul-19
+
+sep-19
+
+nov-19
+
+ene-20
+
+Fuente: BCRA
+
+Una proporción menor de los pases de FCI nutrió el crecimiento de los depósitos a plazo en
+pesos, junto a las colocaciones de familias y
+empresas. En el mes, el saldo promedio mensual de los plazos fijos en pesos del sector privado subió 10,1% en términos nominales (ver
+Gráfico 2.4). El segmento de colocaciones ajustables por Unidades de Valor Adquisitivo (UVAs)
+creció a una tasa mucho mayor, pero desde un
+nivel reducido y explicó el 7% del aumento mensual. Al término de enero, los plazos fijos ajustables por UVAs representaron el 2,7% de las colocaciones a plazo en pesos del sector privado.
+
+A partir de febrero está disponible un nuevo instrumento de ahorro: los plazos fijos ajustables por
+UVAs con opción de precancelación a partir de los 30 días. Este tipo de depósito ofrece una tasa de
+interés mínima de 1% nominal anual + UVA. Si el Gráfico 2.5
+Depósitos en dólares del sector privado
+depositante decidiera precancelar, recibirá un
+9-ago-19
+35
+rendimiento similar a la tasa de plazo fijo tradi32,492
+cional, definido como el 70% de la tasa de polí30
+17-abr-17
+24,713
+tica monetaria5.
+25
+miles de
+millones de US$
+
+miles de mill.
+de US$
+
+34
+
+11-ago-19
+32,492
+
+32
+
+30
+
+28
+
+26
+
+24
+
+22
+
+Por otra parte, en el segmento en moneda extranjera, el saldo de depósitos del sector privado
+revirtió parte del aumento que había registrado
+en el último mes de 2019. A fines de enero, el
+saldo de estas colocaciones se ubicó en
+US$18.700 millones, 3,7% por debajo del observado a fines del año pasado (ver Gráfico 2.5).
+
+20
+
+31-ene-20
+18,719
+
+20
+18
+
+15
+
+16
+28-ene-19
+
+30-abr-19
+
+31-jul-19
+
+31-oct-19
+
+1-jul-17
+22,704
+
+31-ene-20
+18,719
+
+31-ene-20
+
+4-may-12
+12,015
+
+10
+5
+
+31-jul-12
+8,379
+
+0
+30-ene-12
+Fuente: BCRA
+
+30-ene-14
+
+30-ene-16
+
+30-ene-18
+
+30-ene-20
+
+5
+
+Ver Comunicación “A” 6871 y Comunicación “A” 6889. La tasa de precancelación se publica en “Principales variables” en el sitio http://www.bcra.gob.ar/
+
+Informe Monetario | Enero de 2020 | BCRA | 3
+
+3. Préstamos al sector privado
+En enero, los préstamos en pesos al sector privado moderaron su ritmo de crecimiento, al registrar
+un aumento promedio mensual de 0,9%, considerando valores nominales y sin estacionalidad. El
+alza interanual de las financiaciones en moneda
+Gráfico 3.1
+Préstamos Pesos al Sec. Priv. - Sin Estacionalidad
+local se ubicó en 19,9% y persiste en niveles infe(contribución por línea de crédito al crecimiento mensual)
+5 %
+riores a los de la inflación. El crecimiento menDocumentos
+Personales
+4
+Adelantos
+Tarjetas
+sual de los préstamos en pesos se explica princiGarantía Real
+Otros préstamos
+3
+palmente por la evolución de las líneas comercia2
+les y del financimiento mediante tarjetas de cré1
+dito (ver Gráfico 3.1).
+0
+
+En cuanto a la evolución de las diferentes líneas
+más asociadas a la actividad comercial, el saldo
+-3
+promedio desestacionalizado de las financiacioene-18 abr-18
+jul-18
+oct-18 ene-19 abr-19
+jul-19
+oct-19 ene-20
+Fuente: BCRA
+nes otorgadas bajo la forma de documentos aumentó 0,6% en enero respecto al mes previo, mientras que el saldo nominal y ajustado por estacionalidad de los adelantos registró un crecimiento mensual de 2%.
+-1
+
+-2
+
+Para alentar el financiamiento a las micro, pequeñas y medianas empresas (MiPyMEs) con tasas de
+interés más favorables, el 9 de enero se dispuso la implementación de una nueva deducción sobre
+la exigencia de Efectivo Mínimo en pesos asociada a los préstamos que las entidades financieras
+otorguen a este tipo de empresas con tasas de interés que no superen el 40% nominal anual6. Tras
+el anuncio de la medida, comenzó a observarse un cambio en la composición de los montos de
+créditos otorgados mediante descuento de documentos, creciendo la participación de los adjudicados a PyMEs en el segmento de tasas abarcado por la nueva deducción de encajes (ver Gráfico 3.2).
+Así, la tasa promedio a la que se financiaron las PyMEs descendió más rápidamente que la del resto
+Gráfico 3.2
+Millones de $
+
+3.500
+3.000
+
+Gráfico 3.3
+Montos Otorgados de Documentos Descontados
+por Bancos Grupo A
+
+Préstamos a tasa < 40% a PyME
+Prestamos a tasa < 40% a otras empresas
+
+Préstamos a tasa > 40% a PyME
+Préstamos a tasa > 40% a otras empresas
+Publicación Com. A 6858
+(efectivo mínimo)
+
+2.500
+
+Tasa de Interés de Documentos Descontados en Pesos
+promedio ponderado por monto
+
+TNA en %
+60
+
+Publicación Com. A 6858
+(efectivo mínimo)
+
+55
+
+50
+
+2.000
+1.500
+
+45
+
+PyMEs
+Otras personas juridicas
+
+1.000
+
+Total de Documentos Descontados
+
+40
+500
+
+31-ene-20
+
+29-ene-20
+
+27-ene-20
+
+23-ene-20
+
+21-ene-20
+
+17-ene-20
+
+15-ene-20
+
+13-ene-20
+
+09-ene-20
+
+07-ene-20
+
+30-dic-19
+
+03-ene-20
+
+26-dic-19
+
+20-dic-19
+
+18-dic-19
+
+16-dic-19
+
+12-dic-19
+
+10-dic-19
+
+06-dic-19
+
+04-dic-19
+
+04-dic-19
+06-dic-19
+08-dic-19
+10-dic-19
+12-dic-19
+14-dic-19
+16-dic-19
+18-dic-19
+20-dic-19
+22-dic-19
+24-dic-19
+26-dic-19
+28-dic-19
+30-dic-19
+01-ene-20
+03-ene-20
+05-ene-20
+07-ene-20
+09-ene-20
+11-ene-20
+13-ene-20
+15-ene-20
+17-ene-20
+19-ene-20
+21-ene-20
+23-ene-20
+25-ene-20
+27-ene-20
+29-ene-20
+31-ene-20
+
+6
+
+02-dic-19
+
+35
+
+0
+
+Comunicación “A” 6858.
+
+Informe Monetario | Enero de 2020 | BCRA | 4
+
+de las empresas (ver Gráfico 3.3). Un patrón similar también empezó a observarse en la línea de
+préstamos otorgados a través documentos a sola firma a partir de los últimos días del mes.
+En lo que refiere a las líneas con garantía real, los prendarios presentaron una caída mensual de
+1,8% en términos nominales y sin estacionalidad, acumulando 17 meses consecutivos de contracción y una caída interanual de 17%. En tanto, las financiaciones hipotecarias cayeron en términos
+nominales y sin estacionalidad 1,5% en el mes, lo que implica un crecimiento interanual nominal de
+1,7%.
+Por su parte, entre los préstamos más asociados al consumo, las financiaciones con tarjetas de
+crédito registraron una expansión mensual de 3,9%. Continuó siendo la línea de financiamiento con
+mayor tasa de expansión interanual , al registrar una suba cercana al 51% nominal. Por su parte, los
+préstamos personales continuaron descendiendo. En enero cayeron 0,1% respecto a diciembre
+(-4,1% i.a.), en términos nominales y sin estacionalidad, acumulando 6 meses consecutivos de contracciones.
+En definitiva, en términos reales y ajustados por estacionalidad, los préstamos totales en pesos al
+sector privado presentaron una contracción de
+Gráfico 3.4
+2,6% en el mes, acumulando en los últimos 12
+Prestamos Totales en Pesos - Real Sin Estacionalidad
+Variación del saldo promedio mensual
+7
+%
+%
+meses una caída real de 23,7% (ver Gráfico 3.4). 4
+40
+Los préstamos en moneda extranjera al sector
+privado continuaron disminuyendo. La caída promedio mensual fue de 5,8% (US$620 millones),
+acumulando una contracción de 37,5% respecto
+de julio pasado (último máximo de la serie). Esta
+contracción de los préstamos en dólares respondió casi en su totalidad a lo sucedido con los
+otorgados mediante documentos a sola firma.
+
+2
+
+20
+
+0
+
+0
+
+-2
+
+-20
+
+-4
+
+Var. Mensual
+Var. i.a. (eje der.)
+
+-40
+
+-6
+-8
+ene-17
+
+Fuente: BCRA
+
+-60
+
+jul-17
+
+ene-18
+
+jul-18
+
+ene-19
+
+jul-19
+
+-80
+ene-20
+
+4. Liquidez de las entidades financieras
+En el segmento en pesos, el aumento de depósitos en pesos superó ampliamente el crecimiento de
+los préstamos, por lo que la liquidez bancaria volvió a incrementarse (ver Gráfico 4.1). La liquidez
+amplia en moneda local8 se elevó por el equivalente a 3,5 p.p. de los depósitos, hasta promediar
+62,3%. También hubo un cambio en la composición de la liquidez en pesos, con una caída de las
+cuentas corrientes de las entidades financieras en el BCRA en favor de activos remunerados. Cabe
+recordar que diciembre 2019 y enero del año bajo análisis conformaron un período conjunto para la
+
+7
+
+Las cifras en términos reales del mes bajo análisis están calculadas considerando las expectativas de inflación del
+Relevamiento de Expectativas de Mercado del BCRA.
+8
+La liquidez amplia incluye el efectivo en bancos, las cuentas corrientes en el BCRA, las tenencias de LELIQ, pases
+netos con el BCRA, las NOCOM y las tenencias de Bono 2020 (aceptado para integrar encajes).
+
+Informe Monetario | Enero de 2020 | BCRA | 5
+
+integración del régimen de Efectivo Mínimo en
+pesos. Debido a que las entidades financieras finalizaron diciembre con un un excedente parcial
+en la integración de los encajes, en enero pudieron compensarlo con menores saldos de cuentas corrientes en el BCRA (ver Gráfico 4.2).
+
+Gráfico 4.1
+
+miles de Var. de los principales activos y pasivos en pesos de las ent. fin.
+flujos promedio, enero 2020
+millones de $
+250
+200
+150
+100
+
+50
+
+La liquidez bancaria en moneda extranjera
+(suma del efectivo y las cuentas corrientes de
+las entidades financieras en el BCRA) experimentó un nuevo incremento en un contexto de
+caída de los préstamos en esta moneda. Así, la
+liquidez en dólares promedió 61,6% de los depó-
+
+0
+-50
+-100
+-150
+Prést.al
+S. Priv.
+Fuente: BCRA
+
+Fin.al
+S. Púb.
+
+CC
+BCRA
+
+Efec
+-tivo
+
+Pases
+
+LELIQ
+
+Otros
+
+Dep.
+S. Priv.
+
+Dep.
+S. Púb.
+
+sitos (ver Gráfico 4.3).
+Gráfico 4.3
+
+Gráfico 4.2
+Liquidez en Pesos de las Entidades Financieras
+% de los
+depósitos
+
+70
+60
+
+57,4
+4,3
+
+50
+40
+
+Pases Netos
+CC BCRA $
+NOCOM
+59,9
+3,9
+4,4
+
+61,5
+3,9
+4,5
+
+Leliq - Resto
+Bono 2020
+Liquidez
+63,4
+
+63,0
+
+63,1
+
+4,0
+
+3,7
+
+3,6
+
+4,6
+
+4,5
+
+4,2
+
+4,3
+
+18,5
+
+30
+11,2
+
+19,3
+
+9,6
+
+18,3
+
+9,4
+
+18,3
+
+9,4
+
+18,2
+
+9,5
+
+16,9
+
+9,4
+
+64,6
+
+63,7
+
+3,7
+
+3,5
+
+4,2
+
+4,2
+
+16,0
+
+10,7
+
+18,5
+
+3,5
+4,2
+
+62,3
+59,3
+3,7
+4,2
+
+13,3
+13,9
+
+57,2
+3,6
+4,2
+
+4,0
+
+3,6
+
+15,6
+
+10,4
+
+22,5
+
+25,3
+
+27,0
+
+26,8
+
+28,7
+
+0
+
+30,7
+
+1,6
+
+25,4
+
+20,5
+5,7
+
+11,3
+
+3,1
+
+22,3
+
+3,1
+
+60
+
+56,0
+
+3,8
+
+3,9
+
+14,7
+20,6
+
+10,8
+
+58,8
+
+Efectivo en Bancos USD
+
+CC BCRA USD
+
+Liquidez USD
+
+54,8
+
+54,8
+
+55,2
+
+57,2
+
+56,7
+
+55,0
+
+54,7
+
+54,2
+
+56,4
+
+58,1
+
+50,5
+
+50
+40
+43,7
+
+43,5
+
+12,3
+
+11,3
+
+30
+
+44,6
+
+45,2
+
+47,7
+
+46,6
+
+44,7
+
+42,8
+
+10,2
+
+10,0
+
+9,5
+
+10,1
+
+10,3
+
+11,9
+
+33,1
+
+38,3
+
+17,4
+
+15,9
+
+37,2
+
+40,4
+
+19,2
+
+17,6
+
+43,6
+
+6,2
+21,9
+
+30,0
+
+% de los
+depósitos
+
+61,6
+60,8
+
+6,4
+
+20
+
+10
+
+Liquidez en Dólares de las Entidades Financieras
+
+Leliq - Exigencia Encajes
+Efectivo en Bancos $
+
+20
+
+16,4
+
+10
+
+20,0
+
+2,4
+
+7,7
+
+11,6
+
+ene-19 feb-19 mar-19 abr-19 may-19 jun-19 jul-19 ago-19 sep-19 oct-19 nov-19 dic-19 ene-20
+Fuente: BCRA
+
+18,1
+
+0
+ene-19 feb-19 mar-19 abr-19 may-19 jun-19 jul-19 ago-19 sep-19 oct-19 nov-19 dic-19 ene-20
+Fuente: BCRA
+
+5. Tasas de interés
+Con el objetivo de aumentar gradualmente el plazo de sus pasivos, a partir de enero el BCRA comenzó a licitar LELIQ de mayor duración. Tras continuar con las licitaciones diarias de letras de 7
+días durante la primera quincena, la segunda quincena comenzó a realizar licitaciones dos veces
+por semana: la tercera semana del mes licitó LELIQ de 7 y 14 días y la última semana adjudicó LELIQ
+de 14 y 21 días. La tasa nominal anual (TNA) de la LELIQ de 7 días finalizó 2019 en 55%. En el
+transcurso de enero se dispusieron disminuciones del nivel mínimo para las tasas de LELIQ por un
+total de 5 p.p. Las dos LELIQ –de 14 y 21 días– colocadas en la última semana de enero fueron
+adjudicadas en el nivel mínimo vigente, con tasas nominales anuales de 50%. A partir de la tercera
+semana de enero también se dispuso la disminución de la tasa de pases pasivos de 1 día de las
+entidades financieras, que pasó a definirse como la mitad de la tasa de política monetaria.
+
+Informe Monetario | Enero de 2020 | BCRA | 6
+
+Gráfico 5.1
+
+Las tasas pasivas mostraron descenso a lo
+largo de enero, en línea con el comportamiento
+de las tasas de LELIQ. Por ejemplo, la BADLAR –
+tasa de interés por depósitos a plazo fijo de $1
+millón y más, de 30 a 35 días de plazo– de bancos privados finalizó enero en 34%, 5,4 p.p. por
+debajo de su nivel a fines de 2019 (ver Gráfico
+5.1). En esta oportunidad, la TM 20 –tasa de interés por depósitos a plazo fijo de $20 millones
+o más, de 30 a 35 días de plazo– de bancos privados descendió 6,5 p.p.
+
+En el segmento de tasas de interés pagadas por
+los depósitos a plazo ajustables por UVA, la correspondiente a las colocaciones de 90 días promedió
+2,6%, descendiendo 1,5 p.p. respecto a diciembre.
+Las tasas de interés activas también disminuyeron
+y, entre ellas, las aplicadas sobre las líneas más
+asociadas con la actividad comercial fueron las que
+mostraron mayores caídas. La tasa de descuento de
+documentos se ubicó en 44,9%, descendiendo en
+promedio 7 p.p. respecto a diciembre. En tanto, la
+tasa aplicada a los documentos a sola firma promedió 50,5% mostrando una caída promedio mensual
+de 6,5 p.p. Como se mencionó, dentro de estas líneas comenzó a observarse una caída más rápida
+para el financimiento otorgado a las PyMEs, alentada por los cambios normativos implementados en
+el mes (ver sección Préstamos al Sector Privado).
+
+Gráfico 5.2
+
+Por otra parte, la tasa de interés de los préstamos personales promedió 69%, mostrando una caída
+mensual de 2,5 p.p.
+Las tasas de interés de los créditos hipotecarios ajustables por UVA promediaron 7,1% y mostraron
+un descenso de 0,4 p.p en promedio mensual.
+
+Informe Monetario | Enero de 2020 | BCRA | 7
+
+6. Reservas internacionales y mercado de divisas
+Al término de enero, el saldo de reservas internacionales se ubicó en US$44.917 millones, lo que
+implicó un incremento de US$136 millones respecto al cierre del mes previo (ver Gráfico 6.1). El
+BCRA mantuvo su postura de comprador neto de divisas y en enero sumó US$783 millones por esta
+vía. Mediante dichas operaciones fue compensada la mayor parte de la salida de reservas
+internacionales asociada a los pagos netos de deuda del Gobierno Nacional.
+Gráfico 6.1
+
+Gráfico 6.2
+17-dic-15=100
+170
+
+Índice de Tipo de Cambio Real Multilateral
+
+160
+150
+140
+130
+120
+
+117,7
+
+110
+100
+90
+80
+70
+
+Promedio
+jun-16 / mar-18:
+89,8
+
+60
+ago-07 dic-08 abr-10 ago-11 dic-12 abr-14 ago-15 dic-16 abr-18 ago-19
+Fuente: BCRA en base a datos de INDEC, DPECSL, DEGCBA y Datastream
+
+Durante el mes el tipo de cambio nominal peso/dólar estadounidense se mantuvo prácticamente sin
+modificaciones, ubicándose al finalizar enero en 60,33. El tipo de cambio real multilateral, por su
+parte, evidenció una leve caída, para culminar el mes en 117,7, aunque se mantuvo por encima de
+los valores que registró entre mediados de 2016 y principios de 2018 (ver Gráfico 6.2).
+
+Informe Monetario | Enero de 2020 | BCRA | 8
+
+7. Indicadores Monetarios y Financieros
+Cifras en millones, expresadas en la moneda de origen.
+Promedios mensuales
+
+Variaciones porcentuales promedio
+
+Principales variables monetarias y del sistema financiero
+ene-20
+
+dic-19
+
+ene-19
+
+Mensual
+
+Ultimos 12
+meses
+
+Base monetaria
+Circulación monetaria
+Billetes y Monedas en poder del público
+Billetes y Monedas en entidades financieras
+Cheques Cancelatorios
+Cuenta corriente en el BCRA
+
+1.692.948
+1.136.813
+1.002.293
+134.520
+0,3
+556.135
+
+1.734.073
+1.062.927
+930.403
+132.523
+0,3
+671.146
+
+1.345.587
+835.837
+717.683
+118.153
+0,3
+509.751
+
+-2,4%
+7,0%
+7,7%
+1,5%
+0,0%
+-17,1%
+
+25,8%
+36,0%
+39,7%
+13,9%
+0,0%
+9,1%
+
+Stock de Pases del BCRA
+Pasivos
+Activos
+
+482.227
+0
+
+432.590
+0
+
+13.202
+0
+
+11,5%
+
+3552,7%
+
+Stock de LELIQ (en valor nominal)
+
+993.128
+
+738.850
+
+815.782
+
+34,4%
+
+21,7%
+
+Reservas internacionales del BCRA
+
+45.196
+
+44.353
+
+66.172
+
+1,9%
+
+-31,7%
+
+Depósitos del sector privado y del sector público en pesos (1)
+Depósitos del sector privado
+
+3.501.674
+
+3.218.840
+
+2.724.643
+
+8,8%
+
+28,5%
+
+2.841.744
+
+2.632.564
+
+2.004.006
+
+7,9%
+
+41,8%
+
+685.333
+724.117
+1.323.223
+30.264
+78.807
+
+670.349
+653.627
+1.207.839
+21.399
+79.350
+
+381.635
+508.870
+1.038.613
+16.829
+58.059
+
+2,2%
+10,8%
+9,6%
+41,4%
+-0,7%
+
+79,6%
+42,3%
+27,4%
+79,8%
+35,7%
+
+659.930
+
+586.276
+
+720.637
+
+12,6%
+
+-8,4%
+
+21.592
+
+20.776
+
+33.315
+
+3,9%
+
+-35,2%
+
+1.890.019
+
+1.870.885
+
+1.549.345
+
+1,0%
+
+22,0%
+
+1.825.620
+220.340
+291.284
+214.587
+77.234
+401.033
+552.063
+69.080
+
+1.810.419
+224.561
+292.424
+214.817
+79.065
+401.913
+533.265
+64.373
+
+1.522.720
+144.406
+237.991
+211.007
+93.097
+418.216
+366.671
+51.333
+
+0,8%
+-1,9%
+-0,4%
+-0,1%
+-2,3%
+-0,2%
+3,5%
+7,3%
+
+19,9%
+52,6%
+22,4%
+1,7%
+-17,0%
+-4,1%
+50,6%
+34,6%
+
+64.399
+
+60.467
+
+26.625
+
+6,5%
+
+141,9%
+
+10.160
+
+10.765
+
+15.603
+
+-5,6%
+
+-34,9%
+
+Cuenta corriente (2)
+Caja de ahorro
+Plazo fijo no ajustable por CER / UVA
+Plazo fijo ajustable por CER / UVA
+Otros depósitos (3)
+Depósitos del sector público
+Depósitos del sector privado y del sector público en dólares
+
+(1)
+
+Préstamos al sector privado y al sector público en pesos (1)
+Préstamos al sector privado
+Adelantos
+Documentos
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+Otros
+Préstamos al sector público
+Préstamos al sector privado y al sector público en dólares
+
+(1)
+
+Agregados monetarios totales (1)
+M1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos)
+
+1.937.281
+
+1.817.961
+
+1.310.913
+
+6,6%
+
+47,8%
+
+M2 (M1 + caja de ahorro en pesos)
+
+2.728.114
+
+2.512.341
+
+1.881.941
+
+8,6%
+
+45,0%
+
+M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales en pesos)
+
+4.503.967
+
+4.149.243
+
+3.442.326
+
+8,5%
+
+30,8%
+
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+5.801.409
+
+5.395.471
+
+4.690.403
+
+7,5%
+
+23,7%
+
+M1 ((Billetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte. priv. en pesos)
+
+1.687.626
+
+1.600.753
+
+1.099.318
+
+5,4%
+
+53,5%
+
+M2 (M1 + caja de ahorro privada en pesos)
+
+2.411.743
+
+2.254.380
+
+1.608.188
+
+7,0%
+
+50,0%
+
+3.844.037
+
+3.562.967
+
+2.721.690
+
+7,9%
+
+41,2%
+
+4.988.494
+
+4.664.709
+
+3.825.693
+
+6,9%
+
+30,4%
+
+Agregados monetarios privados
+
+M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales priv. en
+pesos)
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+Informe Monetario | Enero de 2020 | BCRA | 9
+
+Variaciones promedio
+Factores de variación
+
+Mensual
+
+Trimestral
+(4)
+
+Acumulado 2020
+
+Ultimos 12 meses
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+-2,4%
+4,1%
+-0,5%
+7,1%
+1,1%
+-14,1%
+-0,1%
+
+306.594
+105.383
+-34.011
+350.000
+-13.686
+-89.727
+-11.365
+
+22,8%
+7,9%
+-2,5%
+26,1%
+-1,0%
+-6,7%
+-0,8%
+
+-41.125
+70.608
+-9.365
+123.548
+19.614
+-244.377
+-1.153
+
+-2,4%
+4,1%
+-0,5%
+7,1%
+1,1%
+-14,1%
+-0,1%
+
+347.361
+-156.430
+-84.107
+554.245
+-30.921
+60.003
+4.571
+
+25,8%
+-11,6%
+-6,3%
+41,2%
+-2,3%
+4,5%
+0,3%
+
+1,9%
+2,7%
+-0,1%
+-0,6%
+2,3%
+-2,3%
+
+-1.479
+1.740
+-775
+-3.075
+576
+55
+
+-2,9%
+3,5%
+-1,5%
+-6,1%
+1,1%
+0,1%
+
+843
+1.180
+-50
+-256
+1.010
+-1.041
+
+1,9%
+2,7%
+-0,1%
+-0,6%
+2,3%
+-2,3%
+
+-20.976
+-2.530
+13.593
+-27.419
+-5.147
+527
+
+-31,7%
+-3,8%
+20,5%
+-41,4%
+-7,8%
+0,8%
+
+Nominal
+
+Contribución
+
+Base monetaria
+Compra de divisas al sector privado y otros
+Compra de divisas al Tesoro Nacional
+Adelantos Transitorios y Transferencia de Utilidades
+Otras operaciones de sector público
+Esterilización (Pases y LELIQ)
+Otros
+
+-41.125
+70.608
+-9.365
+123.548
+19.614
+-244.377
+-1.153
+
+Reservas Internacionales del BCRA
+Intervención en el mercado cambiario
+Pago a organismos internacionales
+Otras operaciones del sector público
+Efectivo mínimo
+Resto (incl. valuación tipo de cambio)
+
+843
+1.180
+-50
+-256
+1.010
+-1.041
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. Cifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de BODEN contabilizado.
+4 El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+Fuentes: Contabilidad del Banco Central de la República Argentina y Régimen Informativo SISCEN.
+
+Requerimiento e Integración de Efectivo Mínimo
+ene-20
+
+dic-19
+
+nov-19
+
+Integración bimestral Dic-Ene
+Moneda Nacional
+Exigencia
+Integración en cuentas corrientes
+Integración Leliq
+Integración BOTE
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizado para el cálculo de la exigencia (1)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+más de 180 días
+Moneda Extranjera
+Exigencia
+Integración (incluye defecto de aplicación de recursos)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizada para el cálculo de la exigencia (1)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+180 a 365 días
+más de 365 días
+
+% de depósitos totales en pesos
+27,4
+17,9
+16,4
+3,8
+
+30,9
+20,6
+18,4
+4,2
+
+%
+74,0
+18,2
+4,2
+3,0
+0,6
+
+74,0
+18,2
+4,2
+3,0
+0,6
+
+74,0
+18,2
+4,2
+3,0
+0,6
+
+% de depósitos totales en moneda extranjera
+24,0
+43,6
+
+24,0
+40,4
+
+64,6
+17,0
+8,1
+8,1
+2,2
+0,0
+
+64,6
+17,0
+8,1
+8,1
+2,2
+0,0
+
+24,0
+37,2
+
+%
+64,6
+17,0
+8,1
+8,1
+2,2
+0,0
+
+(1) Excluye depósitos a plazo fijo judiciales.
+* Los datos son provisorios.
+** Los datos correspondientes al bimestre Diciembre-Enero son estimados para exigencia y plazo residual.
+Fuente: BCRA
+
+Informe Monetario | Enero de 2020 | BCRA | 10
+
+Tasas de Interés Pasivas
+
+ene-20
+
+dic-19
+
+nov-19
+
+ene-19
+
+Call en pesos (a 15 días)
+Tasa
+Monto operado
+
+42,57
+8.087
+
+50,09
+7.385
+
+54,64
+7.670
+
+55,89
+9.453
+
+Plazo Fijo
+En pesos
+30-44 días
+60 días o más
+BADLAR Total (más de $1 millón, 30-35 días)
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+35,29
+36,12
+35,84
+41,75
+
+40,89
+41,26
+41,14
+41,75
+
+45,34
+45,15
+45,61
+46,19
+
+44,35
+45,41
+46,07
+45,90
+
+En dólares
+30-44 días
+
+1,35
+
+1,56
+
+1,79
+
+1,40
+
+60 días o más
+
+1,87
+
+2,34
+
+2,53
+
+1,80
+
+BADLAR Total (más de US$1 millón, 30-35 días)
+BADLAR Bancos privados (más de US$1 millón, 30-35 días)
+
+1,48
+1,29
+
+1,89
+1,42
+
+2,04
+1,80
+
+1,50
+1,45
+
+Tasas de Interés Activas
+
+ene-20
+
+dic-19
+
+nov-19
+
+ene-19
+
+Cauciones en pesos
+Tasa de interés bruta a 30 días
+Monto operado (total de plazos)
+
+35,33
+29.656
+
+41,10
+18.780
+
+44,36
+16.787
+
+43,06
+2.424
+
+Préstamos al sector privado en pesos (1)
+Adelantos en cuenta corriente
+Documentos a sóla firma
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+
+60,12
+50,49
+44,08
+25,73
+69,04
+69,84
+
+66,45
+56,99
+47,51
+30,45
+71,59
+76,28
+
+72,02
+62,30
+44,83
+33,24
+74,24
+76,02
+
+67,90
+65,15
+47,01
+26,15
+64,14
+62,06
+
+50,62
+
+58,80
+
+64,04
+
+61,14
+
+ene-20
+
+dic-19
+
+nov-19
+
+ene-19
+
+LIBOR
+1 mes
+6 meses
+
+1,67
+1,84
+
+1,75
+1,90
+
+1,73
+1,91
+
+2,51
+2,85
+
+US Treasury Bond
+2 años
+10 años
+
+1,52
+1,76
+
+1,61
+1,85
+
+1,62
+1,82
+
+2,55
+2,71
+
+FED Funds Rate
+
+1,75
+
+1,75
+
+1,75
+
+2,50
+
+SELIC (a 1 año)
+
+4,50
+
+4,68
+
+5,00
+
+6,50
+
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones
+Tasas de Interés Internacionales
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden al requerimiento
+informativo diario SISCEN 18.
+
+Informe Monetario | Enero de 2020 | BCRA | 11
+
+Tasas de Interés de Referencia
+
+ene-20
+
+dic-19
+
+nov-19
+
+ene-19
+
+41,08
+
+53,70
+
+55,60
+
+44,91
+
+Tasas de pases entre terceros rueda REPO
+1 día
+
+27,60
+
+39,91
+
+54,51
+
+51,12
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+
+10.025
+
+3.792
+
+20.786
+
+4.215
+
+Tasa LELIQ
+
+51,82
+
+61,37
+
+63,54
+
+57,43
+
+ene-20
+
+dic-19
+
+nov-19
+
+ene-19
+
+Mayorista
+
+60,01
+
+59,87
+
+59,73
+
+37,38
+
+Minorista
+
+60,53
+
+60,53
+
+60,51
+
+37,45
+
+Dólar Futuro
+NDF 1 mes
+ROFEX 1 mes
+Monto operado (total de plazos, millones de pesos)
+
+62,11
+62,06
+13.732
+
+64,26
+63,75
+15.870
+
+64,17
+63,87
+19.807
+
+38,72
+40,18
+34.528
+
+Real (Pesos x Real)
+
+14,46
+
+14,57
+
+14,36
+
+10,01
+
+Euro (Pesos x Euro)
+
+66,60
+
+66,51
+
+65,98
+
+42,68
+
+ene-20
+
+dic-19
+
+nov-19
+
+ene-19
+
+MERVAL
+Indice
+Monto operado (millones de pesos)
+
+41.294
+904
+
+37.141
+885
+
+33.840
+924
+
+34.072
+716
+
+Bonos del Gobierno (en paridad)
+DISCOUNT (US$ - Leg. NY)
+BONAR 24 (US$)
+DISCOUNT ($)
+
+64,7
+49,9
+64,3
+
+70,2
+52,1
+52,0
+
+65,6
+50,7
+42,1
+
+85,8
+95,8
+84,3
+
+Riesgo País (puntos básicos)
+Spread BONAR 24 vs. US Treasury Bond
+EMBI+ Argentina
+EMBI+ Latinoamérica
+
+6.334
+1.928
+416
+
+7.017
+2.073
+431
+
+7.070
+2.330
+508
+
+814
+700
+550
+
+Tasas de pases BCRA
+Pasivos 1 día
+
+Mercado Cambiario
+Dólar Spot
+
+Mercado de Capitales
+
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+
+Informe Monetario | Enero de 2020 | BCRA | 12
+
+8. Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35
+días de plazo.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en
+el BCRA.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEG: Derechos Especiales de Giro.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+FCI: Fondo Común de Inversión.
+FF: Fideicomiso Financiero.
+GBA: Gran Buenos Aires.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+LELIQ: Letras de Liquidez del BCRA.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos
+y los depósitos a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios
+en pesos y el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques cancelatorios y el total de depósitos en pesos y en moneda extranjera del sector público y privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+NDF: Non deliverable forward.
+NOCOM: Notas de Compensación de efectivo.
+ON: Obligación Negociable.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+TIR: Tasa Interna de Retorno.
+TM20: Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35
+días de plazo.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo
+VN: Valor Nominal.
+
+Informe Monetario | Enero de 2020 | BCRA | 13
+
+

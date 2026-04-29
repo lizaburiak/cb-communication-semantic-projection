@@ -1,0 +1,3555 @@
+Informe Monetario Mensual
+Marzo de 2016
+
+Contenidos
+1. Síntesis | Pág. 3
+2. Agregados Monetarios | Pág. 4
+3. Préstamos | Pág. 5
+4. Liquidez de las Entidades Financieras | Pág. 6
+5. Tasas de Interés | Pág. 7
+Títulos Emitidos por el Banco Central | Pág. 7
+Operaciones de Pase del Banco Central | Pág. 8
+Mercados Interfinancieros | Pág. 8
+Tasas de Interés Pasivas | Pág. 9
+Tasas de Interés Activas | Pág. 9
+6. Reservas Internacionales y Mercado de Divisas | Pág. 10
+7. Instrumentos de Inversión Colectiva | Pág. 10
+Fondos Comunes de Inversión | Pág. 10
+Fideicomisos Financieros | Pág. 11
+8. Principales Medidas de Política de Otros Bancos Centrales | Pág. 12
+9. Indicadores Monetarios y Financieros | Pág. 14
+10. Glosario | Pág. 18
+
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA
+
+El cierre estadístico de este informe fue el 6 de abril de 2016. Todas las cifras son provisorias y están sujetas a
+revisión.
+
+1. Síntesis1
+•
+Durante enero y febrero, el Banco Central enfocó su accionar en absorber la liquidez excedente, buscando
+compatibilizar la evolución de los agregados monetarios con una trayectoria descendente de la tasa de inflación.
+Posteriormente, emprendió una gradual migración hacia la utilización de la tasa de interés como principal instrumento de su política monetaria; tal como lo hacen los países con metas de inflación, régimen hacia el cual el Banco
+Central está transitando. La tasa de interés que el Banco Central fija actualmente como referencia es la de la LEBAC
+de más corto plazo, a través de su intervención tanto en el mercado primario como en el secundario. Además, consistente con dicha tasa, esta Institución establece un corredor de tasas de interés de pases.
+•
+Definida la tasa de interés, la base monetaria y los agregados monetarios aumentan o disminuyen al compás
+de las necesidades de liquidez del mercado. Por lo tanto, si se produce una expansión de la cantidad de dinero que
+no esté convalidada por una demanda de dinero mayor, la liquidez adicional será absorbida automáticamente vía
+títulos o pases pasivos.
+•
+Durante marzo, ante la persistencia de una elevada tasa de inflación, el Banco Central incrementó 6,9 p.p.
+la tasas de interés de corte de la LEBAC de más corto plazo (35 días). El resto de la curva de tasas de interés de
+LEBAC, que resultó del equilibrio monetario, aumentó entre 5,5 p.p.y 3,7 p.p, de acuerdo al plazo. Esta Institución
+concentró su participación en el mercado secundario de LEBAC en el segmento de más corto plazo, alineando las
+tasas de interés con la del mercado primario.
+•
+El Banco Central incrementó 5 p.p. las tasas de interés de sus operaciones de pases en el transcurso del
+mes. De esta manera, las tasas de interés de pases pasivos para los plazos de 1 y 7 días se ubicaron al término de
+marzo en 30% y 31%; mientras que las de los pases activos alcanzaron a 39% y 40% para los mismos plazos. En
+este período, la tasa de interés del mercado de call estuvo dentro del corredor de pases establecido por el Banco
+Central.
+•
+Las tasas de interés del mercado monetario reprodujeron parcialmente el aumento de las tasas de interés de
+referencia. La BADLAR de bancos privados mostró un incremento de 3,6 p.p. respecto al mes previo y se ubicó en
+29,7%. Entre las tasas de interés activas, se observaron aumentos en las financiaciones instrumentadas mediante
+adelantos en cuenta, mientras que el resto de las líneas mostraron un comportamiento heterogéneo.
+•
+Los agregados monetarios continuaron desacelerando su ritmo de crecimiento. El agregado más amplio en
+pesos (M3) redujo 1,8 p.p. su variación interanual hasta alcanzar el 29,1% y el M2 privado alcanzó un crecimiento
+interanual de 27,6%, 0,6 p.p. inferior al mes previo. Por su parte, el saldo del M3 se redujo respecto a febrero, con
+un comportamiento diferenciado entre sus componentes. Los depósitos del sector privado aumentaron alentados por
+los depósitos a plazo del sector privado que, a su vez, crecieron impulsados por las colocaciones de hasta $1 millón;
+en cambio, los depósitos a la vista del sector privado se mantuvieron estables y las colocaciones del sector público
+disminuyeron.
+•
+Los préstamos en pesos al sector privado aumentaron 0,7% ($5.680 millones), lo que implicó que su tasa de
+crecimiento interanual pasara a ubicarse en 33,3%, 1,7 p.p por debajo de la observada en febrero. Distinguiendo
+entre las distintas líneas de crédito, las destinadas a financiar esencialmente el consumo de las familias presentaron
+incrementos, mientras que las líneas con destino mayormente comercial disminuyeron.
+•
+En un período en el que los depósitos totales en pesos disminuyeron (por la caída de las colocaciones del
+sector público) y los préstamos, a pesar de su desaceleración, aumentaron; el ratio de liquidez en pesos promedio de
+marzo de las entidades financieras (suma del efectivo en bancos, la cuenta corriente de las entidades en el Banco
+Central, los pases netos con tal entidad y la tenencia de LEBAC, como porcentaje de los depósitos en pesos) cayó
+0,7 p.p. respecto a febrero, ubicándose en 37,9%.
+•
+El 7 de abril el Banco Central dispuso la implementación de una nueva modalidad de ahorro y de préstamos
+con el potencial de cambiar radicalmente el acceso a la vivienda para las familias argentinas. Con esta iniciativa,
+apunta a fomentar el desarrollo con equidad social, uno de los mandatos de su Carta Orgánica. Los instrumentos
+bajo esta nueva modalidad estarán denominados en Unidades de Vivienda (UVIs), cuyo valor inicial al 31 de marzo
+de 2016 es $14,053, equivalente a la milésima parte del costo promedio de construcción de un metro cuadrado testigo. El valor de la UVI se actualizará diariamente por el Coeficiente de Estabilización de Referencia (CER). La habilitación del ahorro en UVIs pondrá al alcance de las familias un instrumento de ahorro protegido de la inflación. En
+tanto, la puesta en marcha del mercado de crédito en UVIs tiene el potencial de multiplicar el acceso a créditos hipotecarios (ver Comunicado P 50727).
+1
+
+Excepto que se indique lo contrario, las cifras a las que se hace referencia son promedios mensuales de datos diarios.
+
+Informe Monetario | Marzo de 2016 | BCRA | 3
+
+2. Agregados Monetarios1
+Gráfico 2.1
+
+Durante enero y febrero, el Banco Central enfocó su accionar en absorber la liquidez excedente, buscando
+compatibilizar la evolución de los agregados monetarios
+con una trayectoria descendente de la tasa de inflación.
+Posteriormente, emprendió una gradual migración hacia
+la utilización de la tasa de interés como principal instrumento de su política monetaria; tal como lo hacen los
+países con metas de inflación, régimen hacia el cual el
+Banco Central está transitando.
+
+Agregados Monetarios
+
+%
+
+(variación interanual)
+
+45
+
+40
+
+35
+
+30
+
+25
+Base Monetaria
+M2 privado
+M3
+
+20
+
+15
+Sep-12
+
+Mar-13
+
+Sep-13
+
+Mar-14
+
+Sep-14
+
+Mar-15
+
+Sep-15
+
+Mar-16
+
+Nota: el M3 incluye el circulante en poder del público y el total de depósitos en pesos.
+Fuente: BCRA
+
+Gráfico 2.2
+miles de
+
+Depósitos a Plazo Fijo en Pesos del Sector Privado
+
+millones de $
+
+(evolución del saldo diario)
+
+245
+235
+
+Menos de $1 millón
+Más de $1 millón
+
+225
+
+Mas allá de este cambio de foco, en marzo los agregados
+monetarios continuaron mostrando una reducción de su
+ritmo de crecimiento. En efecto, el agregado más amplio
+en pesos (M32) redujo 1,8 p.p. su variación interanual
+hasta alcanzar el 29,1%, mientras que el dinero transaccional del sector privado (M2 Privado3) moderó su velocidad de expansión interanual en 0,6 p.p., ubicándose en
+27,6% (ver Gráfico 2.1). Este último agregado, registró
+una reducción mensual de 0,4%, con comportamientos
+heterogéneos entre sus componentes: caída en el circulante en poder del público y estabilidad en los depósitos
+a la vista.
+
+215
+205
+195
+185
+175
+165
+Jun-15
+
+Jul-15
+
+Ago-15
+
+Sep-15
+
+Oct-15
+
+Nov-15
+
+Dic-15
+
+Ene-16
+
+Feb-16
+
+Mar-16
+
+Fuente: BCRA
+
+Gráfico 2.3
+miles de
+millones de $
+
+Factores de Explicación de la Base Monetaria
+
+En lo que respecta a los depósitos del sector público, presentaron una reducción de 6,4%, con caídas en los depósitos a la vista que resultaron parcialmente compensadas
+por el incremento en las colocaciones a plazo fijo. De esta
+forma, el total de depósitos en pesos (incluyendo los del
+sector público como los del sector privado) disminuyó
+0,8% en marzo, exhibiendo una variación interanual de
+29,1%.
+
+(Marzo 2016, en promedio)
+
+30
+25
+20
+15
+10
+5
+0
+-5
+-10
+Compras de
+Divisas
+Fuente: BCRA
+
+Los depósitos a plazo fijo del sector privado presentaron
+un crecimiento mensual de 1,8% y acumularon un incremento interanual cercano al 43,9%. El aumento mensual estuvo explicado por las colocaciones de menos de
+$1 millón, cuyo saldo promedio creció 4,7% respecto al
+promedio de febrero, manteniendo el dinamismo de los
+últimos meses (ver Gráfico 2.2). Por su parte, los depósitos del segmento mayorista presentaron una reducción
+de 1,1%, parcialmente influidos por la sostenida demanda de LEBAC por parte de inversores que no son entidades financieras.
+
+Sector
+
+LEBAC y
+
+Público
+
+NOBAC
+
+Pases
+
+Otros
+
+Circulante en
+
+Reservas
+
+Público
+
+Bancarias
+
+La base monetaria presentó una aceleración transitoria
+en su ritmo de expansión en marzo, alcanzando una variación interanual de 29,5% (ver Gráfico 2.1), originada
+fundamentalmente por motivos regulatorios. Finalizada
+
+2
+
+Incluye el circulante en poder del público, los cheques cancelatorios en pesos y los depósitos de los sectores privado y público
+no financieros en pesos.
+3
+Incluye el circulante en poder del público, los cheques cancelatorios en pesos y los depósitos a la vista del sector privado.
+
+Informe Monetario | Marzo de 2016 | BCRA | 4
+
+la posición trimestral de Efectivo Mínimo (vigente entre
+diciembre y febrero) y con el inicio del nuevo período
+de cómputo de marzo, las entidades financieras recompusieron sus reservas bancarias mediante la reducción
+31-Mar-16
+de sus posiciones en LEBAC y en pases con el Banco
+11,8
+Central (ver Gráfico 2.3).
+
+Gráfico 2.4
+miles de
+
+Depósitos en Moneda Extranjera del Sector Privado
+
+millones de US$
+
+(saldo diario)
+
+15
+
+13
+
+11
+
+Por su parte, el saldo promedio mensual de los depósitos en moneda extranjera aumentó 6,5%, con incrementos en las colocaciones del sector público y en las
+del sector privado. Las primeras estuvieron impulsadas
+por el ingreso de fondos de la colocación de deuda de
+la Provincia de Buenos Aires. Respecto a las imposiciones del sector privado, alcanzaron a fines de marzo
+un saldo de US$11.840 millones, que resulta el mayor
+nivel desde mayo de 2012 (ver Gráfico 2.4).
+
+9
+
+7
+
+5
+Jul-11
+Ene-12
+Fuente: BCRA
+
+Jul-12
+
+Ene-13
+
+Jul-13
+
+Ene-14
+
+Jul-14
+
+Ene-15
+
+Jul-15
+
+Ene-16
+
+Finalmente, el agregado monetario más amplio, M3*4,
+se mantuvo estable, presentando una variación interanual de 36,4%.
+
+Gráfico 3.1
+Préstamos en Pesos al Sector Privado
+
+%
+
+%
+
+6
+
+60
+
+Variación mensual
+Variación i.a. (eje derecho)
+
+5
+
+50
+
+4
+
+3. Préstamos 1 5
+
+En marzo, los préstamos en pesos al sector privado continuaron presentando variaciones acotadas. En el último
+30
+mes crecieron 0,7% ($5.680 millones), incremento que
+20
+resultó moderado en relación al observado en el mismo
+mes de años anteriores. En consecuencia, la tasa de cre10
+cimiento interanual continuó desacelerándose (-1,7 p.p.)
+0
+y se ubicó en el orden del 33% (ver Gráfico 3.1). Distinguiendo entre las distintas líneas de crédito, fueron las
+-10
+Mar-16
+destinadas a financiar esencialmente el consumo de las
+familias las que explicaron el crecimiento de los préstamos (ver Gráfico 3.2).
+40
+
+3
+
+2
+
+1
+
+0
+
+-1
+Mar-07
+Mar-08
+Fuente: BCRA
+
+Mar-09
+
+Gráfico 3.2
+
+Mar-10
+
+Mar-11
+
+Mar-12
+
+Mar-13
+
+Mar-14
+
+Mar-15
+
+Dentro de las líneas orientadas a financiar el consumo
+de las familias, las financiaciones con tarjetas de crédito
+exhibieron un aumento de 2% ($3.600 millones), inferior al verificado en marzo de 2015. No obstante, la variación interanual rondó el 50%, permaneciendo en un
+nivel históricamente elevado (ver Gráfico 3.3). Por su
+parte, los préstamos personales crecieron 2,2% ($3.650
+millones), algo más que el mes previo, aunque dicho incremento fue menor al registrado en igual período del
+año pasado, por lo que la variación interanual se redujo
+0,3 p.p. y se ubicó en 35,5%.
+
+Préstamos en Pesos al Sector Privado
+
+(contribución por línea al crecimiento en los meses de marzo)
+
+%
+2,5
+2,0
+1,5
+1,0
+0,5
+0,0
+
+Personales y Tarjetas
+
+-0,5
+
+Hipotecarios y Prendarios
+Adelantos, Documentos y Otros préstamos
+
+-1,0
+2012
+
+2013
+
+2014
+
+2015
+
+2016
+
+Las financiaciones destinadas mayormente a las empresas mostraron un escaso dinamismo. Aquellas instru-
+
+Fuente: BCRA
+
+4
+
+Incluye el M3 y los depósitos de los sectores público y privado no financieros en moneda extranjera.
+Las variaciones mensuales de préstamos se encuentran ajustadas por los movimientos contables, fundamentalmente ocasionados
+por traspasos de créditos en cartera de las entidades a fideicomisos financieros. En el presente informe se entiende por “montos
+otorgados” o “nuevos préstamos” a los préstamos (nuevos y renovaciones) concertados en un período. En cambio, la variación
+del saldo se compone de los préstamos concertados, menos las amortizaciones y cancelaciones del período.
+
+5
+
+Informe Monetario | Marzo de 2016 | BCRA | 5
+
+Gráfico 3.3
+
+Tarjetas de Crédito en Pesos al Sector Privado
+
+%
+
+%
+
+9
+Var. prom. mensual
+
+8
+
+Var. i.a. (eje derecho)
+
+7
+6
+5
+4
+3
+2
+1
+0
+-1
+-2
+-3
+-4
+-5
+Mar-07
+
+Mar-08
+
+Mar-09
+
+Mar-10
+
+Mar-11
+
+Mar-12
+
+Mar-13
+
+Mar-14
+
+mentadas mediante documentos dejaron de caer, aunque
+aún no retomaron la senda de crecimiento (ver Gráfico
+3.4). En términos interanuales, registraron una variación
+90
+de 33%, lo que implicó una disminución de 2,7 p.p. res80
+70
+pecto al mes anterior. En relación al descuento de do60
+cumentos a las micro, pequeñas y medianas empresas
+50
+(MiPyMes), cabe señalar que se elevó el porcentaje que
+40
+30
+se puede imputar a la Línea de Financiamiento para la
+20
+Producción y la Inclusión Financiera (LFPIF), desde el
+10
+15% a un 30% del cupo6. Distinguiendo los montos
+0
+-10
+otorgados por rango de tasas de interés, se verifica que
+-20
+alrededor del 20% del volumen operado en marzo fue
+-30
+-40 pactado a tasas de interés cercanas a las contempladas
+-50
+por la LFPIF, por lo que sería asimilable a la misma.
+Mar-16
+
+Mar-15
+
+Fuente: BCRA
+
+Por su parte, los “Adelantos” presentaron en el mes una
+caída de 0,7% ($670 millones), y en los últimos 12 meses acumularon un crecimiento de 30,6%, reflejando una
+disminución de 5,8 p.p. en su tasa de crecimiento interanual.
+Gráfico 3.4
+
+Documentos en Pesos al Sector Privado
+
+miles de
+millones de $
+
+Respecto a los préstamos con garantía real, tanto los hipotecarios como los prendarios registraron variaciones
+poco significativas, y en los últimos 12 meses acumularon aumentos de 14,4% y 21,9%, respectivamente.
+
+(saldo diario - índice base prom. 7 días al 30-Nov-15)
+
+220
+
+2015-2016
+215
+
+2014-2015
+
+210
+
+2013-2014
+
+205
+
+2012-2013
+
+200
+195
+190
+185
+180
+175
+170
+30-Nov
+Fuente: BCRA
+
+30-Dic
+
+30-Ene
+
+29-Feb
+
+30-Mar
+
+4. Liquidez de las Entidades
+Financieras
+
+Gráfico 4.1
+Liquidez en Pesos de las Entidades Financieras
+
+% de los
+depósitos
+
+45
+
+CCBCRA
+
+40
+35,7
+
+35
+
+32,5
+
+36,6
+
+Efectivo
+37,4 37,3 37,8
+
+Pases Netos
+38,9 38,6 39,2 39,5
+
+LEBAC y NOBAC
+40,2 41,0 40,7
+
+Liquidez Amplia
+
+39,7 39,7 39,5 39,2 38,8
+
+38,0
+
+36,9 36,7 36,9
+
+37,9 38,6 37,9
+
+33,7
+
+30
+23,7 21,3
+
+25
+20
+0,5
+
+15
+
+1,5
+
+4,6
+
+4,5
+
+10
+5
+
+8,9
+
+11,4
+
+0
+Feb-14
+
+May-14
+
+Ago-14
+
+Nov-14
+
+* LEBAC y NOBAC a valor efectivo.
+
+Feb-15
+
+May-15
+
+Por último, los préstamos en moneda extranjera al sector
+privado continuaron creciendo. Desde mediados de diciembre acumularon un aumento cercano a US$1.300
+millones, explicado fundamentalmente por el crecimiento de los documentos a sola firma, línea asociada al comercio exterior. Así, el saldo alcanzó a US$4.000 millones a fin de marzo. Cabe mencionar que el incremento
+de estas financiaciones se produjo en un contexto en el
+que las tasas de interés cobradas por los préstamos instrumentados mediante documentos a sola firma en moneda extranjera mantuvieron la tendencia descendente
+que comenzaron a mostrar a fines de 2015.
+
+Ago-15
+
+Nov-15
+
+Feb-16
+
+En un período en el que, como fuera señalado, los depósitos totales en pesos dismimuyeron (por la caída de las colocaciones del sector público), y los préstamos, a pesar de
+su desaceleración, aumentaron; el ratio de liquidez promedio de marzo de las entidades financieras en el segmento en moneda local (suma del efectivo en bancos, la
+cuenta corriente de las entidades en el Banco Central, los
+pases netos con tal entidad y la tenencia de LEBAC, como porcentaje de los depósitos en pesos) cayó a 37,9%
+(ver Gráfico 4.1). La reducción mensual estuvo concen-
+
+Fuente: BCRA
+
+6
+
+Comunicación “A” 5923.
+
+Informe Monetario | Marzo de 2016 | BCRA | 6
+
+trada en entidades públicas. Por otra parte, tras haber finalizado la posición trimestral de efectivo mínimo del período diciembre-febrero, durante marzo se observó nuevamente un cambio en la composición de la liquidez de
+las entidades financieras, retornando a una configuración
+más habitual, con mayor participación de los saldos en
+cuentas corrientes respecto a lo que se había observado en
+febrero.
+
+Gráfico 4.2
+Posición de Efectivo Mínimo en Pesos
+
+% de
+depósitos
+4,4
+3,6
+2,8
+2,0
+1,2
+0,4
+
+0,1
+
+-0,4
+-1,2
+-2,0
+
+Excedente
+-2,8
+
+Posición acumulada
+Posición diaria
+
+-3,6
+
+Dic-14 Ene-15 Feb-15 Mar-15 Abr-15 May-15 Jun-15
+
+Fuente: BCRA
+
+En efecto, en marzo se destacó la caída en la liquidez excedente (LEBAC y pases netos) que, en parte, se canalizó
+hacia el incremento del saldo de las cuentas corrientes de
+las entidades en el Banco Central, destinado al cumplimiento de la exigencia de encajes mensual. Así, se estima
+que las entidades financieras finalizaron marzo con un
+excedente acumulado equivalente a 0,1% del total de
+depósitos en pesos (ver Gráfico 4.2).
+
+Jul-15 Ago-15 Sep-15 Oct-15 Nov-15 Dic-15 Ene-16 Feb-16 Mar-16
+
+En tanto, la liquidez en moneda extranjera promedió en
+marzo el equivalente al 96,4% del total de depósitos en
+dólares. Así, disminuyó 6 p.p. respecto a febrero, en un
+contexto de sostenido crecimiento de las financiaciones
+en moneda extranjera (ver Sección Préstamos).
+
+5. Tasas de Interés7
+Títulos Emitidos por el Banco Central8
+Gráfico 5.1
+
+Como se mencionó, el Banco Central está migrando paulatinamente a una política en la que el principal instrumento
+es la tasa de interés, procurando que se ubique en niveles
+que promuevan rápidamente una desinflación de precios.
+La tasa de interés que el Banco Central utiliza actualmente
+como referencia para su política es la de la LEBAC de más
+corto plazo. A su vez, determina un corredor entre las tasas
+de interés de pases activos y pasivos, consistente con aquella.
+
+Tasa de Interés de LEBAC en el Mercado Primario
+
+TNA %
+
+(por licitación)
+
+40
+38
+
+29-Mar-16
+
+36
+
+23-Feb-16
+
+34
+32
+30
+28
+26
+
+Plazo
+24
+0
+Fuente: BCRA
+
+30
+
+60
+
+90
+
+120
+
+150
+
+180
+
+210
+
+240
+
+270
+
+300
+
+330
+
+360
+
+En esta dirección, ante la persistencia de una elevada tasa
+de inflación, el Banco Central incrementó 6,9 p.p. la tasa
+de interés de corte de la LEBAC de 35 días. El resto de las
+tasas de interés de LEBAC aumentó entre 5,5 p.p. y 3,7
+p.p, de acuerdo al plazo. Al finalizar el mes las tasas de interés de las LEBAC se ubicaron en 38% para el plazo más
+corto (35 días) y 32,3% para la especie adjudicada con
+mayor madurez (252 días; ver Gráfico 5.1).
+Adicionalmente, el BCRA operó activamente en el mercado secundario de LEBAC con un monto promedio
+diario de $1.500 millones, procurando que las tasas de
+interés sean consistentes con las del mercado primario y
+
+7
+8
+
+Las tasas de interés a que se hace referencia en esta sección están expresadas como tasas nominales anuales (TNA).
+En esta sección las cifras corresponden a datos a fin de mes, excepto que se indique otra especificación.
+
+Informe Monetario | Marzo de 2016 | BCRA | 7
+
+su corredor de pases (ver Gráfico 5.2). Al finalizar marzo
+las tasas de interés registraron aumentos, fundamentalmente en el tramo corto de la curva de rendimientos. El
+monto promedio operado de LEBAC en el mercado secundario totalizó unos $7.000 millones diarios.
+Hacia delante, la autoridad monetaria continuará procurando que la tasa de LEBAC de plazo más corto y el "corredor de tasas" sean consistentes con una inflación en
+descenso, lo que implica que la tasa de interés real debe
+permanecer en valores positivos y comparativamente altos.
+En este sentido, la relajación de tasas de interés tendrá lugar únicamente cuando el Banco Central perciba que la tasa de inflación está en un sendero claramente descendente.
+
+Gráfico 5.2
+Tasas de Interés de Operaciones de Call, Pases del BCRA y LEBAC
+%
+
+50
+
+(tasa promedio ponderada por monto)
+Area superior Corredor de Pases a 7 días
+Area Corredor de Pases a 1 y 7 días
+Area inferior Corredor de Pases a1 día
+Pases Activos a 7 días
+Pases Pasivos a 1 día
+Call a 1 día
+LEBAC M. Secundario 15 días
+LEBAC M. Primario 35 días
+LEBAC M. Primario 90 días
+
+45
+40
+35
+30
+25
+
+En el segmento en moneda extranjera las tasas de interés
+de LEBAC se mantuvieron sin cambios. De esta forma,
+tanto la tasa de la LEBAC a 30 días como la de la especie de 90 días se ubicaron en 0,9%. El saldo se redujo
+US$358 millones y finalizó marzo en US$4.610 millones.
+
+20
+15
+10
+Oct-15
+
+Nov-15
+
+Fuente: BCRA
+
+Dic-15
+
+Ene-16
+
+Feb-16
+
+Mar-16
+
+Operaciones de Pase del Banco Central1
+
+Gráfico 5.3
+
+Mercado Interbancario
+
+miles de
+
+(operaciones a 1 día hábil)
+
+millones de $
+
+10
+
+TNA %
+
+40
+
+Monto operado rueda REPO excluyendo BCRA (promedio diario)
+Monto operado Call (promedio diario)
+
+9
+
+35
+
+Tasa de interés rueda REPO excluyendo BCRA (eje derecho)
+
+8
+
+Tasa de interés Call (eje derecho)
+
+30
+7
+25
+
+6
+
+El Banco Central también incrementó las tasas de interés
+de sus operaciones de pases. De esta manera, las tasas de
+interés de pases pasivos para los plazos de 1 y 7 días se
+ubicaron hacia fines de marzo en 30% y 31%. En el mismo sentido, las tasas de interés de los pases activos alcanzaron a 39% y 40% para los mismos plazos. En todos los
+casos, dichos niveles resultaron 5 p.p. superiores a los vigentes a fines de febrero. Cabe recordar que el último día
+del mes pasado se habían dispuesto incrementos de entre 6
+p.p. y 8 p.p. para las tasas de interés de este mercado. En
+marzo, la tasa de interés de call evolucionó detro del corredor de pases establecido por el Banco Central(ver Gráfico 5.2)
+
+20
+
+5
+4
+
+15
+
+3
+10
+2
+5
+
+1
+0
+
+0
+Mar-14
+
+Fuente: BCRA
+
+Jun-14
+
+Sep-14
+
+Dic-14
+
+Mar-15
+
+Jun-15
+
+Sep-15
+
+Dic-15
+
+Mar-16
+
+El saldo de pases pasivos en todas las modalidades en
+las que el Banco Central participa se redujo $11.000 millones a lo largo de marzo, ubicándose en $19.950 millones en promedio. Asimismo, se concertaron pases activos en el mes, registrándose un saldo promedio de
+$1.900 millones.
+
+Mercados Interfinancieros1
+En marzo, las tasas de interés promedio de las operaciones
+del mercado interfinanciero se incrementaron, en línea con
+los aumentos en las tasas de interés inducidos por el Banco
+Central en sus operaciones de pases y LEBAC (ver Gráfico 5.2) . De esta manera, en el mercado no garantizado
+(call) la tasa de interés de las operaciones a 1 día hábil
+promedió 35,4% en marzo, 10,6 p.p. por arriba del valor
+registrado el mes anterior. Asimismo, la tasa de interés
+
+Informe Monetario | Marzo de 2016 | BCRA | 8
+
+promedio de las operaciones a 1 día hábil entre entidades
+financieras en el mercado garantizado (rueda REPO) se
+ubicó en 35,9%, mostrando un aumento de 10,4.p.p. (ver
+Gráfico 5.3).
+
+Gráfico 5.4
+Tasas de Interés de Corto Plazo
+
+%; p.p.
+
+datos diarios
+
+40
+
+Spread BADLAR - Minorista
+LEBAC 90 días
+
+35
+
+BADLAR bancos privados
+
+El monto promedio diario negociado en ambos mercados
+se incrementó casi $650 millones, totalizando alrededor de
+$9.550 millones.
+
+Depósitos hasta $100 mil hasta 35 días - bancos privados
+
+30
+25
+20
+
+Tasas de Interés Pasivas1
+
+15
+10
+
+Las tasas de interés pasivas mostraron incrementos en
+marzo, reproduciendo parcialmente el aumento de las tasas de interés de referencia del Banco Central.
+
+5
+0
+-5
+Mar-14
+
+Jun-14
+
+Sep-14
+
+Dic-14
+
+Mar-15
+
+Jun-15
+
+Sep-15
+
+Dic-15
+
+Mar-16
+
+Fuente: BCRA
+
+Gráfico 5.5
+
+Tasas de Interés de los Depósitos a Plazo Fijo en Dólares
+
+%
+
+(depósitos de hasta US$100 mil del sector privado)
+
+4,0
+3,5
+
+30-44 días
+45-59 días
+
+3,0
+
+De 60 días y más
+
+2,5
+2,0
+1,5
+1,0
+0,5
+0,0
+28-Ene-15 14-Mar-15 28-Abr-15 12-Jun-15
+
+27-Jul-15
+
+10-Sep-15 25-Oct-15 09-Dic-15 23-Ene-16 08-Mar-16
+
+Así, la tasa de interés pagada por las entidades privadas
+por los depósitos a plazo fijo de hasta $100 mil y hasta
+35 días de plazo promedió 26,4%, registrando un aumento de 2,4 p.p. respecto a febrero. Por su parte, la
+BADLAR –tasa de interés por depósitos a plazo fijo de
+$1 millón y más, de 30-35 días de plazo – de bancos
+privados mostró un incremento de 3,6 p.p. respecto al
+mes previo y se ubicó en 29,7%. En ambos casos el aumento se concentró en la primera semana de marzo,
+cuando se dispuso el mayor incremento de las tasas de
+LEBAC (ver Gráfico 5.4).
+En el segmento en moneda extranjera las tasas de interés
+pagadas por los depósitos a plazo fijo se mantuvieron relativamente estables, en niveles inferiores a los promedios de febrero. Así, en el tramo de depósitos de hasta
+US$100 mil, la tasa de interés correspondiente a las colocaciones entre 30 y 44 días de plazo se ubicó en 0,9%,
+mientras la correspondiente a las colocaciones entre 45 y
+59 días alcazó a 1%, y la pagada por los depósitos de 60
+días y más promedió 1,2% (ver Gráfico 5.5).
+
+Tasas de Interés Activas1 9
+Gráfico 5.6
+
+Tasas de Interés de los Préstamos Personales y Prendarios
+(promedio mensual)
+
+TNA, %
+
+50
+
+p.p.
+
+44
+
+1
+0
+-1
+-2
+-3
+-4
+
+38
+
+Variaciones Mensual
+
+Prendarios
+
+Personales
+
+0,0
+
+-3,4
+Prendarios
+
+Personales
+
+32
+26
+20
+
+Las tasas de interés activas mostraron movimientos disímiles en marzo. En lo que respecta a las líneas destinadas a financiar a las familias, el promedio mensual de
+la tasa de interés de los préstamos personales se ubicó en
+42%, manteniéndose en el nivel observado en febrero.
+En tanto, la tasa de interés correspondiente a los créditos
+prendarios promedió 27,1% en marzo, reflejando un
+descenso de 3,4 p.p., en un contexto de ligera recuperación de los montos operados respecto al primer bimestre
+del año (ver Gráfico 5.6).
+
+14
+8
+Mar-10 Sep-10 Mar-11 Sep-11 Mar-12 Sep-12 Mar-13 Sep-13 Mar-14 Sep-14 Mar-15 Sep-15 Mar-16
+Fuente: BCRA
+
+En lo que respecta a las líneas comerciales, las tasas de
+interés de los préstamos de más corto plazo fueron las
+
+9
+
+Las tasas de interés a las que se hace referencia en esta sección son tasas nominales anuales y no incluyen gastos de evaluación
+y otorgamiento ni otras erogaciones (seguros, por ejemplo) que sí se consideran en el costo financiero total de los préstamos.
+
+Informe Monetario | Marzo de 2016 | BCRA | 9
+
+que reaccionaron más claramente a los aumentos de las
+tasas de interés del Banco Central. La tasa de interés
+aplicada a los adelantos en cuenta corriente aumentó 6
+p.p. y se ubicó en 39,6%. Dentro de esta línea, la tasa
+aplicada a adelantos a empresas por más de $10 millones y hasta 7 días de plazo alcanzó 38,2%, mostrando un
+incremento de 10,6 p.p., respecto a febrero, en línea con
+lo observado en los mercados interfinancieros (ver Gráfico 5.7).
+
+Gráfcio 5.7
+Tasas de Interés de Adelantos en Cuenta Corriente
+TNA,
+
+(promedio mensual)
+
+44%, TNA
+
+%
+
+Datos diarios
+
+40
+
+44
+
+36
+32
+
+40
+
+28
+24
+20
+
+36
+
+01-Dic
+
+16-Dic
+
+31-Dic
+
+15-Ene
+
+30-Ene
+
+14-Feb
+
+29-Feb
+
+15-Mar
+
+32
+28
+24
+20
+Total de Adelantos en CC
+
+16
+
+Por su parte, la tasa de interés de los documentos descontados se mantuvo prácticamente estable y se ubicó en
+27,8%. Dicha estabilidad podría estar explicada, al menos parcialmente, por un aumento de la participación de
+financiaciones a instrumentadas a través la LFPIF. En el
+Mar-16
+caso de los documentos a sola firma, la tasa de interés
+promedió 32,3%, ubicándose 0,6 p.p. por encima de la
+observada el mes previo.
+
+Adelantos en cuenta corriente por
+más de $10 M - hasta 7 días
+
+12
+8
+Mar-11
+
+Mar-12
+
+Mar-13
+
+Mar-14
+
+Mar-15
+
+Fuente: BCRA
+
+6. Reservas Internacionales y Mercado
+de Divisas1
+Gráfico 6.1
+miles de
+
+Reservas Internacionales del BCRA
+
+millones de U$S
+
+Las reservas internacionales finalizaron marzo en
+US$29.572 millones (ver Gráfico 6.1), completando un
+aumento de US$1.173 millones a lo largo del mes. El
+incremento fue consecuencia principalmente del aumento de las cuentas de efectivo mínimo de las entidades financieras que crecieron impulsadas por las colocaciones
+de deuda en moneda extranjera realizadas tanto por el
+sector público como por el sector privado.
+
+60
+
+50
+
+40
+miles de
+millones de U$S
+
+30
+
+31
+17-Dic-15
+29
+
+20
+
+Unificación
+Cambiaria
+
+27
+25
+
+10
+
+23
+01-Nov
+
+01-Dic
+
+01-Ene
+
+01-Feb
+
+01-Mar
+
+0
+Ene-02
+Fuente: BCRA
+
+Ene-04
+
+Ene-06
+
+Ene-08
+
+Ene-10
+
+Ene-12
+
+Ene-14
+
+Ene-16
+
+El tipo de cambio de referencia del peso / dólar estadounidense finalizó marzo en 14,58, disminuyendo 6,4% respecto del cierre de febrero. Al igual que en los meses previos, el Banco Central permitió que el mercado estableciera libremente la paridad de las operaciones de compraventa de moneda extranjera en el país, realizando participaciones puntuales en el marco de su esquema de flotación
+administrada del tipo de cambio.
+
+Gráfico 7.1
+miles de
+millones de $
+
+Patrimonio de Fondos Comunes de Inversión en Pesos
+miles de
+
+(variación mensual del stock a fin de mes)
+
+millones de $
+
+Money Market
+
+15
+
+Fondos Comunes de Inversión
+
+Renta Fija
+
+200
+
+Renta Mixta
+
+10
+
+Renta Variable
+Evolución del stock (eje derecho)
+
+150
+
+5
+
+0
+
+100
+
+-5
+
+50
+-10
+
+En marzo el patrimonio de los Fondos Comunes de Inversión (FCI), denominados en pesos y en moneda extranjera disminuyó $8.770 millones (-4%), ubicándose al
+cierre del mes en $208.300 millones. Parte de este desempeño sería la contrapartida de la mayor demanda de
+LEBAC por parte de empresas.
+
+0
+
+-15
+Mar-12
+
+7. Instrumentos de Inversión Colectiva
+
+250
+
+20
+
+Sep-12
+
+Fuente: BCRA en base a CAFCI
+
+Mar-13
+
+Sep-13
+
+Mar-14
+
+Sep-14
+
+Mar-15
+
+Sep-15
+
+Mar-16
+
+En efecto, los fondos que se utilizan para el manejo de
+los excedentes de liquidez por parte de las personas jurí-
+
+Informe Monetario | Marzo de 2016 | BCRA | 10
+
+Gráfico 7.2
+
+dicas contribuyeron con la mayor parte del descenso. En
+particular, los fondos de Renta Fija en pesos cayeron
+$6.280 millones (-5,1%) que, impulsados por el rescate
+de cuotapartes, contribuyeron con el 72% de la disminución en el patrimonio de la industria de FCIs. En la
+misma dirección, los fondos de Money Market registraron caídas por tercer mes consecutivo. En marzo cayeron $2.190 millones (-5,6%) también como consecuencia del rescate de cuotapartes. Asimismo, los fondos de
+Renta Variable verificaron caídas de $730 millones (9,4%) fundamentalmente por el desempeño registrado
+en el mercado local de acciones. Contrarrestando parte
+de este comportamiento, los fondos de Renta Mixta verificaron un crecimiento de $690 millones en el mes
+(1,6%; ver Gráfico 7.1).
+
+Emisiones de Fideicomisos Financieros
+(montos acumulados)
+
+million $
+
+8.000
+7.000
+FF del sector público y otros destinados al
+financiamiento de infraestructura
+Resto
+
+6.000
+5.000
+4.000
+
+En lo que respecta a la rentabilidad estimada, durante
+marzo se destacó la pérdida registrada en la mayor parte
+de los FCI, impulsados principalmente por la caída en el
+tipo de cambio peso/dólar tanto en el mercado spot como en los de futuros. Los fondos de renta variable verificaron un rendimiento negativo mensual de alrededor
+del 9,7%, seguido de los fondos de renta mixta con pérdidas de 1%. En tanto los fondos de renta fija ganaron
+solo 0,6% en el mes, y los fondos de Money Market, que
+son los de mayor liquidez, registraron un rendimiento
+positivo de 1,2%.
+
+7.412
+
+3.000
+2.000
+
+3.818
+
+1.000
+0
+Ene-Mar 2015
+Fuente: BCRA en base a datos de CNV y otros.
+
+Ene-Mar 2016
+
+En cuanto al segmento en moneda extranjera, el patrimonio de los FCI se redujo US$1 millon hasta alcanzar
+US$251 millones.
+Gráfico 7.3
+millones de $
+
+1.100
+
+Fideicomisos Financieros10
+
+Montos Emitidos por Tipo de Fiduciante
+(promedio móvil 12 meses)
+
+1.200
+millones de $
+
+En marzo, las emisiones de fideicomisos financieros
+(FF) totalizaron alrededor de $2.470 millones, monto levemente superior al del mes previo. De esta forma, en el
+primer trimestre del año, acumularon algo más de
+$7.400 millones, lo que representó casi el doble del volumen operado en el mismo período del año pasado (ver
+Gráfico 7.2).
+
+1.200
+
+1.000
+900
+800
+700
+600
+500
+
+1.000
+800
+600
+400
+200
+Dic-14
+
+Mar-15
+
+Jun-15
+
+Sep-15
+
+Dic-15
+
+Mar-16
+
+400
+300
+Entidades financieras
+Comercios minoristas
+Mutuales, coop. y emisoras no bancarias de tarjetas de crédito
+
+200
+100
+0
+Ene-08
+
+Ene-09
+
+Ene-10
+
+Ene-11
+
+Ene-12
+
+Ene-13
+
+Ene-14
+
+Ene-15
+
+Ene-16
+
+Fuente: BCRA en base a datos de CNV y otros
+
+10
+
+Los principales fiduciantes del mes fueron las
+“Mutuales, cooperativas y emisoras no bancarias de
+tarjetas de crédito y otras prestadoras de servicios
+financieros”. Dichos originantes securitizaron activos
+vinculados al consumo por $1.175 millones, algo menos
+que el mes anterior. Por su parte, los comercios
+minoristas emitieron alrededor de $1.050 millones,
+evidenciando un aumento de 33% respecto a febrero. En
+el caso de las entidades financieras, se registraron dos
+colocaciones, que totalizaron cerca de $250 millones.
+
+Se consideran únicamente fideicomisos con oferta pública.
+
+Informe Monetario | Marzo de 2016 | BCRA | 11
+
+Desde una perspectiva de más largo plazo, analizando la
+evolución de los montos emitidos (promedio móvil de
+12 meses) por tipo de originante, se verifica que, desde
+fines del año pasado, las “Mutuales, cooperativas y
+emisoras no bancarias de tarjetas de crédito y otras
+prestadoras de servicios financieros” comenzaron a
+mostrar una trayectoria creciente y que, junto con los
+comercios minoristas, vienen impulsando las
+colocaciones (ver Gráfico 7.3).
+
+Gráfico 8.1
+Tasas de Interés, Tasa y Meta de Inflación
+Estados Unidos
+
+%
+
+6,5
+
+La tasa de interés de corte (promedio ponderado por
+monto) de los títulos senior -en pesos y de duration menor a 12 meses- con rendimiento variable se ubicó en
+33,9%, incrementándose 2 p.p. respecto al mes anterior.
+En tanto, no se registraron operaciones a tasa fija.
+
+Tasa de Interés de Referencia
+
+5,5
+Personal Consumption Expenditures
+
+4,5
+
+Meta de Inflación
+
+3,5
+2,5
+1,5
+0,5
+-0,5
+-1,5
+Ene-06
+
+Ene-07
+
+Ene-08
+
+Ene-09
+
+Ene-10
+
+Ene-11
+
+Ene-12
+
+Ene-13
+
+Ene-14
+
+Ene-15
+
+Ene-16
+
+La FED no sigue un régimen de metas de inflación. Tiene un mandato por el cual debe promover los objetivos de "máximo" nivel de empleo, tasas de interés
+
+8. Principales Medidas de Política
+de Otros Bancos Centrales
+
+de largo plazo moderadas y precios estables. Sobre esto último en la reunión del FOMC del 25 de enero de 2012 se fijó un objetivo de una variación anual
+de 2% para el Personal Consumption Expenditures en el largo plazo. Fuente: BCRA en base la Reserva Federal, BEA.gov y BLS.gov
+
+Durante marzo, las principales novedades por parte de
+otras autoridades monetarias se produjeron en los
+EE.UU. y en la zona del euro. En efecto, la Reserva
+Federal (FED) de los EE.UU. dio señales de que el
+sesgo de su política monetaria en 2016 sería menos
+contractivo que lo previsto a fines del año previo.
+Además, el Banco Central Europeo (ECB) tomó
+medidas con un sesgo más expansivo que el previsto
+originalmente por analistas de mercado.
+Gráfico 8.2
+6
+
+Tasa de Interés y Tasa y Meta de Inflación
+zona del euro
+
+%
+
+5
+Tasa de Política Monetaria
+Tasa de Inflación
+
+4
+
+Meta de Inflación
+3
+
+Corredor de Tasas
+
+2
+1
+0
+-1
+Ene-06
+
+Ene-07
+
+Ene-08
+
+Ene-09
+
+Ene-10
+
+Ene-11
+
+Ene-12
+
+Ene-13
+
+Ene-14
+
+Ene-15
+
+Ene-16
+
+El ECB no sigue un régimen de metas de inflación. No obstante, busca la estabilidad de precios la que es definida por una tasa de
+inflación < a 2% i.a. Fuente: elaboración propia en base a ECB y Eurostats.
+
+El Comité de Mercado Abierto (FOMC) de la FED
+decidió mantener sin cambios el objetivo respecto de la
+tasa de interés de referencia, la tasa de interés de fondos
+federales (TFF), en el rango 0,25-0,5% (ver Gráfico
+8.1). Junto a ello, el FOMC dio a conocer proyecciones
+que indican que en lo que resta de 2016 sólo
+incrementaría la TFF en dos ocasiones (antes se
+esperaban cuatro incrementos). De esta manera, la TFF
+terminaría a fin de año en el rango 0,75-1%. El FOMC
+destacó en su comunicado de prensa que los desarrollos
+económicos y financieros a nivel global siguen siendo
+un riesgo para la economía de EE.UU. Además, señaló
+que la actividad económica doméstica continúa
+creciendo a un ritmo moderado, impulsada por un
+crecimiento acotado del gasto de los hogares, una
+mejoría del sector construcción y en todo el mercado
+laboral, pero con un debilitamiento en la performance
+de la Inversión Bruta Interna Fija y las exportaciones
+netas.
+En el caso del ECB, el 10 de marzo, el Governing
+Council (GC), decidió reducir su tasa de interés de
+política monetaria, la que aplica a sus operaciones de
+pases activos –Main Refinancing Operations –, a 0%.
+
+Informe Monetario | Marzo de 2016 | BCRA | 12
+
+Gráfico 8.3
+%
+
+25
+
+Tasa de Interés, y Tasa y Meta de Inflación, e Indicadores de
+Actividad - Brasil
+
+%
+
+Producción Industrial (Var. i.a.)
+Índice de Actividad Económica del BCB (Var. i.a.)
+Tasa de Interés de Referencia (eje der)
+Tasa de Inflación (eje der)
+Límites Meta de Inflación (eje der)
+
+20
+15
+
+30
+
+25
+
+20
+
+10
+5
+
+15
+0
+10
+
+-5
+-10
+
+5
+-15
+-20
+
+0
+
+Jun-99
+
+Jun-01
+
+Jun-03
+
+Jun-05
+
+Fuente: BCRA en base a Bloomberg, BCB.gov.br e IBGE.gov.br
+
+Jun-07
+
+Jun-09
+
+Jun-11
+
+Jun-13
+
+Jun-15
+
+También movió hacia abajo su corredor de tasas,
+disminuyendo a 0,25% la tasa de interés de la facilidad
+de crédito y a -0,4% la tasa de interés de la facilidad de
+depósito (ver Gráfico 8.2). Junto a ello, incrementó su
+programa de compra de activos en €20.000 millones a
+€80.000 millones por mes; programa que estará vigente
+hasta marzo de 2017.
+Por último, el Comité de Política Monetaria (COPOM)
+del Banco Central de Brasil (BCB) mantuvo sin
+cambios el target para la tasa Selic en 14,25% (ver
+Gráfico 8.3). Además, según la encuesta de
+expectativas de mercado que realiza el BCB, no se
+esperan cambios en lo que resta de 2016, en parte
+porque se proyecta una reducción de la inflación a 7,3%
+para fin de año, por debajo del 10,4% i.a. de febrero.
+Los últimos datos de actividad muestran una reducción
+en el el IBC-Br (indicador mensual de actividad del
+BCB) de 7,6% i.a. para enero de 2016.
+
+Informe Monetario | Marzo de 2016 | BCRA | 13
+
+9. Indicadores Monetarios y Financieros
+Cifras en millones, expresadas en la moneda de origen.
+Promedios mensuales
+Principales variables monetarias y del sistema financiero
+
+Variaciones porcentuales
+Ultimos 12
+
+Mar-16
+
+Feb-16
+
+Dic-15
+
+Mar-15
+
+Mensual
+
+586.879
+
+563.460
+
+622.263
+
+453.065
+
+4,2%
+
+Circulación monetaria
+
+455.314
+
+458.865
+
+458.844
+
+346.137
+
+-0,8%
+
+31,5%
+
+Billetes y Monedas en poder del público
+
+401.838
+
+405.634
+
+408.627
+
+311.766
+
+-0,9%
+
+28,9%
+
+Billetes y Monedas en entidades financieras
+
+53.476
+
+53.230
+
+50.217
+
+34.370
+
+0,5%
+
+55,6%
+
+0,3
+
+0,3
+
+0,4
+
+0,0
+
+19,5%
+
+-
+
+131.565
+
+104.595
+
+163.418
+
+106.929
+
+25,8%
+
+23,0%
+
+Pasivos
+
+19.950
+
+31.032
+
+33.067
+
+16.987
+
+-35,7%
+
+17,4%
+
+Activos
+
+1.934
+
+0
+
+0
+
+0
+
+Base monetaria
+
+Cheques Cancelatorios
+Cuenta corriente en el BCRA
+
+meses
+29,5%
+
+Stock de Pases
+
+Stock de Títulos del BCRA (en valor nominal)
+
+500.613
+
+497.556
+
+325.511
+
+330.158
+
+0,6%
+
+51,6%
+
+324.780
+
+357.870
+
+238.847
+
+251.017
+
+-9,2%
+
+29,4%
+
+En pesos
+
+426.762
+
+429.371
+
+305.323
+
+321.020
+
+-0,6%
+
+32,9%
+
+En dólares
+
+4.921
+
+4.594
+
+1.754
+
+1.040
+
+7,1%
+
+373,0%
+
+0
+
+0
+
+0
+
+0
+
+-
+
+-
+
+Reservas internacionales del BCRA (5)
+
+28.862
+
+29.359
+
+24.816
+
+31.432
+
+-1,7%
+
+-8,2%
+
+Depósitos del sector privado y del sector público en pesos (1)
+
+En bancos
+
+LEBAC (no incluye cartera para pases)
+
+NOBAC
+
+1.157.128
+
+1.166.960
+
+1.151.654
+
+895.991
+
+-0,8%
+
+29,1%
+
+Cuenta corriente (2)
+
+330.051
+
+344.483
+
+374.917
+
+251.708
+
+-4,2%
+
+31,1%
+
+Caja de ahorro
+
+222.820
+
+231.924
+
+244.737
+
+179.352
+
+-3,9%
+
+24,2%
+
+Plazo fijo no ajustable por CER
+
+561.353
+
+545.510
+
+487.974
+
+431.587
+
+2,9%
+
+30,1%
+73,2%
+
+Plazo fijo ajustable por CER
+
+16
+
+15
+
+12
+
+10
+
+8,9%
+
+Otros depósitos (3)
+
+42.888
+
+45.027
+
+44.014
+
+33.334
+
+-4,8%
+
+28,7%
+
+Depósitos del sector privado
+
+907.047
+
+899.710
+
+887.582
+
+672.873
+
+0,8%
+
+34,8%
+
+250.081
+
+267.251
+
+264.073
+
+223.118
+
+-6,4%
+
+12,1%
+
+13.790
+
+12.943
+
+10.579
+
+9.713
+
+6,5%
+
+42,0%
+
+828.207
+
+823.023
+
+821.675
+
+619.366
+
+0,6%
+
+33,7%
+
+769.743
+
+764.217
+
+763.957
+
+577.458
+
+0,7%
+
+33,3%
+
+Adelantos
+
+96.887
+
+97.554
+
+93.780
+
+74.170
+
+-0,7%
+
+30,6%
+
+Documentos
+
+180.200
+
+180.453
+
+192.464
+
+135.501
+
+-0,1%
+
+33,0%
+
+Hipotecarios
+
+54.909
+
+55.060
+
+54.270
+
+47.993
+
+-0,3%
+
+14,4%
+
+Prendarios
+
+40.018
+
+40.064
+
+39.996
+
+32.829
+
+-0,1%
+
+21,9%
+
+Personales
+
+168.493
+
+165.003
+
+160.780
+
+124.381
+
+2,1%
+
+35,5%
+
+Tarjetas de crédito
+
+183.892
+
+180.290
+
+174.753
+
+121.575
+
+2,0%
+
+51,3%
+
+Otros
+
+45.343
+
+45.793
+
+47.914
+
+41.008
+
+-1,0%
+
+10,6%
+
+58.464
+
+58.806
+
+57.718
+
+41.908
+
+-0,6%
+
+39,5%
+
+3.932
+
+3.531
+
+2.935
+
+3.595
+
+11,3%
+
+9,4%
+
+M1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos)
+
+731.889
+
+750.118
+
+783.544
+
+563.474
+
+-2,4%
+
+29,9%
+
+M2 (M1 + caja de ahorro en pesos)
+
+954.709
+
+982.042
+
+1.028.281
+
+742.826
+
+-2,8%
+
+28,5%
+
+1.558.966
+
+1.572.595
+
+1.560.282
+
+1.207.757
+
+-0,9%
+
+29,1%
+
+1.769.169
+
+1.769.487
+
+1.686.610
+
+1.296.573
+
+0,0%
+
+36,4%
+
+605.052
+
+605.204
+
+622.087
+
+476.322
+
+0,0%
+
+27,0%
+
+815.670
+
+819.339
+
+849.200
+
+639.323
+
+-0,4%
+
+27,6%
+
+1.308.886
+
+1.305.344
+
+1.296.209
+
+984.639
+
+0,3%
+
+32,9%
+
+1.489.330
+
+1.477.911
+
+1.408.035
+
+1.057.204
+
+0,8%
+
+40,9%
+
+Depósitos del sector público
+Depósitos del sector privado y del sector público en dólares
+Préstamos al sector privado y al sector público en pesos
+
+(1)
+
+(1)
+
+Préstamos al sector privado
+
+Préstamos al sector público
+Préstamos al sector privado y al sector público en dólares (1)
+Agregados monetarios totales
+
+(1)
+
+M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+en pesos)
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+Agregados monetarios privados
+M1 ((Billetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte. priv. en
+pesos)
+M2 (M1 + caja de ahorro privada en pesos)
+M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+priv. en pesos)
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+Informe Monetario | Marzo de 2016 | BCRA | 14
+
+Variaciones promedio
+Factores de variación
+
+Mensual
+
+Trimestral
+
+Acumulado 2016
+
+Ultimos 12 meses
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Base monetaria
+
+23.419
+
+4,2%
+
+-35.384
+
+-5,7%
+
+-35.384
+
+-6,3%
+
+133.814
+
+29,5%
+
+Sector financiero
+
+13.113
+
+2,3%
+
+15.414
+
+2,5%
+
+15.414
+
+2,7%
+
+-477
+
+-0,1%
+
+Sector público
+
+1.680
+
+0,3%
+
+8.162
+
+1,3%
+
+8.162
+
+1,4%
+
+155.802
+
+34,4%
+
+Sector externo privado
+
+-5.157
+
+-0,9%
+
+-5.152
+
+-0,8%
+
+-5.152
+
+-0,9%
+
+-67.242
+
+-14,8%
+
+Títulos BCRA
+
+11.180
+
+2,0%
+
+-96.190
+
+-15,5%
+
+-96.190
+
+-17,1%
+
+-33.202
+
+-7,3%
+
+Otros
+
+2.604
+
+0,5%
+
+42.382
+
+6,8%
+
+42.382
+
+7,5%
+
+78.932
+
+17,4%
+
+-497
+
+-1,7%
+
+4.046
+
+16,3%
+
+4.046
+
+13,8%
+
+Reservas Internacionales del BCRA
+
+-2.570
+
+-8,2%
+
+Intervención en el mercado cambiario
+
+-296
+
+-1,0%
+
+-335
+
+-1,3%
+
+-335
+
+-1,1%
+
+-6.759
+
+-21,5%
+
+Pago a organismos internacionales
+
+-217
+
+-0,7%
+
+-459
+
+-1,8%
+
+-459
+
+-1,6%
+
+-1.977
+
+-6,3%
+
+Otras operaciones del sector público
+
+-88
+
+-0,3%
+
+-922
+
+-3,7%
+
+-922
+
+-3,1%
+
+3.686
+
+11,7%
+
+Efectivo mínimo
+
+-259
+
+-0,9%
+
+-2.129
+
+-8,6%
+
+-2.129
+
+-7,3%
+
+-1.094
+
+-3,5%
+
+Resto (incl. valuación tipo de cambio)
+
+362
+
+1,2%
+
+7.891
+
+31,8%
+
+7.891
+
+26,9%
+
+3.575
+
+11,4%
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. Cifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de BODEN contabilizado.
+4 El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+5 Cifras provisorias sujetas a cambio de valuación
+Fuentes: Contabilidad del Banco Central de la República Argentina y Régimen Informativo SISCEN.
+
+Requerimiento e Integración de Efectivo Mínimo
+Mar-16
+
+Feb-16
+
+Ene-16
+
+(1)
+
+Moneda Nacional
+Exigencia
+Integración
+
+11,2
+11,3
+
+(2)
+
+Posición
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizado para el cálculo de la exigencia
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+más de 180 días
+
+66,1
+21,8
+6,4
+4,1
+1,6
+
+Posición (2)
+Estructura de plazo residual de los depósitos a plazo fijo
+
+Datos estimados de Exigencia, Integración y Posición.
+
+(2)
+
+Posición= Exigencia - Integración
+
+(3)
+
+Excluye depósitos a plazo fijo judiciales.
+
+1,4
+
+66,4
+21,3
+6,7
+4,1
+1,5
+
+66,8
+21,5
+6,5
+4,0
+1,2
+
+% de depósitos totales en moneda extranjera
+14,1
+53,9
+
+16,7
+60,0
+
+24,6
+77,6
+
+39,8
+
+43,3
+
+53,1
+
+%
+
+(3)
+
+(1)
+
+0,2
+%
+
+(3)
+
+Moneda Extranjera
+Exigencia
+Integración (incluye defecto de aplicación de recursos)
+
+utilizada para el cálculo de la exigencia
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+180 a 365 días
+más de 365 días
+
+0,1
+
+% de depósitos totales en pesos
+11,4
+11,4
+11,6
+12,8
+
+49,7
+27,0
+11,1
+8,7
+3,4
+0,0
+
+48,3
+21,1
+18,5
+8,7
+3,3
+0,1
+
+50,2
+20,4
+14,1
+10,8
+4,4
+0,1
+
+Fuente: BCRA
+
+Informe Monetario | Marzo de 2016 | BCRA | 15
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés Pasivas
+
+Mar-16
+
+Feb-16
+
+Ene-16
+
+Dic-15
+
+Mar-15
+
+Tasa
+
+35,44
+
+24,78
+
+25,83
+
+25,88
+
+21,13
+
+Monto operado
+
+3.910
+
+3.439
+
+3.332
+
+2.797
+
+2.856
+
+30-44 días
+
+26,04
+
+24,73
+
+25,31
+
+26,50
+
+19,87
+
+60 días o más
+
+26,21
+
+26,34
+
+27,24
+
+28,47
+
+23,56
+
+BADLAR Total (más de $1 millón, 30-35 días)
+
+27,75
+
+23,75
+
+23,94
+
+25,27
+
+17,38
+
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+29,72
+
+26,11
+
+26,31
+
+27,54
+
+20,80
+
+30-44 días
+
+0,81
+
+1,37
+
+2,01
+
+2,10
+
+1,59
+
+60 días o más
+
+1,29
+
+1,96
+
+3,03
+
+3,21
+
+2,48
+
+BADLAR Total (más de US$1 millón, 30-35 días)
+
+0,68
+
+1,11
+
+1,64
+
+1,70
+
+1,19
+
+BADLAR Bancos privados (más de US$1 millón, 30-35 días)
+
+1,10
+
+1,34
+
+2,42
+
+2,57
+
+2,12
+
+Mar-16
+
+Feb-16
+
+Ene-16
+
+Dic-15
+
+Mar-15
+
+Tasa de interés bruta a 30 días
+
+34,86
+
+27,87
+
+28,68
+
+30,90
+
+23,53
+
+Monto operado (total de plazos)
+
+643
+
+591
+
+626
+
+956
+
+510
+
+Adelantos en cuenta corriente
+
+39,62
+
+33,58
+
+34,51
+
+34,50
+
+30,08
+
+Documentos a sóla firma
+
+32,27
+
+31,71
+
+33,49
+
+30,61
+
+25,69
+
+Hipotecarios
+
+25,44
+
+24,63
+
+22,62
+
+22,86
+
+23,17
+
+Prendarios
+
+27,09
+
+30,53
+
+29,10
+
+26,00
+
+26,54
+
+Personales
+
+42,08
+
+42,05
+
+43,18
+
+39,00
+
+37,58
+
+Tarjetas de crédito
+
+s/d
+
+43,84
+
+42,12
+
+39,97
+
+39,39
+
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones
+
+38,17
+
+27,60
+
+29,25
+
+30,33
+
+23,89
+
+Tasas de Interés Internacionales
+
+Mar-16
+
+Feb-16
+
+Ene-16
+
+Dic-15
+
+Mar-15
+
+1 mes
+
+0,44
+
+0,43
+
+0,43
+
+0,36
+
+0,18
+
+6 meses
+
+0,90
+
+0,87
+
+0,86
+
+0,77
+
+0,40
+
+2 años
+
+0,87
+
+0,73
+
+0,89
+
+0,97
+
+0,64
+
+10 años
+
+1,88
+
+1,77
+
+2,07
+
+2,35
+
+2,05
+
+Call en pesos (a 15 días)
+
+Plazo Fijo
+En pesos
+
+En dólares
+
+Tasas de Interés Activas
+Cauciones en pesos
+
+Préstamos al sector privado en pesos (1)
+
+LIBOR
+
+US Treasury Bond
+
+FED Funds Rate
+
+0,50
+
+0,50
+
+0,50
+
+0,39
+
+0,25
+
+SELIC (a 1 año)
+
+14,25
+
+14,25
+
+14,25
+
+14,25
+
+12,70
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden al
+requerimiento informativo diario SISCEN 18.
+
+Informe Monetario | Marzo de 2016 | BCRA | 16
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés de Referencia
+
+Mar-16
+
+Feb-16
+
+Ene-16
+
+Dic-15
+
+Mar-15
+
+Tasas de pases BCRA
+Pasivos 1 día
+
+28,68
+
+18,24
+
+18,00
+
+20,81
+
+13,00
+
+Pasivos 7 días
+
+29,68
+
+20,21
+
+20,00
+
+22,81
+
+14,00
+
+Activos 7 días
+
+39,71
+
+27,28
+
+27,00
+
+27,00
+
+17,00
+
+1 día
+
+31,50
+
+19,77
+
+20,85
+
+22,65
+
+17,01
+
+7 días
+
+38,50
+
+20,84
+
+20,01
+
+22,78
+
+17,61
+
+Monto operado de pases rueda REPO (promedio diario)
+
+20.343
+
+28.323
+
+18.464
+
+22.708
+
+12.579
+
+Tasas de LEBAC en pesos (1)
+1 mes
+
+s/o
+
+Tasas de pases total rueda REPO
+
+37,80
+
+30,6
+
+31,2
+
+35,7
+
+2 meses
+
+35,00
+
+29,6
+
+30,5
+
+34,7
+
+s/o
+
+3 meses
+
+33,80
+
+28,75
+
+29,89
+
+32,31
+
+26,24
+
+9 meses
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+12 meses
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+29,29
+
+Tasas de LEBAC en dólares (1) (2)
+1 mes
+
+0,90
+
+1,16
+
+2,57
+
+3,22
+
+3,25
+
+3 meses
+
+0,90
+
+1,10
+
+2,72
+
+3,69
+
+3,90
+
+6 meses
+
+s/o
+
+s/o
+
+3,13
+
+3,75
+
+4,00
+
+12 meses
+
+s/o
+
+s/o
+
+3,13
+
+3,96
+
+4,20
+
+7.811
+
+5.154
+
+3893
+
+2813
+
+2350
+
+Mar-16
+
+Feb-16
+
+Ene-16
+
+Dic-15
+
+Mar-15
+
+Mayorista
+
+14,94
+
+14,84
+
+13,64
+
+11,39
+
+8,78
+
+Minorista
+
+15,01
+
+14,84
+
+13,71
+
+11,51
+
+8,78
+
+NDF 1 mes
+
+15,24
+
+14,83
+
+13,83
+
+13,48
+
+8,95
+
+ROFEX 1 mes
+
+15,20
+
+14,99
+
+13,82
+
+12,80
+
+8,95
+
+9.210
+
+8.328
+
+6.570
+
+3.856
+
+2.911
+
+Monto operado de LEBAC y NOBAC en el mercado secundario (promedio diario)
+Mercado Cambiario
+Dólar Spot
+
+Dólar Futuro
+
+Monto operado (total de plazos, millones de pesos)
+Real (Pesos x Real)
+
+4,05
+
+3,74
+
+3,37
+
+2,93
+
+2,79
+
+Euro (Pesos x Euro)
+
+16,68
+
+16,48
+
+14,84
+
+12,43
+
+9,49
+
+Mar-16
+
+Feb-16
+
+Ene-16
+
+Dic-15
+
+Mar-15
+
+Indice
+
+12.964
+
+11.866
+
+10.637
+
+12.849
+
+10.442
+
+Monto operado (millones de pesos)
+
+260
+
+285
+
+175
+
+204
+
+265
+
+Mercado de Capitales
+MERVAL
+
+Bonos del Gobierno (en paridad)
+DISCOUNT (US$ - Leg. NY)
+
+116,5
+
+118,4
+
+114,6
+
+140,5
+
+134,2
+
+BONAR X (US$)
+
+100,9
+
+101,7
+
+102,1
+
+130,5
+
+132,6
+
+DISCOUNT ($)
+
+109,0
+
+114,7
+
+117,7
+
+120,6
+
+88,3
+
+Riesgo País (puntos básicos)
+Spread BONAR X vs. US Treasury Bond
+
+533
+
+595
+
+635
+
+639
+
+752
+
+EMBI+ Latinoamérica (sin Argentina)
+
+572
+
+654
+
+639
+
+580
+
+532
+
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+(2) A partir del 22/12/2015 las Letras en dólares liquidables en la misma moneda se dividen en segmento Interno para los plazos de 1 y 3 meses, y
+segmento Externo para los plazos de 6 y 12 meses.
+
+Informe Monetario | Marzo de 2016 | BCRA | 17
+
+10. Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35 días de plazo
+BCBA: Bolsa de Comercio de Buenos Aires.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en el BCRA.
+BOVESPA: Índice accionario de la Bolsa de Valores de San Pablo (Brasil).
+CAFCI: Cámara Argentina de Fondos Comunes de Inversión.
+CDS: Credit Default Swaps.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEGs: Derechos Especiales de Giro.
+EE.UU.: Estados Unidos de América.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+EMBI: Emerging Markets Bonds Index.
+FCI: Fondo Común de Inversión.
+FF: Fideicomiso Financiero.
+GBA: Gran Buenos Aires.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IGBVL: Índice General de la Bolsa de Valores de Lima.
+IGPA: Índice General de Precios de Acciones.
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+LCIP: Línea de Crédito para la Inversión Productiva
+LIBOR: London Interbank Offered Rate.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos y los depósitos a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios en pesos y
+el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques cancelatorios y el
+total de depósitos en pesos y en moneda extranjera del sector público y privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+MULC: Mercado Único y Libre de Cambios.
+MSCI: Morgan Stanley Capital Investment.
+NDF: Non deliverable forward.
+NOBAC: Notas del Banco Central.
+OCT: Operaciones Concertadas a Término.
+ON: Obligación Negociable.
+PFPB: Programa de Financiamiento Productivo del Bicentenario.
+PIB: Producto Interno Bruto.
+PM: Programa Monetario.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+S&P: Standard and Poors.
+TIR: Tasa Interna de Retorno.
+TNA: Tasa Nominal Anual.
+VCP: Valor de deuda de Corto Plazo.
+VN: Valor Nominal.
+VRD: Valor Representativo de Deuda.
+
+Informe Monetario | Marzo de 2016 | BCRA | 18
+
+

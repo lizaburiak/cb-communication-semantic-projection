@@ -1,0 +1,2633 @@
+Informe Monetario Mensual
+
+Enero de 2017
+
+Contenidos
+1. Síntesis | Pág. 3
+2. Tasas de interés | Pág. 4
+Tasas de interés de política monetaria | Pág. 4
+Tasas de interés del mercado | Pág. 5
+3. Agregados monetarios | Pág. 6
+4. Préstamos | Pág. 8
+5. Liquidez de las entidades financieras | Pág. 9
+6. Reservas internacionales y mercado de divisas | Pág. 10
+7. Indicadores monetarios y financieros | Pág. 11
+8. Glosario | Pág. 15
+
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA
+
+El cierre estadístico de este informe fue el 6 de febrero de 2017. Todas las cifras son provisorias y
+están sujetas a revisión.
+
+1. Síntesis1
+
+•
+En enero se conoció el IPC GBA del INDEC correspondiente a diciembre 2016. En dicho mes, el nivel
+general de precios aumentó 1,2%, lo que permitió confirmar que el Banco Central cumplió con su objetivo de una
+inflación mensual de 1,5% o menos para el último trimestre de 2016. A su vez, el componente núcleo del índice
+mostró un crecimiento mensual de 1,7%. El Banco Central considera que en los próximos meses la inflación núcleo
+debe ubicarse en un nivel inferior al mencionado, y con tendencia decreciente, frente a un año en el que se esperan
+aumentos de precios regulados superiores a los del resto de los componentes del IPC.
+•
+Por otra parte, los indicadores de alta frecuencia de fuentes estatales y privadas monitoreados por el Banco
+Central mostraron señales mixtas sobre la evolución de los precios en enero, con un mejor comportamiento en la
+segunda mitad del mes que en la primera. Teniendo en cuenta toda la información disponible, el Banco Central decidió mantener su tasa de interés de política monetaria, que desde este mes es el centro del corredor de pases en pesos
+a 7 días, en 24,75%. A su vez, con el fin de consolidar un corredor en el que las tasas de interés reflejen con precisión
+la tasa de política monetaria, decidió reducir el ancho del mismo a 150 puntos básicos (24%-25,5%).
+•
+En el transcurso de enero las operaciones de pases de 7 días del Banco Central ganaron participación entre
+los instrumentos de esterilización y en la segunda quincena del mes constituyeron el principal factor de absorción
+monetaria.
+
+•
+La mayoría de las tasas de interés del mercado monetario descendieron en enero. Los valores promedio
+mensuales de las operadas en los mercados interfinancieros y de las pasivas disminuyeron en torno a 0,5 p.p. respecto
+a diciembre. Entre las tasas de interés activas, las aplicadas sobre los préstamos otorgados mediante documentos a
+sola firma y los descontados disminuyeron 1 p.p. respecto al mes previo.
+
+•
+El M3 privado aumentó tanto en términos nominales como al considerar su saldo real y ajustado por estacionalidad. Dicho incremento en términos reales implicó una aceleración en el ritmo de crecimiento interanual nominal de los agregados monetarios. Las variaciones interanuales del M3 Privado y del M3 se ubicaron en 25,6% y
+23,2%, respectivamente.
+•
+El crecimiento interanual de la Base Monetaria superó el de los agregados monetarios más amplios, aunque
+su valor no es representativo considerado de manera aislada, ya que varios factores han incidido en esta variable
+durante los últimos meses: la forma en la que las entidades financieras decidieron integrar los requisitos de encajes
+en el período de medición conjunta diciembre-febrero; el aumento de los coeficientes de encajes dispuesto a mediados
+de 2016 y; las mayores tenencias de efectivo de las entidades financieras. Al considerar el período transcurrido incluido en el cómputo trimestral de encajes y ajustando el nivel de la base monetaria por la incidencia que tuvo el
+incremento de la exigencia de encajes y del efectivo en bancos, el aumento interanual de la base monetaria del bimestre diciembre 2016-enero 2017 se ubicó en 20%. En febrero persistirán los efectos de los factores mencionados,
+por lo que para obtener el crecimiento interanual relevante de la base monetaria habrá que realizar un ajuste análogo,
+considerando los promedios trimestrales diciembre-febrero.
+
+•
+Los préstamos en pesos al sector privado presentaron un aumento de 2,9% ($26.000 millones), reduciendo
+su ritmo de crecimiento mensual, en línea con el comportamiento observado otros años durante el período estival. Su
+variación interanual se ubicó en el orden del 20%, incrementándose 2,5 p.p. respecto al mes previo. Las líneas que
+más crecieron en enero fueron las correspondientes a las financiaciones con garantía real. Los préstamos prendarios
+aumentaron 4,8% y los hipotecarios 4,2%.
+•
+En el mes se otorgaron alrededor de $600 millones de préstamos hipotecarios denominados en Unidades de
+Valor Adquisitivo (UVA), lo que representó el 37% de los préstamos hipotecarios otorgados a las familias. Así, desde
+el lanzamiento de este instrumento, en abril de 2016, y hasta enero del año en curso se desembolsaron más de $2.600
+millones de préstamos en UVA.
+
+1 Excepto que se indique lo contrario, las cifras a las que se hace referencia son promedios mensuales de datos diarios.
+
+Informe Monetario | Enero de 2017 | BCRA | 3
+
+2. Tasas de interés2
+
+Gráfico 2.1
+5
+
+Tasas de interés de política monetaria
+
+Inflación Mensual - Nivel General del IPC GBA
+
+%
+
+4
+3
+2
+
+Promedio 2° Semestre 2016: 1,4
+
+1
+
+Promedio Ago-Oct: 1,2
+
+0
+
+May-16
+
+Jun-16
+
+Jul-16
+
+Ago-16
+
+Sept-16
+
+Oct-16
+
+1,6
+
+Nov-16
+
+1,2
+
+Dic-16
+
+Fuente: INDEC.
+
+Gráfico 2.2
+TNA, %
+36
+
+Tasas de Interés en Pesos - 7 días
+Adelantos Empresas más de $10 M, h. 7 d. en Pesos
+Call
+Pase Pasivo
+Pase Activo
+Tasa de interés de política monetaria
+
+34
+32
+30
+
+26
+24
+22
+20
+Sept-16
+Fuente: BCRA
+
+Oct-16
+
+Nov-16
+
+Gráfico 2.3
+
+Dic-16
+
+Ene-17
+
+Base Monetaria
+
+miles de
+millones $
+
+Feb-17
+
+miles de
+millones $
+
+60
+
+882
+
+40
+20
+
+842
+
+0
+-20
+
+802
+
+-40
+2-Ene-17
+
+LEBAC
+
+5-Ene-17
+
+Pases 7 días
+
+Compra de Divisas al Tes. Nac.
+Variación diaria de la BM
+
+Fuente: BCRA
+
+2
+
+Asimismo, la inflación núcleo medida según el IPC GBA
+fue 1,7% en diciembre, igual a su promedio mensual del
+segundo semestre. El Banco Central considera que en los
+próximos meses la inflación núcleo debe ubicarse en un
+nivel inferior al mencionado, y con tendencia decreciente,
+de cara a un año en el que se esperan aumentos de precios
+regulados superiores a los del resto de los componentes
+del IPC.
+Por otra parte, los indicadores de alta frecuencia de fuentes estatales y privadas monitoreados por el Banco Central mostraron señales mixtas sobre la evolución de los
+precios en enero, con un mejor comportamiento en la segunda mitad del mes que en la primera.
+
+28
+
+-60
+
+En enero se conoció el dato de inflación de diciembre
+2016 del IPC GBA publicado por el INDEC. El nivel general de precios aumentó 1,2%. Esta cifra implica que el
+segundo semestre de 2016 finalizó con una inflación promedio mensual de 1,4% (ver Gráfico 2.1). A su vez, confirmó que el Banco Central cumplió con el objetivo que
+se había propuesto para el último trimestre del año: una
+inflación mensual de 1,5% o menor. En dicho trimestre,
+la variación mensual del nivel general de precios se ubicó
+en 1,3%3.
+
+10-Ene-17
+
+13-Ene-17
+
+18-Ene-17
+
+Pases 1 día
+
+23-Ene-17
+
+26-Ene-17
+
+762
+31-Ene-17
+
+En este escenario, el Banco Central decidió mantener su
+tasa de política monetaria, el centro del corredor de pases
+a 7 días, en 24,75%. A su vez, con el fin de consolidar un
+corredor en el que las tasas de interés reflejen con precisión la tasa de política monetaria, decidió reducir el ancho
+del mismo a 150 puntos básicos (24%-25,5%; ver Gráfico
+2.2).
+Desde la adopción de la tasa de interés del centro de corredor de pases de 7 días como tasa de política monetaria,
+a partir de 2017, este segmento de operaciones ganó participación entre los instrumentos de esterilización y constituyó el principal factor de absorción monetaria en la segunda quincena de enero (ver Gráfico 2.3).
+
+Transferencias al Tesoro
+
+Otras Oper. del Sec. Público
+
+Var. Acum. de la BM en eje izq. y saldo de BM en eje der.
+
+Las tasas de interés a que se hace referencia en esta sección están expresadas como tasas nominales anuales (TNA).
+
+3 El BCRA había anunciado en la presentación del Informe de Política Monetaria del 18 de octubre de 2016 que a los fines de
+
+evaluar su objetivo inflacionario del último trimestre -establecido antes de la decisión judicial que llevó a los cambios tarifariosiba a computar para octubre un promedio de inflación agosto-octubre, que incluye tanto la baja como la suba de los precios del gas.
+Se trata de una corrección con sesgos que se contrapesan: el alza de tarifas fue inferior a la reducción; pero al incluir agosto y
+septiembre se computan meses anteriores a los originalmente previstos y por lo tanto de inflación tendencialmente más elevada
+dado el sendero de desinflación en curso.
+
+Informe Monetario | Enero de 2017 | BCRA | 4
+
+Gráfico 2.4
+TNA, %
+
+El Banco Central también continuó realizando operaciones de pases de 1 día, con un corredor de tasas que al término de enero se ubicó en 22,75%-26,75%. A su vez, en
+las licitaciones de LEBAC, las tasas de interés de corte
+finalizaron el mes bajo análisis con una disminución de
+alrededor de 1,5 p.p. respecto a fines de diciembre. La
+tasa de interés de corte de la LEBAC de menor plazo (42
+días) licitada en la última semana de enero se ubicó en
+23,2%.
+
+Corredor de Pases del BCRA y Tasa Interbancaria
+
+45
+40
+
+Cambio a centro
+de corredor de
+pases a 7 días
+
+35
+30
+25
+
+Corredor de pases del BCRA a 1 día
+
+20
+
+Corredor de pases del BCRA a 7 días
+Repo entre terceros a 1 día
+
+15
+
+LEBAC mercado primario 35 días
+
+Centro corredor de pases a 7 días
+
+10
+Ene-16
+
+Fuente: BCRA
+
+Mar-16
+
+May-16
+
+Jul-16
+
+Sept-16
+
+Nov-16
+
+Ene-17
+
+El Banco Central seguirá manteniendo un claro sesgo antiinflacionario para asegurar que el proceso de desinflación
+continúe hacia su objetivo de una inflación entre 12% y
+17% durante 2017.
+
+Tasas de interés del mercado
+
+La mayoría de las tasas de interés del mercado monetario
+descendieron en enero.
+Las de menor plazo continuaron manteniéndose dentro
+del corredor de tasas de interés establecido por el BCRA
+en el mercado de pases; manteniéndose relativamente estables durante enero, en valores ligeramente inferiores a
+los de diciembre. En los mercados interfinancieros, la tasa
+de interés de las operaciones de call a 1 día hábil promedió 24% en enero, nivel 0,6 p.p. inferior al valor registrado el mes anterior. La tasa de interés promedio de las
+operaciones a 1 día hábil entre entidades financieras en el
+mercado garantizado (rueda REPO) se ubicó en 23,5%,
+exhibiendo una caída de 0,6 p.p. (ver Gráfico 2.4). El
+monto promedio diario negociado en ambos mercados
+aumentó $700 millones, totalizando alrededor de $13.500
+millones.
+
+Gráfico 2.5
+
+Gráfico 2.6
+p.p.
+
+TNA
+%
+
+50
+45
+
+0,8
+
+Variación Promedio Mensual
+0,6
+
+0,0
+
+-0,8
+-1,6
+-2,4
+
+En lo que respecta a las tasas de interés asociadas al financiamiento de la actividad comercial, la aplicada sobre
+los préstamos otorgados mediante documentos a sola
+firma promedió 22,5%, mostrando una caída de 1 p.p. respecto al mes previo. Por su parte, la tasa de interés de los
+documentos descontados se ubicó en 18,8% promedio
+mensual, exhibiendo un descenso de 1 p.p. (ver Gráfico
+2.5).
+
+Personales y Prendarios
+(datos diarios)
+
+Personales
+
+Prendarios
+
+Las tasas de interés activas destinadas principalmente al
+financiamiento de las familias mostraron una trayectoria
+heterogénea en enero. La tasa de interés de los préstamos
+personales promedió 39,8%, mostrando un incremento de
+0,6 p.p. respecto al mes previo. Por otra parte, la tasa de
+interés correspondiente a los créditos prendarios se ubicó
+en 18,8% promedio mensual, mostrando una caída de 1,9
+p.p. respecto a diciembre (ver Gráfico 2.6).
+
+-1,9
+
+40
+35
+30
+25
+20
+15
+Mar-16 Abr-16 May-16
+
+Jun-16
+
+Jul-16
+
+Ago-16 Sept-16 Oct-16
+
+Nov-16 Dic-16
+
+Ene-17
+
+Feb-17
+
+Informe Monetario | Enero de 2017 | BCRA | 5
+
+Gráfico 3.1
+
+miles de
+millones de $
+
+Por su parte, las tasas de interés pasivas mostraron una
+ligera disminución, en un contexto de holgadas condicio1.900
+nes de liquidez de las entidades financieras. La BADLAR
+–tasa de interés por depósitos a plazo fijo de $1 millón y
+1.800
+más, de 30 a 35 días de plazo– de bancos privados, pro1.700
+medió 19,8%, acumulando una caída de 0,3 p.p. respecto
+1.600
+al mes previo. De manera similar, la tasa de interés pa1.500
+gada por las entidades privadas por los depósitos a plazo
+1.400
+fijo de hasta $100 mil y hasta 35 días de plazo acumuló
+un descenso mensual de 0,5 p.p. y pasó a promediar
+1.300
+17,2% en enero.
+
+Agregados Monetarios
+
+miles de
+millones de $
+
+(saldos desestacionalizados en términos reales - a precios de Ene-17)
+
+1.200
+1.100
+1.000
+
+900
+
+Circulante en poder del público
+M2 Privado
+
+800
+
+M3 Privado (eje der.)
+
+700
+600
+500
+
+1.200
+
+400
+Ene-15
+
+Abr-15
+
+Jul-15
+
+Oct-15
+
+Ene-16
+
+Abr-16
+
+Jul-16
+
+1.100
+Ene-17
+
+Oct-16
+
+Fuente: elaboración propia. Deflactados con IPC Nacional del BCRA (expectativas del REM para datos no observados).
+
+Gráfico 3.2
+
+45
+
+Los agregados monetarios mantuvieron la tendencia de
+crecimiento real iniciada a mediados de 2016, como resulta esperable en un proceso de desinflación (ver Gráfico
+3.1). Considerando los valores en términos reales4 y
+desestacionalizados, en enero, el agregado monetario amplio del sector privado (M3 privado5) habría aumentado
+1,3% respecto al mes previo, con un crecimiento de todos
+sus componentes.
+
+Agregados Monetarios
+
+%
+
+(variación interanual)
+
+40
+35
+30
+25
+
+Base Monetaria
+M2 Privado
+
+20
+
+M3 Privado
+M3
+
+15
+Ene-12
+
+Jul-12
+
+Ene-13
+
+Jul-13
+
+Ene-14
+
+Jul-14
+
+Ene-15
+
+Jul-15
+
+Ene-16
+
+Jul-16
+
+Ene-17
+
+Nota: el M3 incluye el circulante en poder del público y el total de depósitos en pesos.
+Fuente: BCRA
+
+Gráfico 3.3
+
+miles de
+Saldo y Variación Interanual de la Base Monetaria
+millones de $
+1.000
+Mayor efectivo en bancos
+Aumento de encajes junio y julio 2016
+900
+Resto del saldo de Base Monetaria
+Prom. Bimestral sin aumento de encajes ni mayor efectivo en bancos
+35% i.a.
+27% i.a.
+800
+20% i.a.
+700
+600
+500
+400
+300
+200
+100
+0
+
+Dic-15
+
+Fuente: BCRA
+
+Ene-16
+
+Feb-16
+
+Dic-16
+
+3. Agregados monetarios1
+
+Dicho incremento en términos reales implicó una aceleración en el ritmo de crecimiento interanual nominal de
+los agregados monetarios. Las variaciones interanuales
+de los agregados monetarios amplios, M36 y M3 Privado,
+se ubicaron en enero en 23,2% y 25,6%, respectivamente
+y la de los medios de pago privados (M2 Privado) alcanzó
+a 31,2% (ver Gráfico 3.2).
+Si bien en enero la tasa de crecimiento interanual de la
+Base Monetaria (35,3%) superó la registrada por los agregados monetarios más amplios, su valor no es significativo considerado de manera aislada, ya que varios factores han afectado su evolución en los últimos meses. En
+primer lugar, debe considerarse que entre diciembre y febrero rige un período de integración trimestral de encajes.
+Entre fines de 2015 y comienzos de 2016 las entidades
+financieras habían optado por integrar un elevado excedente de encajes en diciembre y reducirlo gradualmente
+en los dos meses posteriores (ver Liquidez Bancaria). En
+cambio, en los dos meses transcurridos del período tri-
+
+Ene-17
+
+Se deflactan con el nivel general del indicador nacional (IPC-NP). El BCRA calcula el IPC-NP a partir de los índices de precios
+al consumidor de la Ciudad de Buenos Aires, San Luis y Córdoba ponderados de acuerdo a la Encuesta Nacional de Gasto de los
+Hogares correspondiente al período 2004-2005 (ENGHo 2004/05). Tomando como referencia la distribución del gasto de consumo
+por región de dicha encuesta, para la construcción del IPC-NP el IPCBA pondera 44% (utilizándose como representativo de la
+evolución de los precios del GBA), y el 56% restante se asigna al interior del país. En base a la participación de la Región Pampeana,
+el IPC de Córdoba pondera 34%, y el resto del interior del país queda representado por la evolución del IPC de San Luis (22% del
+IPC-NP). Para el último mes se consideró la mediana de las expectativas del REM.
+5
+Incluye el circulante en poder del público, los cheques cancelatorios en pesos y el total de depósitos en pesos del sector privado.
+6
+Incluye el circulante en poder del público, los cheques cancelatorios en pesos y los depósitos de los sectores privado y público no
+financiero en pesos.
+4
+
+Informe Monetario | Enero de 2017 | BCRA | 6
+
+Gráfico 3.4
+miles de
+millones de $
+
+Factores de Explicación de la Base Monetaria
+(Enero 2017, en promedio)
+
+50
+40
+30
+20
+10
+
+0
+-10
+-20
+-30
+
+S. Privado y
+Otros
+
+Tesoro
+Nacional
+
+Adelantos y
+Utilidades
+
+Compras de Divisas
+
+Fuente: BCRA
+
+Gráfico 3.5
+miles de
+millones de $
+
+LEBAC
+
+Pases
+
+Circulante
+en Público
+
+(evolución del saldo diario)
+
+Más de $1 millón
+
+Menos de $1 millón
+
+270
+250
+230
+210
+190
+Dic-15
+
+Fuente: BCRA
+
+Feb-16
+
+Abr-16
+
+Jun-16
+
+Ago-16
+
+Oct-16
+
+Reservas
+Bancarias
+
+Puntualmente en enero, la base monetaria, presentó un
+crecimiento nominal mensual de 3,5%, el cual fue abastecido mediante la reducción en el saldo de LEBAC y por
+la expansión generada por las operaciones de compra de
+divisas. Ambos efectos fueron parcialmente compensados por la contracción asociada al incremento de los pases
+pasivos para el Banco Central. Entre sus componentes, el
+circulante en poder del público concentró la mayor parte
+del aumento (ver Gráfico 3.4).
+
+Depósitos a Plazo Fijo en Pesos del Sector Privado
+
+310
+290
+
+Resto
+
+Otras Operaciones con el
+Tesoro Nacional
+
+mestral en curso la integración de encajes fue más uniforme, lo que implicó una desaceleración del crecimiento
+de la base monetaria en diciembre y una aceleración en
+enero. En segundo lugar, es necesario recordar que a mediados de 2016 se dispusieron aumentos de los coeficientes de encajes que equivalieron al 4% de los depósitos en
+pesos. Así, al computarse la variación interanual de la
+base monetaria, se está comparando contra un saldo que
+doce meses atrás incluía una menor demanda de base monetaria por un cambio normativo. Por último, debe señalarse que en los últimos meses las entidades financieras
+mantuvieron una mayor proporción de su liquidez en
+efectivo. Aunque todavía no finalizó el período trimestral
+de encajes, de manera preliminar, puede compararse el
+promedio del bimestre diciembre 2016 – enero 2017 con
+el mismo período de 2015-2016 para atenuar el efecto de
+la integración trimestral de Efectivo Mínimo en pesos. A
+su vez, si al promedio del bimestre actual se le extrae el
+impacto del aumento de los coeficientes de encajes y el
+asociado a la mayor tenencia de efectivo en bancos, se
+llega a que el crecimiento interanual de la base monetaria
+en el bimestre diciembre 2016-enero 2017 se ubicó en
+20% (ver Gráfico 3.3). En febrero persistirán los efectos
+de los factores mencionados, por lo que para obtener el
+crecimiento interanual relevante de la base monetaria habrá que realizar un ajuste análogo, considerando los promedios trimestrales.
+
+Dic-16
+
+Disipados los efectos estacionales de fin de año y el impulso que provino del Régimen de Sinceramiento Fiscal
+(Ley 27.260), los depósitos a la vista del sector privado
+moderaron su incremento mensual (aumentaron 0,9%). A
+su vez, las colocaciones a plazo fijo del sector privado
+volvieron a mostrar un aumento (3,8%), con avances en
+el segmento de menos de $1 millón y, fundamentalmente,
+en el de mayor monto (ver Gráfico 3.5). En términos interanuales, los depósitos a plazo fijo en pesos registraron
+un aumento de 14,8%, 4,6 p.p. por debajo del mes previo.
+El total de depósitos del sector privado en pesos presentó
+un crecimiento de 1,7% en enero, mientras que las colocaciones en pesos del sector público subieron 6,5%. Así,
+el total de depósitos en pesos (incluyendo los del sector
+público como los del sector privado) aumentó 2,8% en el
+mes, con una variación interanual que rondó el 22%.
+
+Informe Monetario | Enero de 2017 | BCRA | 7
+
+Gráfico 4.1
+6
+
+Préstamos en Pesos al Sector Privado
+
+%
+
+%
+
+Variación mensual
+
+5
+
+60
+50
+
+Var. i.a. (eje derecho)
+
+4
+
+40
+
+3
+
+30
+
+2
+
+20
+
+1
+
+10
+
+0
+
+0
+
+-1
+Ene-12
+
+BCRA: BCRA
+
+Ene-13
+
+Ene-14
+
+Ene-15
+
+-10
+Ene-17
+
+Ene-16
+
+Gráfico 4.2
+
+Préstamos en Pesos al Sector Privado
+
+%
+
+(en términos reales)
+
+5
+
+30
+
+Var. mensual
+
+4
+
+Var. i.a. (eje derecho)
+
+3
+
+15
+
+2
+1
+0
+
+0
+
+-1
+-2
+
+-15
+
+-3
+-4
+
+-5
+Ene-12
+
+Ene-13
+
+Ene-14
+
+Ene-15
+
+Ene-16
+
+Fuente: elaboración propia. Deflactados con IPC Nacional del BCRA (expectativas del REM para datos no
+observados).
+
+Gráfico 4.3
+miles de
+millones $
+
+205
+200
+
+-30
+Ene-17
+
+Documentos en Pesos al Sector Privado
+31-Dic-16
+201
+
+Saldo diario
+Promedio mensual
+
+195
+
+-2,7%
+
+31-Ene-17
+196
+
++3,9%
+
+190
+185
+180
+175
+170
+1-Jul-16
+
+Fuente: BCRA
+
+5-Ago-16
+
+9-Sept-16
+
+14-Oct-16
+
+18-Nov-16
+
+23-Dic-16
+
+27-Ene-17
+
+Por su parte, el saldo de los depósitos en moneda extranjera alcanzó a fines de enero los US$31.200 millones, con
+un aumento impulsado principalmente por el ingreso de
+fondos provenientes de colocaciones de deuda del gobierno nacional. Al término de enero el stock de depósitos
+en dólares del sector privado se ubicó en US$22.500 millones, nivel similar al que registraba a fines de 2016.
+Finalmente, el agregado monetario más amplio, M3*7,
+aumentó 3,5%, presentando una variación interanual de
+33,8%.
+
+4. Préstamos 1 8
+
+En enero, los préstamos en pesos al sector privado presentaron un aumento de 2,9% ($26.000 millones), reduciendo su ritmo de crecimiento mensual, en línea con el
+comportamiento observado otros años durante el período
+estival. No obstante, favorecidos por una baja base de
+comparación, la variación interanual se ubicó en el orden
+del 20%, incrementándose 2,5 p.p. respecto al mes previo
+(ver Gráficos 4.1). Por otra parte, en términos reales, los
+préstamos en pesos crecieron en enero por tercer consecutivo (ver Gráficos 4.2).
+En cuanto a los préstamos con destino esencialmente comercial, los adelantos registraron una disminución de
+1,9% ($2.070 millones), pasado el período de mayor demanda de liquidez por parte de las empresas. Asimismo,
+continuaron disminuyendo su tasa de crecimiento interanual, que pasó de alrededor de 14% en diciembre de
+2016 a 9% en enero de este año. Por su parte, las financiaciones instrumentadas mediante documentos crecieron
+3,9% ($7.400 millones), como consecuencia del “arrastre
+estadístico” positivo que dejó diciembre. En efecto, la variación del saldo a fines de mes arroja una caída de 2,7%
+(ver Gráfico 4.3). Esto se explica, esencialmente, por el
+comportamiento estacional de los documentos descontados, que hacia el final del año muestran un fuerte aumento, y luego disminuyen a lo largo de enero.
+Dentro de las líneas destinadas principalmente a financiar
+el consumo de los hogares, los préstamos personales exhibieron un aumento de 3,7% ($8.000 millones), similar
+al del mes previo y marcadamente superior al observado
+en enero del año pasado. Así, la variación interanual se
+incrementó 3,7 p.p. respecto a diciembre, ubicándose en
+torno a 39%. Por su parte, las financiaciones con tarjetas
+
+7 Incluye el M3 y los depósitos de los sectores público y privado no financieros en moneda extranjera.
+
+8 Las variaciones mensuales de préstamos se encuentran ajustadas por los movimientos contables, fundamentalmente ocasionados
+
+por traspasos de créditos en cartera de las entidades a fideicomisos financieros. En el presente informe se entiende por “montos
+otorgados” o “nuevos préstamos” a los préstamos (nuevos y renovaciones) concertados en un período. En cambio, la variación del
+saldo se compone de los préstamos concertados, menos las amortizaciones y cancelaciones del período.
+
+Informe Monetario | Enero de 2017 | BCRA | 8
+
+Gráfico 4.4
+
+Préstamos Hipotecarios con UVA
+
+(montos y participación en préstamos otorgados a pers. físicas)
+
+millones $
+
+900
+
+Monto
+
+800
+
+34,9
+
+UVAS / Pers. Físicas (%; eje der.)
+
+700
+
+34,6
+
+%
+
+36,9
+
+30,9
+
+25
+
+500
+
+20
+
+400
+
+1…
+
+300
+200
+100
+0
+
+35
+30
+
+26,2
+
+600
+
+40
+
+15
+10
+
+6,3
+0,3
+
+May-16
+
+Fuente: BCRA
+
+5
+
+2,6
+
+Jun-16
+
+Gráfico 5.1
+
+Jul-16
+
+Ago-16
+
+Sept-16
+
+Oct-16
+
+Nov-16
+
+Dic-16
+
+Ene-17
+
+0
+
+de crédito desaceleraron su ritmo de expansión, exhibiendo en el mes un aumento de 3,3% ($7.450 millones)
+y un crecimiento interanual de 26,8%.
+Los préstamos con garantía real continuaron mostrando
+un buen desempeño. Los prendarios mantuvieron su tasa
+de crecimiento mensual, registrando un aumento de 4,8%
+($2.580 millones), uno de los más elevados desde comienzos de 2012. Así, la variación interanual alcanzó a
+35,7%, 5,8 p.p. más que la observada el mes anterior.
+Por su parte, los préstamos con garantía hipotecaria presentaron en enero un crecimiento de 4,2% ($2.570 millones) y en los últimos doce meses acumularon un aumento
+cercano a 12%. En particular, en lo que respecta a los
+préstamos hipotecarios denominados en Unidades de Valor Adquisitivo (UVA), se otorgaron en el mes alrededor
+de $600 millones, lo que representó el 37% de los préstamos hipotecarios otorgados a las familias (ver Gráfico
+4.4). Así, desde el lanzamiento de este instrumento, en
+abril de 2016, y hasta enero del año en curso se desembolsaron más de $2.600 millones9.
+Por último, los préstamos en moneda extranjera al sector
+privado crecieron en el mes 0,8%(US$70 millones). De
+esta manera, continuaron mostrando una moderación.
+
+5. Liquidez
+de las entidades financieras1
+
+Gráfico 5.2
+
+Durante enero, la liquidez de las entidades financieras en
+el segmento en moneda local (medida como la suma del
+efectivo en bancos, la cuenta corriente de las entidades en
+el Banco Central, los pases netos con tal entidad y la tenencia de LEBAC, como porcentaje de los depósitos en
+pesos) se mantuvo relativamente estable, ubicándose en
+43,9% (ver Gráfico 5.1). Sin embargo, se destacan algunos cambios en su composición, en el marco de la adopción del centro de corredor de pases como la tasa de política monetaria y del período trimestral admitido para el
+cómputo de los requisitos de Efectivo Mínimo entre diciembre y febrero.
+Por un lado, las entidades financieras disminuyeron su
+posición en LEBAC, destinando esos fondos a un mayor
+saldo de pases netos con el BCRA. Asimismo, tras haber
+acumulado un excedente en la integración del efectivo
+mínimo en diciembre, el saldo de cuenta corriente de las
+entidades en el BCRA registró una caída, llevando a que
+las entidades financieras finalicen enero con un excedente
+acumulado estimado equivalente a 0,2% del total de depósitos en pesos (ver Gráfico 5.2). A su vez, aumentó la
+
+A la fecha de publicación de este informe (con datos al 6 de febrero), se habían otorgado préstamos en UVAs por un total de
+$2.780 millones aproximadamente.
+9
+
+Informe Monetario | Enero de 2017 | BCRA | 9
+
+proporción de efectivo mantenida por las entidades financieras.
+Por su parte, la proporción de liquidez en moneda extranjera (suma del efectivo en bancos, la cuenta corriente de las
+entidades en el Banco Central, los pases netos con tal entidad y la tenencia de LEBAC en moneda extranjera, como
+porcentaje de los depósitos en dólares) se mantuvo relativamente estable, al ubicarse en 75,2% (-0,7 p.p. por debajo
+del mes pasado).
+
+Gráfico 6.1
+miles de
+millones de U$S
+
+60
+
+6. Reservas
+internacionales y mercado
+de divisas10
+
+Reservas Internacionales del BCRA
+
+50
+40
+30
+20
+10
+0
+Ene-05 Ene-06 Ene-07 Ene-08 Ene-09 Ene-10 Ene-11 Ene-12 Ene-13 Ene-14 Ene-15 Ene-16 Ene-17
+
+Fuente: BCRA
+
+10
+
+Las reservas internacionales finalizaron enero con un
+saldo de US$46.847 millones, lo que implicó un aumento
+de US$8.100 millones respecto al mes anterior. La colocación de deuda pública en los mercados internacionales
+por casi US$7.000 millones explicó la mayor parte del
+incremento mensual. Así, las reservas internacionales retornaron a un nivel similar al de mediados de 2012 (ver
+Gráfico 6.1).
+
+El tipo de cambio de referencia del peso / dólar estadounidense finalizó enero en 15,91, presentando un aumento
+de 0,4% respecto al cierre del mes previo. Como en los
+meses previos, el Banco Central permitió que el mercado
+estableciera libremente la paridad de las operaciones de
+compraventa de moneda extranjera, realizando sólo operaciones puntuales, esencialmente con el Tesoro Nacional. Este régimen cambiario brinda flexibilidad a la economía nacional para afrontar eventos externos.
+
+En esta sección las cifras corresponden a los vales a fin de cada mes.
+
+Informe Monetario | Enero de 2017 | BCRA | 10
+
+7. Indicadores Monetarios y Financieros
+Cifras en millones, expresadas en la moneda de origen.
+
+Principales variables monetarias y del sistema financiero
+Base monetaria
+
+Circulación monetaria
+
+Billetes y Monedas en poder del público
+
+Billetes y Monedas en entidades financieras
+Cheques Cancelatorios
+
+Cuenta corriente en el BCRA
+Stock de Pases
+Pasivos
+
+Activos
+
+Promedios mensuales
+
+Ene-16
+
+815.486
+
+787.895
+
+602.926
+
+3,5%
+
+35,3%
+
+520.125
+
+494.943
+
+414.695
+
+5,1%
+
+25,4%
+
+599.160
+79.034
+0,8
+
+562.994
+68.050
+0,4
+
+466.131
+51.436
+
+58,1%
+
+43,4%
+
+243,9%
+
+-3,9%
+
+49,5%
+
+136.795
+
+75.674
+
+52.777
+
+22.003
+
+669.257
+
+0
+
+430.469
+
+322.853
+
+313.726
+
+En pesos
+
+643.368
+
+669.036
+
+382.731
+
+NOBAC
+
+0
+
+0
+
+0
+
+LEBAC (no incluye cartera para pases)
+En dólares
+
+0
+
+14
+
+53,7%
+
+-3,8%
+
+224.901
+
+643.368
+
+16,1%
+
+28,5%
+
+119,4%
+
+291.270
+
+En bancos
+
+6,4%
+
+meses
+
+0,0
+
+216.326
+
+340
+
+Mensual
+
+Ultimos 12
+
+Dic-16
+
+314
+
+Stock de Títulos del BCRA (en valor nominal)
+
+Variaciones porcentuales
+
+Ene-17
+
+-9,8%
+
+-3,8%
+
+-
+
+-7,2%
+
+68,1%
+
+3.482
+
+-100,0%
+
+-100,0%
+
+-
+
+-
+
+Reservas internacionales del BCRA (5)
+
+41.156
+
+37.853
+
+25.968
+
+8,7%
+
+58,5%
+
+Depósitos del sector privado y del sector público en pesos (1)
+
+1.440.133
+
+1.397.646
+
+1.176.805
+
+3,0%
+
+22,4%
+
+325.569
+
+327.381
+
+236.019
+
+-0,6%
+
+37,9%
+
+465
+
+397
+
+14
+
+17,0%
+
+3128,7%
+
+Cuenta corriente (2)
+Caja de ahorro
+
+Plazo fijo no ajustable por CER
+Plazo fijo ajustable por CER
+
+431.255
+
+627.342
+
+403.006
+
+604.256
+
+365.622
+
+532.725
+
+7,0%
+
+3,8%
+
+18,0%
+
+17,8%
+
+55.502
+
+62.606
+
+42.425
+
+-11,3%
+
+1.118.916
+
+1.098.395
+
+890.211
+
+1,9%
+
+25,7%
+
+Depósitos del sector privado y del sector público en dólares (1)
+
+25.074
+
+24.339
+
+12.542
+
+3,0%
+
+99,9%
+
+Préstamos al sector privado y al sector público en pesos (1)
+
+954.793
+
+932.116
+
+825.203
+
+2,4%
+
+15,7%
+
+913.686
+
+886.553
+
+761.130
+
+3,1%
+
+20,0%
+
+197.265
+
+189.856
+
+185.120
+
+Otros depósitos
+
+(3)
+
+Depósitos del sector privado
+Depósitos del sector público
+
+Préstamos al sector privado
+Adelantos
+
+Documentos
+Hipotecarios
+Prendarios
+
+321.217
+
+105.234
+61.832
+
+54.519
+
+299.251
+
+107.306
+59.264
+
+51.936
+
+286.595
+
+7,3%
+
+-1,9%
+
+55.156
+
+4,3%
+
+12,1%
+39,1%
+
+40.175
+
+3,9%
+
+5,0%
+
+225.574
+
+217.664
+
+162.149
+
+3,6%
+
+Otros
+
+38.066
+
+36.778
+
+39.667
+
+3,5%
+
+Préstamos al sector público
+Préstamos al sector privado y al sector público en dólares (1)
+Agregados monetarios totales (1)
+
+M1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos)
+
+M2 (M1 + caja de ahorro en pesos)
+
+M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+
+en pesos)
+
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+Agregados monetarios privados
+M1 ((Billetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte. priv. en
+
+pesos)
+
+231.197
+41.107
+
+223.748
+45.564
+
+182.282
+
+3,3%
+
+9,0%
+6,6%
+
+35,7%
+
+26,8%
+-4,0%
+
+64.074
+
+-9,8%
+
+-35,8%
+
+9.262
+
+9.226
+
+3.113
+
+0,4%
+
+197,5%
+
+951.381
+
+897.950
+
+780.317
+
+6,0%
+
+21,9%
+
+1.276.950
+
+1.225.331
+
+1.016.335
+
+4,2%
+
+1.960.259
+
+1.892.590
+
+1.591.501
+
+3,6%
+
+2.361.166
+776.474
+
+2.280.769
+744.714
+
+M2 (M1 + caja de ahorro privada en pesos)
+M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+
+1.085.359
+
+1.055.158
+
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+2.001.039
+
+1.936.355
+
+priv. en pesos)
+
+12,1%
+
+96.582
+
+Personales
+
+Tarjetas de crédito
+
+30,8%
+
+1.639.042
+
+1.593.339
+
+1.767.771
+611.239
+
+3,5%
+
+4,3%
+
+25,6%
+
+23,2%
+
+33,6%
+
+27,0%
+
+827.093
+
+2,9%
+
+31,2%
+
+1.459.688
+
+3,3%
+
+37,1%
+
+1.304.906
+
+2,9%
+
+25,6%
+
+Informe Monetario | Enero de 2017 | BCRA | 11
+
+Factores de variación
+Base monetaria
+
+Compra de divisas al sector privado y otros
+Compra de divisas al Tesoro Nacional
+
+Adelantos Transitorios y Transferencia de Utilidades
+Otras operaciones de sector público
+
+Nominal
+27.591
+
+Otras operaciones del sector público
+Efectivo mínimo
+
+Resto (incl. valuación tipo de cambio)
+
+120.356
+
+1,6%
+
+83.522
+
+12,0%
+
+-1.287
+
+-0,2%
+
+674
+
+2,0%
+
+0,1%
+
+19.836
+
+3.302
+
+8,7%
+
+20
+
+0,1%
+
+1,1%
+
+0,7%
+
+Acumulado 2017
+
+Nominal
+27.591
+6.873
+
+6.946
+
+-1.167
+
+2.108
+
+0,3%
+
+4.726
+
+13,0%
+
+-187
+
+-0,5%
+
+3.797
+
+10,4%
+
+2,0%
+
+3.424
+
+459
+
+1,2%
+
+-3.026
+
+2,0%
+9,4%
+
+-8,3%
+
+Contribución
+
+-1.290
+
+15.556
+
+718
+
+4,3%
+
+(4)
+
+2,9%
+
+747
+
+1.642
+
+17,3%
+
+4.810
+
+-0,1%
+
+434
+
+Contribución
+
+11.367
+
+0,9%
+
+-0,2%
+
+-1.167
+
+Pago a organismos internacionales
+
+Intervención en el mercado cambiario
+
+Nominal
+
+(4)
+
+0,9%
+
+6.946
+
+Reservas Internacionales del BCRA
+
+Trimestral
+
+3,5%
+
+6.873
+
+15.556
+
+Otros
+
+Contribución
+
+-1.290
+
+Esterilización (Pases y Títulos)
+
+Variaciones promedio
+
+Mensual
+
+3,5%
+0,9%
+
+0,9%
+
+-0,2%
+
+-0,1%
+
+(4)
+
+Ultimos 12 meses
+
+Nominal
+212.560
+47.712
+
+161.824
+
+158.707
+-10.797
+
+Contribución
+7,9%
+
+26,8%
+
+26,3%
+-1,8%
+
+2,0%
+
+-157.167
+
+-26,1%
+
+3.302
+
+8,7%
+
+15.188
+
+58,5%
+
+20
+
+0,1%
+
+-1.839
+
+674
+
+434
+
+0,1%
+1,1%
+
+12.281
+3.444
+
+2,0%
+
+13,3%
+-7,1%
+
+747
+
+2,0%
+
+11.935
+
+46,0%
+
+459
+
+1,2%
+
+-4.772
+
+-18,4%
+
+1.642
+
+4,3%
+
+6.419
+
+(4)
+
+35,3%
+
+24,7%
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. Cifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de BODEN contabilizado.
+
+4 El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+5 Cifras provisorias sujetas a cambio de valuación
+
+Fuentes: Contabilidad del Banco Central de la República Argentina y Régimen Informativo SISCEN.
+
+Requerimiento e Integración de Efectivo Mínimo
+ene-17
+
+(1)
+
+Posición (2)
+Estructura de plazo residual de los depósitos a plazo fijo
+
+Moneda Extranjera
+Exigencia
+Integración (incluye defecto de aplicación de recursos)
+
+Posición (2)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizada para el cálculo de la exigencia (3)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+180 a 365 días
+más de 365 días
+
+(1)
+(2)
+(3)
+
+nov-16
+
+% de depósitos totales en pesos
+
+Moneda Nacional
+Exigencia
+Integración
+
+utilizado para el cálculo de la exigencia (3)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+más de 180 días
+
+dic-16
+
+%
+
+15,0
+15,2
+0,2
+
+68,9
+20,0
+5,7
+3,9
+1,6
+
+68,6
+21,3
+5,1
+3,1
+1,9
+
+67,4
+21,6
+6,1
+3,0
+1,9
+
+40,1
+
+35,9
+
+38,5
+
+54,9
+21,4
+11,4
+9,0
+3,1
+0,2
+
+55,1
+22,4
+10,0
+9,6
+2,8
+0,1
+
+54,6
+21,0
+11,9
+9,6
+2,7
+0,1
+
+% de depósitos totales en moneda extranjera
+26,1
+24,6
+24,5
+66,3
+60,5
+63,0
+%
+
+Entre diciembre y febrero el régimen de Efectivo Mínimo en moneda nacional se computa de forma trimestral.
+Posición= Exigencia - Integración
+
+Excluye depósitos a plazo fijo judiciales.
+
+Fuente: BCRA
+
+Informe Monetario | Enero de 2017 | BCRA | 12
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés Pasivas
+
+Ene-17
+
+Dic-16
+
+Nov-16
+
+Ene-16
+
+24,08
+
+24,65
+
+25,65
+
+25,87
+
+30-44 días
+
+18,40
+
+18,78
+
+19,64
+
+25,31
+
+BADLAR Total (más de $1 millón, 30-35 días)
+
+19,13
+
+19,54
+
+20,37
+
+23,98
+
+Call en pesos (a 15 días)
+Tasa
+
+Monto operado
+
+4.383
+
+Plazo Fijo
+En pesos
+
+60 días o más
+
+18,95
+
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+19,76
+
+En dólares
+
+4.559
+
+19,06
+
+22,10
+
+4.417
+
+19,69
+
+21,10
+
+3.357
+
+27,24
+
+26,31
+
+30-44 días
+
+0,38
+
+0,39
+
+0,46
+
+2,01
+
+BADLAR Total (más de US$1 millón, 30-35 días)
+
+0,42
+
+0,45
+
+0,50
+
+1,67
+
+60 días o más
+
+0,61
+
+BADLAR Bancos privados (más de US$1 millón, 30-35 días)
+
+0,49
+
+Tasas de Interés Activas
+Cauciones en pesos
+
+Tasa de interés bruta a 30 días
+
+Monto operado (total de plazos)
+Préstamos al sector privado en pesos
+Adelantos en cuenta corriente
+Documentos a sóla firma
+Prendarios
+
+Ene-16
+
+23,51
+
+25,50
+
+24,05
+
+28,68
+
+30,26
+
+30,99
+
+32,06
+
+34,51
+
+19,20
+
+19,70
+
+21,49
+
+22,62
+
+39,76
+
+Tarjetas de crédito
+
+s/d
+
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones
+
+25,39
+
+Tasas de Interés Internacionales
+
+Ene-17
+
+LIBOR
+
+1 mes
+
+2,28
+
+Nov-16
+
+18,82
+
+Personales
+
+0,77
+
+3,03
+
+Dic-16
+
+22,53
+
+Hipotecarios
+
+0,55
+
+0,81
+
+Ene-17
+
+767
+
+(1)
+
+0,68
+
+0,77
+
+795
+
+23,54
+20,73
+39,14
+44,35
+
+25,92
+
+Dic-16
+0,72
+
+787
+
+24,54
+22,30
+40,36
+44,38
+
+27,22
+
+Nov-16
+0,56
+
+626
+
+33,49
+29,10
+43,21
+39,39
+
+29,25
+
+Ene-16
+0,43
+
+6 meses
+
+1,34
+
+1,31
+
+1,27
+
+0,86
+
+2 años
+
+1,20
+
+1,19
+
+0,98
+
+0,89
+
+0,75
+
+0,66
+
+0,50
+
+0,50
+
+US Treasury Bond
+10 años
+
+FED Funds Rate
+SELIC (a 1 año)
+
+2,43
+
+13,24
+
+2,50
+13,75
+
+2,14
+
+13,99
+
+2,07
+
+14,25
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden
+al requerimiento informativo diario SISCEN 18.
+
+Informe Monetario | Enero de 2017 | BCRA | 13
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés de Referencia
+
+Ene-17
+
+Dic-16
+
+Nov-16
+
+Ene-16
+
+Pasivos 1 día
+
+22,75
+
+22,02
+
+21,92
+
+18,00
+
+Activos 7 días
+
+25,64
+
+26,69
+
+30,08
+
+27,00
+
+23,40
+
+24,01
+
+25,28
+
+Tasas de pases BCRA
+Pasivos 7 días
+
+23,86
+
+Tasas de pases entre terceros rueda REPO
+1 día
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+Tasas de LEBAC en pesos
+1 mes
+
+(1)
+
+23,48
+
+2 meses
+
+23,47
+
+3 meses
+Tasas de LEBAC en dólares
+1 mes
+
+9.167
+
+(1) (2)
+
+3 meses
+
+12 meses
+
+Monto operado de LEBAC en el mercado secundario (promedio diario)
+Mercado Cambiario
+Dólar Spot
+
+Mayorista
+Minorista
+
+NDF 1 mes
+
+ROFEX 1 mes
+
+Monto operado (total de plazos, millones de pesos)
+
+Real (Pesos x Real)
+
+Euro (Pesos x Euro)
+Mercado de Capitales
+MERVAL
+Indice
+
+Monto operado (millones de pesos)
+
+Bonos del Gobierno (en paridad)
+DISCOUNT (US$ - Leg. NY)
+BONAR X (US$)
+DISCOUNT ($)
+
+Riesgo País (puntos básicos)
+
+6.214
+31,2
+
+25,1
+
+30,45
+
+s/o
+
+s/o
+
+s/o
+
+2,57
+
+s/o
+
+s/o
+
+s/o
+
+3,13
+
+s/o
+
+s/o
+s/o
+
+s/o
+s/o
+
+29,89
+
+2,72
+3,13
+
+11.806
+
+11.758
+
+11.534
+
+3.893
+
+Ene-17
+
+Dic-16
+
+Nov-16
+
+Ene-16
+
+15,91
+
+15,84
+
+15,34
+
+13,64
+
+16,06
+
+16,02
+
+15,55
+
+13,82
+
+6.666
+
+8.423
+
+7.771
+
+6.570
+
+16,17
+4,98
+
+15,89
+
+16,22
+4,73
+
+15,38
+
+15,69
+4,60
+
+13,71
+
+13,82
+3,37
+
+16,91
+
+16,69
+
+16,57
+
+14,84
+
+Ene-17
+
+Dic-16
+
+Nov-16
+
+Ene-16
+
+18.736
+
+16.711
+
+16.800
+
+10.637
+
+435
+
+106,8
+
+101,2
+
+119,1
+124
+
+EMBI+ Latinoamérica
+
+472
+
+(3)
+
+25,8
+
+25,41
+
+24,66
+
+Spread BONAR X vs. US Treasury Bond
+EMBI+ Argentina
+
+24,8
+
+24,4
+
+9.316
+
+20,00
+
+24,16
+
+15,97
+
+Dólar Futuro
+
+8.300
+
+22,55
+
+23,10
+
+s/o
+
+6 meses
+
+22,81
+
+466
+
+282
+
+103,7
+
+411
+
+107,5
+
+175
+
+114,6
+
+102,6
+
+102,6
+
+102,1
+
+-80
+
+102
+
+635
+
+491
+
+500
+
+633
+
+117,0
+
+494
+
+116,7
+
+477
+
+117,7
+
+487
+
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+
+(2) A partir del 22/12/2015 las Letras en dólares liquidables en la misma moneda se dividen en segmento Interno para los plazos de
+1 y 3 meses, y segmento Externo para los plazos de 6 y 12 meses.
+
+(3) El 27-abr-16 la prima de riesgo del EMBI subió más de 100 p.b. debido a factores técnicos (corrección de precios
+del efecto de cupones que no pudieron ser cobrados desde mediados de 2014).
+
+Informe Monetario | Enero de 2017 | BCRA | 14
+
+8. Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35 días de plazo
+BCBA: Bolsa de Comercio de Buenos Aires.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en el BCRA.
+BOVESPA: Índice accionario de la Bolsa de Valores de San Pablo (Brasil).
+CAFCI: Cámara Argentina de Fondos Comunes de Inversión.
+CDS: Credit Default Swaps.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEGs: Derechos Especiales de Giro.
+EE.UU.: Estados Unidos de América.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+EMBI: Emerging Markets Bonds Index.
+FCI: Fondo Común de Inversión.
+FF: Fideicomiso Financiero.
+GBA: Gran Buenos Aires.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IGBVL: Índice General de la Bolsa de Valores de Lima.
+IGPA: Índice General de Precios de Acciones.
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+LFPIP: Línea de Financiamiento para la Producción y la Inclusión Financiera
+LIBOR: London Interbank Offered Rate.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos y los depósitos
+a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios en pesos y
+el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques cancelatorios y el
+total de depósitos en pesos y en moneda extranjera del sector público y privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+MULC: Mercado Único y Libre de Cambios.
+MSCI: Morgan Stanley Capital Investment.
+NDF: Non deliverable forward.
+NOBAC: Notas del Banco Central.
+OCT: Operaciones Concertadas a Término.
+ON: Obligación Negociable.
+PFPB: Programa de Financiamiento Productivo del Bicentenario.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+S&P: Standard and Poors.
+TIR: Tasa Interna de Retorno.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo
+VCP: Valor de deuda de Corto Plazo.
+VN: Valor Nominal.
+
+Informe Monetario | Enero de 2017 | BCRA | 15
+
+

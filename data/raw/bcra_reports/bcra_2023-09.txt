@@ -1,0 +1,3852 @@
+Informe Monetario
+Mensual
+Septiembre de 2023
+
+Contenidos
+Pág. 2
+
+| 1. Resumen ejecutivo
+
+Pág. 3
+
+| 2. Medios de pago
+
+Pág. 3
+
+| 3. Instrumentos de ahorro en pesos
+
+Pág. 5
+
+| 4. Base monetaria
+
+Pág. 6
+
+| 5. Préstamos en pesos al sector privado
+
+Pág. 8
+
+| 6. Liquidez en pesos de las entidades financieras
+
+Pág. 8
+
+| 7. Moneda extranjera
+
+Pág. 11 | 8. Resumen normativo
+Pág. 14 | 9. Indicadores monetarios y financieros
+Pág. 17 | Glosario
+
+El cierre estadístico de este informe fue el 6 de octubre de 2023. Todas las cifras son provisorias y están sujetas a revisión.
+Las consultas y/o los comentarios deben dirigirse a: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA.
+Sobre el uso del lenguaje inclusivo en esta publicación
+El uso de un lenguaje que no discrimine y que permita visibilizar todas las identidades de género es un compromiso institucional del Banco Central de la República Argentina. A su vez quienes hemos realizado esta publicación reconocemos la
+influencia del lenguaje sobre las ideas, los sentimientos, los modos de pensar y los esquemas de valoración.
+En este documento se ha procurado evitar el lenguaje sexista y binario. Sin embargo, a fin de facilitar la lectura no se incluyen recursos como “@” o “x”
+
+1. Resumen ejecutivo
+Base Monetaria
+
+M2 Priv. transaccional
+
+Plazo Fijo S. Priv.
+
+Plazo Fijo UVA S. Priv.
+
+M3 Privado
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+-8,5%
+
+-6,0%
+
+-7,0% -15,1%
+
+-5,4%
+Préstamos al S. Priv.
+
+Agregados Monetarios en términos del PIB
+
+var. mens. real s.e.
+
+% del PIB*
+25
+
+-6,1%
+
+M3 Privado
+Depósitos remunerados (Vista, Plazo y Otros)
+M2 Privado Transaccional
+
+Tasa de LELIQ 28 días
+
+20
+
+nominal anual
+
+16,6
+
+15
+10
+
+9,6
+7,0
+
+5
+0
+sep-05
+
+118,0%
+Tasa de Pases Pasivos 1d
+nominal anual
+
+111,0%
+Reservas Internacionales
+
+sep-08
+
+sep-11
+
+sep-14
+
+*Calculado con el PIB s.e. prom. móv. 3 meses.
+Fuente: BCRA.
+
+sep-17
+
+sep-20
+
+sep-23
+
+millones de US$; fin de mes
+
+26.925
+
+El BCRA mantuvo sin cambios las tasas de interés de referencia a lo largo de septiembre, considerando la evolución de los indicadores adelantados de septiembre y las perspectivas futuras de la
+inflación. Así, la tasa de interés de política monetaria (LELIQ 28 días) permaneció en 118% n.a.
+(209,4% e.a.).
+Los medios de pago continuaron contrayéndose a precios constantes. Así, el M2 privado transaccional en términos del PIB siguió ubicándose en niveles mínimos de los últimos 20 años. A nivel de
+los componentes, el circulante en poder del público en términos del PIB alcanzó un nuevo mínimo,
+mientras que los depósitos a la vista se ubican en niveles similares a los de fines de 2019.
+En lo que refiere a los instrumentos remunerados, a precios constantes y sin estacionalidad, las
+colocaciones a plazo fijo en pesos del sector privado registraron una contracción, aunque persisten
+en torno a los valores máximos de las últimas décadas en términos del Producto. Por su parte, los
+depósitos a la vista remunerados se mantuvieron sin grandes cambios. En este contexto, el agregado monetario amplio (M3 privado) a precios constantes y sin estacionalidad habría registrado
+una contracción en septiembre y se ubicaría en 16,6% del PIB.
+En relación con la asistencia crediticia bancaria, recientemente el BCRA renovó la Línea de Financiamiento para la Inversión Productiva (LFIP). Cabe señalar que esta línea de financiamiento logró
+sostener los préstamos a MiPyMEs en términos del PIB por sobre el promedio histórico.
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 2
+
+2. Medios de pago
+En términos reales y ajustados por estacionalidad (s.e.), los medios de pago (M2 privado transaccional1),
+habrían registrado en septiembre una contracción de 6,0%, y de esta manera acumularían una caída del
+orden del 22% en el año. Esta dinámica obedeció tanto al comportamiento del circulante en poder del público
+como de los depósitos a la vista no remunerados (ver Gráfico 2.1). En la comparación interanual, y a precios
+constantes, el M2 privado transaccional se ubicaría 22,5% por debajo del nivel de septiembre de 2022. Como
+ratio del Producto, los medios de pago se habrían situado en 7,0%, exhibiendo un descenso de 0,1 p.p. respecto al mes previo (ver Gráfico 2.2). A nivel de los componentes, el circulante en poder del público en términos del PIB alcanzó un nuevo mínimo, mientras que los depósitos a la vista se ubican en niveles similares a
+los de fines de 2019. En ambos casos, estos registros corresponden a los mínimos de los últimos 20 años.
+Gráfico 2.1 | M2 privado transaccional a precios constantes
+Contribución por componente a la var. mensual s.e.
+
+Gráfico 2.2 | M2 privado transaccional
+
+p.p.
+
+% del PIB
+
+3
+
+16
+
+2
+
+Depósitos a la vista no remunerados
+Circulante en poder del público
+
+14
+
+1
+
+12
+
+0
+
+10
+
+-1
+
+-2
+
+8
+
+-3
+
+7,0
+
+6
+
+-4
+
+Depósitos a la vista transaccionales
+
+-5
+
+Circulante en poder del público
+
+-6
+
+M2 privado transaccional (%)
+
+-7
+
+M2 privado transaccional
+
+sep-22
+
+nov-22
+
+ene-23
+
+mar-23
+
+may-23
+
+jul-23
+
+4
+
+4,5
+
+2
+
+2,5
+
+0
+sep-05
+
+sep-23
+
+sep-07
+
+sep-09
+
+sep-11
+
+sep-13
+
+sep-15
+
+sep-17
+
+sep-19
+
+sep-21
+
+sep-23
+
+Fuente: BCRA.
+
+Fuente: BCRA.
+
+3. Instrumentos de ahorro en pesos
+El Directorio del BCRA decidió mantener sin cambios las tasas de interés mínimas garantizadas de los
+depósitos a plazo fijo en el noveno mes del año2. Así, la tasa de interés mínima garantizada para las colocaciones de personas humanas se mantuvo en 118% n.a, lo que equivale a un rendimiento efectivo
+mensual de 9,7%. En tanto, para el resto de las y los depositantes del sistema financiero la tasa de interés
+mínima garantizada persistió en 111% n.a., ubicándose el interés efectivo mensual en 9,2%3. La decisión de
+mantener inalteradas las tasas de interés de referencia se basó en la desaceleración que presentaron los
+indicadores adelantados de septiembre y las perspectivas de la inflación para los próximos meses. La política de tasa de interés busca propender hacia retornos reales positivos sobre las inversiones en moneda
+local, con el fin de preservar la estabilidad monetaria y cambiaria.
+Los depósitos a plazo fijo en pesos del sector privado habrían experimentado en septiembre una contracción de 7,0% s.e. a precios constantes. A pesar de dicha disminución, estas colocaciones se mantuvieron
+en torno a los niveles máximos de las últimas décadas. En igual sentido, como porcentaje del PIB se habrían
+ubicado en 7,1% en septiembre (0,2 p.p. menos que en agosto).
+1 Corresponde al M2 privado excluyendo depósitos a la vista remunerados de empresas y prestadoras de servicios financieros. Se
+excluyó este componente dado que se asemeja más a un instrumento de ahorro que a un medio de pago.
+2 Las tasas de interés actualmente vigentes son las establecidas mediante la comunicación “A” 7726.
+3 El resto de los depositantes está conformado por Personas Humanas con depósitos de más de $30 millones y por personas jurídicas.
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 3
+
+Analizando la evolución a precios constantes de las colocaciones a plazo por estrato de monto se verifica un
+descenso generalizado de todos los segmentos a lo largo del mes (ver Gráfico 3.1). El segmento minorista fue el
+que registró una caída más pronunciada, seguido del estrato de $1 a $20 millones, con variaciones en términos
+reales de alrededor de -13,2% s.e. y -6,7% s.e., respectivamente. La caída de los depósitos de más de $20
+millones rondó el 5,4% s.e. y se explicó casi en su totalidad por las menores tenencias de plazo fijo tradicionales
+de empresas (excluyendo las Prestadoras de Servicios Financieros —PSF—). En tanto, las PSF incrementaron
+ligeramente sus depósitos a plazo fijo en el mes, dado el crecimiento registrado en el patrimonio de los Fondos
+Comunes de Inversión de Money Market (FCI MM), principales agentes dentro de las PSF, hacia fines de mes. En
+cambio, las tenencias de depósitos a la vista remunerados de las PSF registraron una leve disminución en septiembre en términos reales (-0,4% s.e.; ver Gráfico 3.2).
+Gráfico 3.1 | Depósitos a plazo en pesos sector privado
+Contribución a la var. mensual real por estrato de monto
+p.p.
+
+Menos de $1millón
+
+6
+4
+
+Gráfico 3.2 | Depósitos a la vista remunerados
+Contribución a la var. mensual real por tenedor
+
+Desde $1 millón a $20 millones
+
+var. % mens. s.e.
+25
+
+Más de $20 millones
+
+20
+
+Total (%)
+
+Otras Personas Jurídicas
+Prestadoras de Ss. Financieros
+Total
+
+15
+
+2
+
+10
+0
+
+5
+0
+
+-2
+
+-5
+
+-4
+
+-10
+-6
+
+-15
+
+-8
+
+sep-22
+
+nov-22
+
+ene-23
+
+mar-23
+
+may-23
+
+jul-23
+
+sep-23
+
+Fuente: BCRA
+
+-20
+
+sep-22
+
+nov-22
+
+ene-23
+
+mar-23
+
+may-23
+
+jul-23
+
+sep-23
+
+Fuente: BCRA
+
+El segmento de depósitos a plazo fijo ajustables por CER continuó evidenciando una disminución real, acumulando 14 meses consecutivos de contracción. La caída se verificó tanto en las colocaciones en UVA tradicionales como en las precancelables, cuyas tasas de variación mensual fueron -13% s.e. y -17% s.e. respectivamente (ver Gráfico 3.3). Distinguiendo por tipo de tenedor, la disminución obedeció fundamentalmente a
+la dinámica de las colocaciones de personas físicas, que representan aproximadamente el 68% del total. Con
+todo, el saldo de los depósitos en UVA alcanzó los $271.455 millones al finalizar septiembre, lo que equivale
+al 2% del total de los instrumentos a plazo denominados en moneda doméstica.
+Gráfico 3.3 | Depósitos a plazo fijo en UVA del s. privado
+
+Gráfico 3.4 | Depósitos ajustables por tipo de cambio
+
+Saldo a precios constantes por tipo de instrumento
+
+Saldo a precios constantes
+
+miles de millones
+de $ de 30-sep-23
+
+miles de millones
+de $ de 30-sep-23
+
+600
+
+800
+
+550
+
+700
+
+500
+450
+400
+
+Depósitos a la vista
+
+500
+
+350
+300
+
+447,3
+
+400
+
+250
+
+300
+
+200
+150
+
+Plazo Fijo UVA Tradicional
+
+139,7
+
+100
+
+Plazo Fijo UVA Precancelable
+
+131,7
+
+50
+0
+ene-21
+
+Depósitos a plazo
+
+600
+
+may-21
+
+Fuente: BCRA.
+
+sep-21
+
+ene-22
+
+may-22
+
+sep-22
+
+ene-23
+
+may-23
+
+sep-23
+
+200
+100
+0
+sep-22
+
+64,1
+nov-22
+
+ene-23
+
+mar-23
+
+may-23
+
+jul-23
+
+sep-23
+
+Fuente: BCRA.
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 4
+
+Por otra parte, los depósitos con ajuste en función del valor del tipo de cambio de referencia continuaron
+disminuyendo hasta mediados de mes, para luego estabilizarse en la segunda mitad. Así, experimentaron
+una contracción promedio mensual de 30,6% a precios constantes, y una caída de 22,6% real entre saldos a
+fin de mes. En tanto, los depósitos a plazo fijo con ajuste en función del tipo de cambio alcanzaron a fines
+de mes un saldo de $64.088 millones, lo que implicó una contracción promedio mensual de 9,2% a precios
+constantes (ver Gráfico 3.4).
+Con todo, el agregado monetario amplio, M3 privado4, a precios constantes y ajustado por estacionalidad
+habría exhibido en septiembre una caída mensual de 5,4%. En la comparación interanual, este agregado
+habría registrado un descenso de 12,5% y como porcentaje del PIB se habría ubicado en 16,6%, 0,1 p.p. por
+debajo del registro del mes previo.
+
+4. Base monetaria
+La Base Monetaria se ubicó en promedio en $6.533 miles de millones en septiembre, lo que implicó una expansión mensual de 1,7% ($110.292 millones) en la serie original a precios corrientes. Ajustada por estacionalidad y a precios constantes habría exhibido una contracción de 8,5%, acumulando en los últimos doce meses
+una caída del 35,4%. Como ratio del PIB, la Base Monetaria se ubicaría en 3,4%, lo que representa una disminución de 0,1 p.p. respecto al guarismo de agosto y situándose en su mínimo valor desde la salida de la convertibilidad (ver Gráfico 4.1).
+Gráfico 4.1 | Base Monetaria
+miles de millones
+de $ de sep-23
+
+% del PIB
+
+21.500
+
+12
+
+19.500
+
+10
+
+17.500
+
+15.500
+
+Resto*
+LELIQ, Pases y NOTALIQ
+Sector Público
+Compra de divisas al sector privado
+Base monetaria
+
+1.500
+
+1.000
+
+500
+
+6
+
+11.500
+9.500
+
+Base monetaria s.e., a precios constantes
+
+7.500
+
+Como porcentaje del PIB (eje derecho)
+
+0
+
+4
+2
+
+3.500
+0
+sep-05 sep-07 sep-09 sep-11 sep-13 sep-15 sep-17 sep-19 sep-21 sep-23
+Fuente: BCRA.
+
+miles de
+millones de $
+
+8
+
+13.500
+
+5.500
+
+Gráfico 4.2 | Factores de explicación de la Base Monetaria
+Variación promedio mensual
+
+-500
+
+-1.000
+
+sep-22
+
+nov-22
+
+ene-23
+
+mar-23
+
+may-23
+
+jul-23
+
+sep-23
+
+* Incluye la intervención del BCRA en el mercado secundario de títulos y la ejecución de PUT
+Fuente: BCRA.
+
+Por el lado de la oferta de Base Monetaria, uno de sus principales factores de expansión mensual fue la compra
+neta de divisas al sector privado, favorecida por un tipo de cambio más competitivo y una nueva edición del
+Programa de Incremento Exportador (ver sección “Moneda Extranjera”). Por su parte, las operaciones con títulos públicos en el mercado secundario y las ejecuciones de los contratos de opciones de venta (put option)
+sobre títulos del Gobierno Nacional por parte de entidades financieras también generaron una expansión monetaria. Estos factores fueron parcialmente compensados por la dinámica de los instrumentos de regulación
+monetaria y las operaciones del sector público (ver Gráfico 4.2).
+El BCRA decidió mantener sin cambios sus tasas de interés de referencia en septiembre considerando la
+desaceleración que presentaron los indicadores adelantados de septiembre y las perspectivas de la inflación
+4 El M3 privado incluye el circulante en poder del público y los depósitos en pesos del sector privado no financiero (a la vista, a plazo y otros).
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 5
+
+para los próximos meses. La tasa de interés de la LELIQ a 28 días de plazo se mantuvo en 118% n.a. (209,4%
+e.a.), en tanto que la tasa de interés de las LELIQ a 180 días de plazo continuó en 120,5% n.a. (157,5% e.a.). En
+cuanto a los instrumentos de menor plazo, la tasa de interés de los pases pasivos a 1 día se ubica en 111% n.a.
+(202,9% e.a.); mientras que, la tasa de interés de pases activos a 1 día se sitúa en 140% n.a. (304,4% e.a.). Finalmente, el spread de las NOTALIQ fue de 2,5 p.p. en la última licitación. A su vez, la autoridad monetaria seguirá
+calibrando la tasa de interés de política en función de la evolución pasada y prospectiva del nivel general de
+precios, el nivel de actividad económica y la dinámica del mercado de cambios y financiero.
+
+5. Préstamos al sector privado
+Los préstamos en pesos al sector privado en términos reales y sin estacionalidad continuaron contrayéndose en términos reales. En septiembre la contracción mensual habría sido de 6,1% y en los últimos 12
+meses acumularían una caída en torno a 17%. La disminución del mes resultó generalizada a nivel de las
+grandes líneas de crédito (ver Gráfico 5.1). Como porcentaje del PIB, los préstamos en pesos al sector privado
+se ubicarían en 6,0%, un nivel bajo en términos históricos (ver Gráfico 5.2).
+Gráfico 5.1 | Préstamos en pesos al sector privado
+Real sin estacionalidad; contribución al crecimiento
+mensual
+%
+
+Gráfico 5.2 | Préstamos en pesos al sector privado
+En términos del PIB
+
+%
+
+3
+
+12
+
+2
+
+9
+
+1
+
+6
+
+0
+-1
+
+3
+
+-2
+
+0
+
+-3
+
+Documentos
+Adelantos
+Prendarios
+Resto
+
+-4
+-5
+
+-3
+
+Personales
+Tarjetas
+Hipotecarios
+Total (var. mens.)
+
+-9
+
+-7
+
+-12
+mar-20
+
+sep-22
+
+nov-22
+
+ene-23
+
+mar-23
+
+may-23
+
+Préstamos en pesos al sector privado
+
+-6
+
+-6
+
+Fuente: BCRA.
+
+6,0
+
+jul-23
+
+sep-23
+
+PIB (s.e.; prom. móv. 3 meses)
+Ratio a PIB
+
+ago-20
+
+ene-21
+
+jun-21
+
+nov-21
+
+abr-22
+
+sep-22
+
+feb-23
+
+jul-23
+
+Fuente: BCRA.
+
+Las líneas comerciales habrían caído 6,5% s.e. mensual en términos reales durante septiembre. A nivel de
+instrumento, los préstamos otorgados mediante documentos habrían disminuido 6,2% s.e. en términos
+reales y se ubicarían 1,2% por debajo de su nivel de un año atrás. Al interior de estas líneas, los documentos
+a sola firma habrían registrado una caída de 4,9% s.e., mientras que los documentos descontados exhibieron
+una caída de 9,4% s.e., influidos en parte por el arrastre estadístico que dejó agosto. Por su parte, los adelantos habrían registrado una contracción a precios constantes de 7,8% s.e., y se encontrarían 18,2% por debajo
+del nivel de septiembre de 2022.
+La Línea de Financiamiento para la Inversión Productiva (LFIP) continuó canalizando el crédito a la actividad productiva de Micro, Pequeñas y Medianas Empresas (MiPyMES). A fines de septiembre, los préstamos otorgados en el marco de la LFIP acumularon $7.928 miles de millones desde su lanzamiento, con un
+incremento de 8% respecto al mes pasado (ver Gráfico 5.3). Del total de las financiaciones otorgadas mediante la LFIP, 14,4% corresponde a proyectos de inversión y el resto a capital de trabajo. El saldo promedio
+de las financiaciones otorgadas mediante la LFIP alcanzó aproximadamente a $1.888 miles de millones en
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 6
+
+agosto (última información disponible), que representa cerca de un 17,2% de los préstamos totales y un
+37,2% del total de los préstamos comerciales.
+Recientemente, la LFIP se prorrogó hasta el 31 de marzo. Así, las entidades financieras deberán mantener
+un saldo de financiaciones dentro de esta línea que sea equivalente, como mínimo, al 7,5% de sus depósitos
+del sector privado no financiero en pesos, calculado en función del promedio mensual de saldos diarios a
+septiembre de 20235.
+La LFIP contribuyó a sostener el crédito a las empresas de menor tamaño relativo. En efecto, distinguiendo
+los préstamos comerciales según tipo de deudor, el crédito a las MiPyMEs se ubicó en torno a 1,6% del PIB,
+por encima del registro previo a la pandemia y del promedio histórico. En cambio, en el caso de las grandes
+empresas, el ratio de crédito a PIB subió levemente a 1,2% del PIB, manteniéndose entre los registros más
+bajos de los últimos 20 años (ver gráfico 5.4).
+Gráfico 5.3 | Financiaciones otorgadas mediante la Línea
+de Financiamiento a la Inversión Productiva (LFIP)
+Montos desembolsados acumulados; datos a fin de mes
+
+Gráfico 5.4 | Préstamos Comerciales por tipo de deudor
+Como porcentaje del PIB
+
+miles de
+millones de $
+
+% del PIB
+4,0
+
+MiPyMEs
+
+9.000
+7.928
+
+8.000
+
+Total
+
+Otras Personas Jurídicas
+
+3,5
+
+Proyectos de inversión
+
+7.000
+
+3,0
+
+6.000
+2,5
+
+5.000
+
+2,0
+
+4.000
+3.000
+
+1.144
+
+1.000
+0
+nov-20
+
+1,6
+
+1,5
+
+2.000
+
+mar-21
+
+jul-21
+
+nov-21
+
+Fuente: BCRA.
+
+mar-22
+
+jul-22
+
+nov-22
+
+mar-23
+
+jul-23
+
+1,2
+1,0
+0,5
+sep-05
+sep-07
+Fuente: BCRA
+
+sep-09
+
+sep-11
+
+sep-13
+
+sep-15
+
+sep-17
+
+sep-19
+
+sep-21
+
+sep-23
+
+Por su parte, los préstamos al consumo habrían caído 5,5% s.e. a precios constantes durante el mes y acumularían una reducción de casi 20% en el último año. Dentro de estas líneas, las financiaciones instrumentadas con tarjetas de crédito habrían evidenciado una contracción en términos reales de 5,1% s.e. en el mes
+y los préstamos personales habrían caído 6,3% s.e. en igual período. En términos interanuales, estos préstamos registraron variaciones de -14,1% y -29,4% a precios constantes, respectivamente.
+En lo que respecta a las líneas con garantía real, a precios constantes, los préstamos prendarios habrían
+registrado una merma de 7,1% s.e., llevando la caída interanual hasta 22,0%. Por su parte, el saldo de los
+créditos hipotecarios habría mostrado una disminución mensual de 6,8% s.e., con una caída del orden del
+45% en los últimos 12 meses.
+
+5 Comunicación “A” 7848.
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 7
+
+6. Liquidez en pesos de las entidades financieras
+En septiembre, la liquidez bancaria amplia en moneda local6 se incrementó 2 p.p. con respecto del mes
+de agosto, promediando 86% de los depósitos (ver Gráficos 6.1 y 6.2). De este modo permaneció en niveles históricamente elevados. Esta suba se explica principalmente por el incremento en las tenencias de pases
+pasivos, LELIQ y títulos públicos para integración.
+En cuanto a la composición de los pasivos remunerados, en septiembre las LELIQ a 28 días de plazo representaron, en promedio, el 69,2% del total, incrementando su participación relativa respecto del mes previo.
+Las especies de mayor plazo, concentradas exclusivamente en NOTALIQ, representaron sólo el 0,2% del saldo
+de septiembre. Por otro lado, los pases pasivos a 1 día aumentaron su participación en el total de instrumentos,
+alcanzando una representatividad del 27,1%. El resto estuvo conformado por LEDIV y LEGAR que disminuyeron
+su participación en 1,1 p.p. respecto del mes previo.
+Gráfico 6.1 | Niveles de liquidez en pesos
+de las entidades financieras
+
+Gráfico 6.2 | Composición de la liquidez amplia
+de las entidades financieras
+% de los depósitos
+
+% de los depósitos
+100
+90
+
+Liquidez*
+
+80
+
+86,0
+
+Liquidez Amplia
+
+76,5
+
+70
+60
+50
+40
+30
+20
+10
+
+0
+ago-13
+
+ago-15
+
+ago-17
+
+ago-19
+
+ago-21
+
+ago-23
+
+*Se excluyen los títulos públicos susceptibles de ser integrados, pero que son considerados excedentes.
+
+Fuente: BCRA
+
+Nota: Para la distribución de títulios entre integrados y resto se supone constante la última
+información disponible del Régimen Informativo de Efectivo Mínimo
+Fuente: BCRA
+
+7. Moneda extranjera
+En el segmento en moneda extranjera, los principales activos y pasivos de las entidades financieras tuvieron
+un desempeño dispar. Por un lado, los depósitos del sector privado se mantuvieron prácticamente sin cambios
+y finalizaron septiembre con un saldo de US$14.936 millones. Por otro lado, el saldo de los préstamos al sector
+privado disminuyó US$265 millones y finalizó el mes en US$3.679 millones (ver Gráfico 7.1).
+
+6 Incluye las cuentas corrientes en el BCRA, el efectivo en bancos, los saldos de pases netos concertados con el BCRA, las tenencias de
+LELIQ y NOTALIQ y los bonos públicos elegibles para integrar encajes.
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 8
+
+Gráfico 7.1 | Saldo de depósitos y préstamos
+en moneda extranjera del sector privado
+
+Gráfico 7.2 | Liquidez en moneda extranjera
+de las entidades financieras
+
+miles de
+millones de US$
+
+% de los
+depósitos
+90
+84,5
+
+25
+
+Depósitos
+
+CC BCRA US$
+
+Liquidez US$
+
+86,4
+
+85,5
+
+84,9
+
+83,4
+
+82,5
+
+81,7
+
+82,5
+
+82,2
+
+85,2
+
+84,3
+
+84,9
+
+86,0
+
+64,2
+
+63,3
+
+62,9
+
+62,5
+
+63,6
+
+66,4
+
+64,4
+
+63,5
+
+62,4
+
+60,0
+
+56,4
+
+56,0
+
+54,6
+
+20,3
+
+21,9
+
+21,4
+
+22,5
+
+22,4
+
+20,1
+
+21,1
+
+21,4
+
+21,0
+
+22,4
+
+25,3
+
+26,6
+
+27,5
+
+80
+
+Préstamos
+
+20
+
+Efectivo en Bancos US$
+
+70
+60
+
+15
+
+14,9
+
+50
+
+40
+
+10
+
+30
+5
+
+3,7
+
+20
+10
+
+0
+sep-20
+
+mar-21
+
+sep-21
+
+mar-22
+
+sep-22
+
+mar-23
+
+Fuente: BCRA.
+
+sep-23
+
+0
+
+sep-22 oct-22 nov-22 dic-22 ene-23 feb-23 mar-23 abr-23 may-23 jun-23 jul-23 ago-23 sep-23
+
+Fuente: BCRA.
+
+La liquidez de las entidades financieras en el segmento en moneda extranjera se ubicó en 82,2% de los depósitos manteniéndose en niveles históricamente elevados. En cuanto a su composición, se observó un incremento de las tenencias de efectivo en bancos a costa de las de cuentas corrientes en el BCRA (ver Gráfico 7.2).
+Durante septiembre tuvieron lugar una serie de modificaciones normativas en materia cambiaria, tanto en
+lo relativo al acceso al mercado de cambios7, la concreción de aportes de capital o el ingreso al país de deuda
+financiera a través del mercado de capitales8, así como a la aplicación de cobros de exportaciones de bienes
+y a la cancelación de vencimientos de capital e intereses de ciertas operaciones9. Además, se reformaron
+ciertas condiciones para la suscripción de Letras Internas del Banco Central de la República Argentina en
+dólares liquidables en pesos por el Tipo de Cambio de Referencia Com. "A" 3500 (LEDIV) a tasa cero10. Por
+otro lado, se amplió el Sistema de Pagos en Moneda Local (SML) entre Argentina y Uruguay, lo que permite
+cursar pagos de ciertas operaciones de comercio y transferencias en monedas locales11.
+Por último, en los primeros días del mes se restableció el “Programa de Incremento Exportador”, con el objetivo de incrementar la oferta de divisas. En esta oportunidad, en lugar de determinar un tipo de cambio
+diferencial, se estableció que el 75% del contravalor de la exportación de las mercaderías alcanzadas deberá
+ingresarse al país en divisas y negociarse a través del Mercado Único y Libre de Cambios (MULC), en tanto
+que el 25% restante será de libre disponibilidad12. Luego, el BCRA sancionó normativas complementarias de
+este decreto13. Cabe destacar que, a principios de octubre, se amplió y prorrogó este programa hasta el 25
+de octubre de 2023, estableciendo que el 25% restante deberá utilizarse para concretar operaciones de compraventa con valores negociables adquiridos con liquidación en moneda extranjera y vendidos con liquidación en moneda local14. Entre los nuevos productos alcanzados están los hidrocarburos15.
+
+7 Comunicaciones “A” 7838, “A” 7840 y “A” 7851.
+8 Comunicación “A” 7852.
+9 Comunicación “A” 7845.
+10 Comunicación “A” 7842.
+11 Comunicaciones “A” 7834 y “A” 7835.
+12 Decreto 443/2023 del Poder Ejecutivo Nacional.
+13 Comunicaciones “A” 7833 y “A” 7846.
+14 Decreto 492/2023 del Poder Ejecutivo Nacional.
+15 Resolución 808/2023 de la Secretaría de Energía.
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 9
+
+Las Reservas Internacionales del BCRA finalizaron septiembre con un saldo de US$26.925 millones, registrando una caída de US$894 millones respecto a fines de agosto. Sobre esta dinámica incidieron, entre otros,
+los pagos a organismos internacionales y la pérdida por valuación de pasivos externos. Estos factores fueron
+parcialmente compensados por la compra neta de divisas al sector privado (ver Gráfico 7.3).
+Finalmente, luego de recalibrarlo a mediados de agosto, el BCRA decidió mantener inalterado el tipo de cambio
+nominal (TCN) bilateral respecto del dólar estadounidense en $350/US$ durante el mes de septiembre. Así,
+tuvo un incremento promedio de 8,8% respecto al mes anterior (ver Gráfico 7.4).
+Gráfico 7.3 | Saldo de Reservas Internacionales
+
+Gráfico 7.4 | Tipo de Cambio Nominal bilateral
+respecto al dólar estadounidense
+
+miles de
+millones de US$
+
+$/U$S
+
+90
+
+400
+
+80
+
+350
+
+70
+
+300
+
+60
+
+250
+
+50
+
+200
+
+40
+
+150
+
+30
+20
+
+100
+
+10
+
+50
+
+0
+sep-15
+
+sep-16
+
+Fuente: BCRA.
+
+sep-17
+
+sep-18
+
+sep-19
+
+sep-20
+
+sep-21
+
+sep-22
+
+sep-23
+
+0
+sep-22
+
+nov-22
+
+ene-23
+
+mar-23
+
+may-23
+
+jul-23
+
+sep-23
+
+Fuente: BCRA.
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 10
+
+8. Resumen normativo
+Fecha
+de emisión
+
+5-sep-23
+
+5-sep-23
+
+5-sep-23
+
+7-sep-23
+
+12-sep-23
+
+12-sep-23
+
+14-sep-23
+
+Norma
+
+Descripción
+
+Com. “A” 7833
+
+En función de las disposiciones adoptadas mediante el Decreto N° 443/23 (Programa Incremento Exportador), se modificaron ciertas normativas. Entre ellas, se destaca que se considera
+cumplimentada la obligación de ingresar y liquidar en el mercado de cambios el contravalor en
+divisas de los bienes exportados (encuadrados en este decreto) cuando se liquide al menos el
+75 % del valor facturado según la condición de venta pactada, siendo el 25% restante considerado
+de libre disponibilidad. En el mismo sentido, en la medida que los fondos sean destinados a financiar exportaciones de bienes encuadradas en el decreto, la obligación de ingresar y liquidar en el
+mercado de cambios los anticipos, prefinanciaciones y postfinanciaciones del exterior se considerará cumplimentada cuando se liquide al menos el 75 % del monto cobrado o desembolsado
+en el exterior.
+
+Com. “A” 7834
+
+Se ampliaron las operaciones que se pueden cursar a través del Sistema de Monedas Locales
+(SML) entre Argentina y Uruguay. En particular, se habilita a cursar pagos de operaciones de comercio de bienes y servicios (excepto los financieros) en monedas locales y también se admiten
+las transferencias por ayuda familiar y las clasificadas como jubilaciones y pensiones, cuando
+exista acuerdo bilateral suscripto entre los institutos previsionales de ambos países.
+
+Com. “A” 7835
+
+Con el objetivo de cumplir con el convenio entre el Banco Central del Uruguay (BCU) y el Banco
+Central de la República Argentina (BCRA) en lo relativo a las operaciones admitidas a ser cursadas
+por el Sistema de Pagos en Moneda Local (SML), se realizan las modificaciones correspondientes
+a la Comunicación “A” 6214.
+
+Com. “A” 7838
+
+Se dispuso que, si una firma accede al mercado de cambios, esa firma, su controlada o controlantes, sus directores y accionistas no pueden realizar operaciones de liquidación de activos en
+moneda extranjera, durante un lapso de 90 o 180 días, según el instrumento, previos y posteriores
+al acceso al mercado de cambios. Esta normativa señala que esa restricción ha operado siempre
+de manera directa o indirecta o por cuenta y orden de terceros.
+
+Com. “A” 7839
+
+Se tomaron medidas para cumplir con las disposiciones adoptadas mediante el Decreto N°
+463/23 (Sistema Integrado de Jubilaciones y Pensiones). Así, se dispuso que los bancos comerciales que posean clientes con “cuenta sueldo” que sean titulares de tarjetas de crédito emitidas
+por esas entidades, deberán acreditar en esas tarjetas de crédito los importes correspondientes
+a las financiaciones que se otorguen en el marco del decreto.
+Por el saldo acreditado y mientras exista saldo acreedor proveniente de esta financiación en la
+tarjeta de crédito, no se admitirán los adelantos de efectivo o transferencias de saldos acreedores
+de la tarjeta de crédito o su traspaso a una cuenta de depósito propia del titular o de un tercero.
+En caso de mora, podrán realizarse débitos en descubierto en cuentas corrientes bancarias que
+cuenten con autorización para girar en descubierto a efectos del recupero de las acreencias.
+
+Com. “A” 7840
+
+Establecer que las personas humanas beneficiarias del Sistema Integrado Previsional Argentino
+(SIPA) y las trabajadoras y los trabajadores aportantes al referido SIPA que reciban el financiamiento previsto en el Decreto N° 463/23 (Sistema Integrado de Jubilaciones y Pensiones) y no
+hayan cancelado su deuda, no podrán acceder al mercado de cambios para realizar compras de
+moneda extranjera para la formación de activos externos de residentes, remisión de ayuda familiar y por operaciones con derivados ni concertar ventas en el país con liquidación en moneda
+extranjera de títulos valores emitidos por residentes o canjes de títulos valores emitidos por
+residentes por activos externos o transferirlos a entidades depositarias del exterior o la adquisición en el país con liquidación en pesos de títulos valores emitidos por no residentes.
+
+Com. “A” 7842
+
+Se modificó la Comunicación "A" 7829, referida a las Letras Internas del Banco Central de la República Argentina en dólares liquidables en pesos por el Tipo de Cambio de Referencia Com. "A"
+3500 (LEDIV) a tasa cero. Así, se cambia la postura mínima de suscripción de LEDIV para Empresas Proveedoras de Bienes de Consumo Masivo participantes de los acuerdos voluntarios del
+Programa “Precios Justos”, tal que para las entidades que suscriban LEDIV por cuenta y orden
+de dichos clientes la postura mínima de las ofertas será anunciada oportunamente.
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 11
+
+14-sep-23
+
+20-sep-23
+
+20-sep-23
+
+28-sep-23
+
+28-sep-23
+
+Com. “A” 7843
+
+Se dispuso que, a partir del ciclo de facturación correspondiente a octubre de 2023, la tasa de
+interés de las operaciones de crédito de empresas emisoras que no sean entidades financieras
+no podrá superar en más del 25 % al promedio de tasas del sistema financiero para operaciones
+de préstamos personales sin garantía real que publique mensualmente el BCRA, elaborado sobre
+la base de información correspondiente al mes anterior teniendo en consideración lo previsto por
+el punto precedente.
+
+Com. “A” 7845
+
+Se incorporan, entre las financiaciones asociadas a las importaciones de bienes habilitadas para
+la aplicación de cobros de exportaciones de bienes, a las emisiones de títulos de deuda con
+registro público en el exterior o con registro público en el país denominados en moneda extranjera que contemplen que sus servicios serán pagaderos en el país o en el exterior, en la medida
+en que se cumplan ciertas condiciones detalladas en la normativa, relativas a la fecha de emisión
+y la aplicación de los fondos, entre otras. Además, se detallan las financiaciones que pueden ser
+utilizadas para concretar pagos anticipados de importaciones de bienes al proveedor del exterior
+y/o pagos en forma directa al proveedor de servicios de fletes de importaciones de bienes no
+incluidos en su condición de compra pactada.
+A su vez, se modificaron las condiciones que se deben cumplimentar para aplicar divisas de cobros de exportaciones de bienes a la cancelación de vencimientos de capital e intereses y las del
+requisito de ingreso y liquidación de las divisas de las financiaciones mencionadas.
+Finalmente, para las emisiones de títulos de deudas detalladas en la normativa se admitirá que
+los fondos originados en el cobro de exportaciones de bienes y servicios del deudor sean acumulados en cuentas del exterior y/o el país destinadas a garantizar la cancelación de los vencimientos de la deuda emitida, opción que estará disponible hasta alcanzar el 125 % del capital e intereses a abonar en el mes corriente y los siguientes seis meses calendario.
+
+Com. “A” 7846
+
+Se dispuso que, a partir del 21 de septiembre del 2023, las personas humanas o jurídicas residentes que sean exportadores de bienes de acuerdo con lo previsto en el Decreto N° 443/23
+(Programa Incremento Exportador) podrán, por hasta el monto en pesos proveniente de la liquidación de divisas que se concrete en el marco del decreto, depositar en las “Cuentas especiales para exportadores” o suscribir, a través de una entidad financiera, “Letras Internas del
+Banco Central de la República Argentina en dólares y liquidables en pesos por el Tipo de Cambio de Referencia (LEDIV) a tasa cero”.
+
+Com. “A” 7848
+
+Se prorrogó hasta el 31 de marzo de 2024 la Línea de Financiamiento para la Inversión Productiva (LFIP), tal que las entidades financieras alcanzadas deberán mantener un saldo de financiaciones dentro de esta línea que sea equivalente, como mínimo, al 7,5% de sus depósitos del sector
+privado no financiero en pesos, calculado en función del promedio mensual de saldos diarios a
+septiembre de 2023.
+En el caso de prefinanciaciones de exportaciones, financiaciones de exportaciones y/o financiación de importaciones de insumos y/o bienes de capital –excluidos los servicios–, el importe a
+imputar no podrá superar el aumento que resulte de considerar el promedio de los incrementos
+en los saldos diarios que se registren entre el 1 de octubre de 2023 y el 31 de marzo de 2024,
+respecto del registrado al 12 de noviembre de 2020 para el cupo 2023/2024 –aplicando a este
+último el tipo de cambio del 30 de septiembre de 2023–. Los saldos de prefinanciaciones y financiaciones incrementales del cupo 2023/2024 se considerarán al tipo de cambio del día del ingreso
+de los fondos del exterior.
+
+Com. “A” 7850
+
+Se dispuso, para las compras que se efectúen a partir del 15 de octubre, que las estaciones de
+servicio que sean micro o pequeñas empresas o cuyo titular sean personas humanas tengan
+acreditado en cinco días hábiles el importe de las ventas efectuadas en un pago con tarjeta de
+crédito, en lugar de los ocho que regía la norma hasta el momento. Las entidades financieras no
+podrán cargar a los comercios adheridos interés ni comisión vinculado al plazo de liquidación
+señalado. Tampoco deberán impedir ni dificultar de ninguna manera la modalidad de consumo
+en un pago con esas tarjetas.
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 12
+
+28-sep-23
+
+28-sep-23
+
+Com. “A” 7851
+
+Se permite el acceso al mercado de cambios para realizar pagos de importaciones de bienes a
+operaciones asociadas a una declaración SIRA antes del plazo previsto en tal declaración,
+cuando se trate de pagos de importaciones de bienes realizados por el sector público nacional,
+organizaciones empresariales en donde el Estado Nacional tenga participación mayoritaria en el
+capital o en la formación de las decisiones societarias y los fideicomisos constituidos con aportes del sector público nacional, siempre que se constate que corresponde a una operación respaldada por una declaración SIRA que obtuvo el estado “SALIDA” y a la cual se le asignó un
+plazo de 0 (cero) días corridos; o que no requiera una declaración SIMI o SIRA en estado “SALIDA” para el registro de ingreso aduanero de los bienes.
+
+Com. “A” 7852
+
+Se dispuso que las empresas podrán concretar aportes de capital o ingresar al país deuda financiera a través del mercado de capitales cuando el repago de esas liquidaciones de divisas
+también se realice a través del mercado de capitales. Esta medida alcanza a la liquidación de
+bonos, obligaciones negociables y repatriaciones de capital y rentas asociadas a las inversiones
+directas que ingresen a partir de octubre. Las empresas que usen esta forma de ingreso deberán
+hacerlo con la condición de que los pagos de capital o el repago de los aportes sean como mínimo a un año de plazo y, en el caso de obligaciones negociables colocadas en el mercado local, tengan dos años de gracia. En estos casos, no habrá incompatibilidad para acceder al mercado de cambio para concretar operaciones de comercio exterior.
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 13
+
+9. Indicadores monetarios y financieros
+Cifras en millones, expresadas en la moneda de origen. Cifras provisorias y sujetos a revisión.
+Promedios mensuales
+
+Variaciones porcentuales promedio de sep-23
+
+Principales variables monetarias vinculadas al BCRA
+
+mensual
+sep-23
+
+Base monetaria
+
+ago-23
+
+jul-23
+
+dic-22
+
+% del PIB
+
+acumulado en 2023
+
+interanual
+
+sep-22
+Nominal s.o.
+
+Real s.e.
+
+Nominal s.o.
+
+Real s.e.
+
+Nominal
+
+Real
+
+sep-23
+
+dic-22
+
+6.532.999
+
+6.422.707
+
+6.128.916
+
+4.781.929
+
+4.179.909
+
+1,7%
+
+-8,5%
+
+1,7%
+
+-32,9%
+
+56,3%
+
+-35,4%
+
+3,4%
+
+4,6%
+
+5.267.570
+
+5.188.683
+
+4.918.975
+
+3.767.917
+
+3.171.405
+
+1,5%
+
+-8,3%
+
+1,5%
+
+-32,1%
+
+66,1%
+
+-31,4%
+
+2,7%
+
+3,6%
+
+Circulante en poder del público
+
+4.738.326
+
+4.634.935
+
+4.439.872
+
+3.361.661
+
+2.855.813
+
+2,2%
+
+-7,4%
+
+2,2%
+
+-31,5%
+
+65,9%
+
+-31,5%
+
+2,5%
+
+3,2%
+
+Efectivo en entidades financieras
+
+529.244
+
+553.748
+
+479.103
+
+406.256
+
+315.592
+
+-4,4%
+
+-15,7%
+
+-4,4%
+
+-37,4%
+
+67,7%
+
+-30,7%
+
+0,3%
+
+0,4%
+
+1.265.429
+
+1.234.023
+
+1.209.941
+
+1.014.012
+
+1.008.504
+
+2,5%
+
+-9,6%
+
+2,5%
+
+-40,0%
+
+25,5%
+
+-48,2%
+
+0,7%
+
+1,0%
+
+21.346.130
+
+19.479.195
+
+16.950.486
+
+10.076.065
+
+7.918.050
+
+9,6%
+
+-3,3%
+
+9,6%
+
+1,8%
+
+169,6%
+
+11,4%
+
+11,0%
+
+9,7%
+
+Pases Pasivos
+
+5.778.101
+
+5.148.609
+
+3.803.047
+
+2.004.090
+
+1.398.559
+
+12,2%
+
+-1,0%
+
+12,2%
+
+38,6%
+
+313,1%
+
+70,6%
+
+3,0%
+
+1,9%
+
+Stock de LELIQ
+
+14.772.232
+
+13.310.271
+
+12.353.763
+
+6.831.822
+
+5.289.805
+
+11,0%
+
+-2,1%
+
+11,0%
+
+3,9%
+
+179,3%
+
+15,3%
+
+7,6%
+
+6,6%
+
+Stock de LELIQ a 28 días
+
+14.772.232
+
+13.288.889
+
+12.298.524
+
+6.820.934
+
+5.285.251
+
+11,2%
+
+-2,0%
+
+11,2%
+
+4,1%
+
+179,5%
+
+15,4%
+
+7,6%
+
+6,6%
+
+Stock de LELIQ a 180 días
+
+0
+
+21.382
+
+55.238
+
+10.888
+
+4.555
+
+-100,0%
+
+-100,0%
+
+-100,0%
+
+-100,0%
+
+-100,0%
+
+-100,0%
+
+0,0%
+
+0,0%
+
+Stock de NOTALIQ
+
+37.283
+
+116.691
+
+172.093
+
+1.110.688
+
+1.165.378
+
+-68,0%
+
+-71,8%
+
+-68,0%
+
+-98,4%
+
+-96,8%
+
+-98,7%
+
+0,0%
+
+1,1%
+
+Stock de LEDIV
+
+676.680
+
+821.470
+
+554.601
+
+76.058
+
+20.626
+
+-17,6%
+
+-27,3%
+
+-17,6%
+
+327,7%
+
+3180,8%
+
+1255,1%
+
+0,4%
+
+0,1%
+
+Stock de LEGAR
+
+81.834
+
+82.154
+
+66.982
+
+53.408
+
+43.682
+
+-0,4%
+
+-12,1%
+
+-0,4%
+
+-26,3%
+
+87,3%
+
+-22,6%
+
+0,0%
+
+0,1%
+
+27.490
+
+25.132
+
+26.140
+
+40.650
+
+37.174
+
+9,4%
+
+-
+
+9,4%
+
+-
+
+-26,1%
+
+-
+
+5,0%
+
+6,8%
+
+Circulación monetaria
+
+Cuenta corriente en el BCRA
+Pasivos Remunerados del BCRA (VN $)
+
+Reservas internacionales del BCRA en dólares
+
+Factores de variación promedio mensual
+
+Mensual
+
+Trimestral
+
+Acumulado 2023
+
+Interanual
+
+Nominal
+
+Contribución
+
+Nominal
+
+Contribución
+
+Nominal
+
+Contribución
+
+Nominal
+
+Contribución
+
+110.292
+
+1,7%
+
+929.156
+
+16,6%
+
+1.751.070
+
+36,6%
+
+2.353.090
+
+56,3%
+
+Compra de divisas al sector privado y otros
+
+360.156
+
+5,6%
+
+428.996
+
+7,7%
+
+638.448
+
+13,4%
+
+1.369.613
+
+32,8%
+
+Compra de divisas al Tesoro Nacional
+
+-35.607
+
+-0,6%
+
+-1.082.255
+
+-19,3%
+
+-1.572.872
+
+-32,9%
+
+-1.707.458
+
+-40,8%
+
+Adelantos Transitorios y Transferencia de Utilidades al Gob. Nac.
+
+-330.645
+
+-5,1%
+
+1.005.067
+
+17,9%
+
+1.698.000
+
+35,5%
+
+1.698.000
+
+40,6%
+
+Otras operaciones de sector público
+
+-342.833
+
+-5,3%
+
+-218.953
+
+-3,9%
+
+-379.945
+
+-7,9%
+
+-232.083
+
+-5,6%
+
+Instrumentos de regulación monetaria
+
+-158.762
+
+-2,5%
+
+-765.675
+
+-13,7%
+
+-1.105.635
+
+-23,1%
+
+-1.641.709
+
+-39,3%
+
+Otros
+
+617.984
+
+9,6%
+
+1.561.977
+
+27,9%
+
+2.473.074
+
+51,7%
+
+2.866.728
+
+68,6%
+
+2.358
+
+9,4%
+
+-4.441
+
+-13,9%
+
+-13.160
+
+-32,4%
+
+-9.684
+
+-26,1%
+
+Base monetaria
+
+Reservas Internacionales del BCRA
+Compra de divisas
+
+975
+
+3,9%
+
+458
+
+1,4%
+
+-669
+
+-1,6%
+
+1.858
+
+5,0%
+
+Organismos internacionales 5
+
+3.411
+
+13,6%
+
+252
+
+0,8%
+
+-2.752
+
+-6,8%
+
+-2.420
+
+-6,5%
+
+Otras operaciones del sector público
+
+-579
+
+-2,3%
+
+898
+
+2,8%
+
+-1.296
+
+-3,2%
+
+-1.458
+
+-3,9%
+
+Efectivo mínimo
+
+-500
+
+-2,0%
+
+-1.241
+
+-3,9%
+
+-2.419
+
+-6,0%
+
+-1.882
+
+-5,1%
+
+-14,8%
+
+-5.782
+
+-15,6%
+
+Resto (incl. valuación tipo de cambio)
+-950
+-3,8%
+-4.808
+-15,1%
+-6.025
+Nota: El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+5 No incluye al Banco de Desarrollo de América Latina (CAF) ni al Banco Centroamericano de Integración Económica (BCIE).
+
+Requerimiento e Integración de Efectivo Mínimo
+
+sep-23
+
+ago-23
+
+jul-23
+
+% de depósitos totales en pesos
+
+Moneda Nacional
+Exigencia neta de deducciones
+
+17,0
+
+17,3
+
+Integración en cuentas corrientes
+
+3,8
+
+4,0
+
+17,7
+4,2
+
+Integración LELIQ
+
+31,2
+
+31,1
+
+31,7
+
+Integración BOTE 2027
+
+3,4
+
+3,6
+
+3,8
+
+Integración Resto Títulos Públicos
+
+16,1
+
+15,3
+
+16,8
+
+Moneda Extranjera
+
+% de depósitos totales en moneda extranjera
+
+Exigencia
+
+24,0
+
+24,0
+
+24,0
+
+Integración (incluye defecto de aplicación de recursos)
+
+54,6
+
+56,0
+
+56,4
+
+Posición (1)
+
+30,6
+
+32,0
+
+32,4
+
+(1) Posición = Integración - Exigencia
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 14
+
+Cifras en millones, expresadas en la moneda de origen. Cifras provisorias y sujetos a revisión.
+Promedios mensuales
+Principales variables monetarias y del sistema financiero
+
+sep-23
+
+ago-23
+
+jul-23
+
+Variaciones porcentuales promedio de sep-23
+dic-22
+
+sep-22
+
+Mensual
+
+% del PIB4
+
+Acumulado en 2023
+
+Interanual
+
+Nominal s.o.
+
+Real s.e.
+
+Nominal s.o.
+
+Real s.e.
+
+Nominal
+
+Real
+
+sep-23
+
+dic-22
+
+Segmento en moneda doméstica
+Depósitos Totales del sector no financiero en pesos 1
+
+33.375.778
+
+31.002.522
+
+28.326.662
+
+18.248.097
+
+15.077.992
+
+7,7%
+
+-4,6%
+
+7,7%
+
+-11,5%
+
+121,4%
+
+-8,6%
+
+17,3%
+
+17,6%
+
+27.283.449
+
+25.560.194
+
+23.359.209
+
+15.170.436
+
+12.257.114
+
+6,7%
+
+-5,4%
+
+6,7%
+
+-12,8%
+
+122,6%
+
+-8,1%
+
+14,2%
+
+14,6%
+
+Depósitos a la vista del sector privado
+
+13.021.083
+
+11.946.657
+
+10.821.154
+
+7.305.131
+
+5.799.706
+
+9,0%
+
+-3,5%
+
+9,0%
+
+-8,2%
+
+124,5%
+
+-7,3%
+
+6,8%
+
+6,7%
+
+No Remunerados (Transaccionales)
+
+8.544.042
+
+8.003.543
+
+7.578.462
+
+5.375.548
+
+4.223.606
+
+6,8%
+
+-5,3%
+
+6,8%
+
+-15,8%
+
+102,3%
+
+-16,4%
+
+4,5%
+
+4,8%
+
+Remunerados
+
+4.477.041
+
+3.943.114
+
+3.242.692
+
+1.929.583
+
+1.576.099
+
+13,5%
+
+0,1%
+
+13,5%
+
+11,5%
+
+184,1%
+
+17,3%
+
+2,3%
+
+1,9%
+
+433
+
+553
+
+465
+
+132
+
+22
+
+-21,8%
+
+-30,6%
+
+-21,8%
+
+50,0%
+
+1877,5%
+
+716,8%
+
+0,0%
+
+Depósitos a plazo fijo y otros del sector privado
+
+14.262.366
+
+13.613.537
+
+12.538.055
+
+7.865.305
+
+6.457.409
+
+4,8%
+
+-7,1%
+
+4,8%
+
+-16,8%
+
+120,9%
+
+-8,8%
+
+7,3%
+
+7,9%
+
+Plazo fijo
+
+13.924.331
+
+13.291.388
+
+12.233.440
+
+7.642.488
+
+6.272.320
+
+4,8%
+
+-7,0%
+
+4,8%
+
+-16,5%
+
+122,0%
+
+-8,3%
+
+7,1%
+
+7,7%
+
+No Ajustables por CER/UVA/Tipo de cambio
+
+13.595.218
+
+12.951.392
+
+11.877.961
+
+7.241.211
+
+5.842.456
+
+5,0%
+
+-6,9%
+
+5,0%
+
+-14,0%
+
+132,7%
+
+-3,9%
+
+7,0%
+
+7,3%
+
+Ajustables por CER/UVA
+
+268.670
+
+280.901
+
+302.753
+
+359.936
+
+390.766
+
+-4,4%
+
+-15,1%
+
+-4,4%
+
+-65,8%
+
+-31,2%
+
+-71,6%
+
+0,1%
+
+0,4%
+
+Tradicionales
+
+130.351
+
+132.989
+
+136.669
+
+156.519
+
+195.553
+
+-2,0%
+
+-13,0%
+
+-2,0%
+
+-61,8%
+
+-33,3%
+
+-72,5%
+
+0,1%
+
+0,2%
+
+Precancelables
+
+138.319
+
+147.911
+
+166.084
+
+203.417
+
+195.212
+
+-6,5%
+
+-17,0%
+
+-6,5%
+
+-68,8%
+
+-29,1%
+
+-70,7%
+
+0,1%
+
+0,2%
+
+60.444
+
+59.096
+
+52.726
+
+41.340
+
+39.098
+
+2,3%
+
+-9,2%
+
+2,3%
+
+-33,0%
+
+54,6%
+
+-36,1%
+
+0,0%
+
+0,0%
+
+Otros depósitos
+
+338.035
+
+322.149
+
+304.615
+
+222.818
+
+185.089
+
+4,9%
+
+-7,4%
+
+4,9%
+
+-27,1%
+
+82,6%
+
+-24,6%
+
+0,2%
+
+0,2%
+
+Depósitos del sector público 2
+
+6.092.329
+
+5.442.328
+
+4.967.453
+
+3.077.661
+
+2.820.878
+
+11,9%
+
+-1,3%
+
+11,9%
+
+-4,8%
+
+116,0%
+
+-10,8%
+
+3,2%
+
+3,0%
+
+M2 Total
+
+19.985.858
+
+18.585.808
+
+16.989.310
+
+11.869.262
+
+9.701.371
+
+7,5%
+
+-4,5%
+
+7,5%
+
+-15,0%
+
+106,0%
+
+-14,9%
+
+10,4%
+
+11,0%
+
+M3 Total
+
+38.334.525
+
+35.823.270
+
+32.916.271
+
+21.738.611
+
+18.056.735
+
+7,0%
+
+-5,1%
+
+7,0%
+
+-13,4%
+
+112,3%
+
+-12,3%
+
+19,9%
+
+20,6%
+
+M2 privado
+
+17.759.409
+
+16.581.592
+
+15.261.025
+
+10.666.792
+
+8.655.519
+
+7,1%
+
+-3,9%
+
+7,1%
+
+-15,9%
+
+105,2%
+
+-15,3%
+
+9,3%
+
+9,9%
+
+M2 privado transaccional3
+
+13.282.368
+
+12.638.478
+
+12.018.334
+
+8.737.209
+
+7.079.420
+
+5,1%
+
+-6,0%
+
+5,1%
+
+-22,1%
+
+87,6%
+
+-22,5%
+
+7,0%
+
+8,0%
+
+M3 privado
+
+32.021.775
+
+30.195.129
+
+27.799.081
+
+18.532.097
+
+15.112.928
+
+6,0%
+
+-5,4%
+
+6,0%
+
+-16,1%
+
+111,9%
+
+-12,5%
+
+16,6%
+
+17,8%
+
+Depósitos del sector privado
+
+Depósitos a la vista con ajuste por TCN
+
+DIVA
+
+Agregados monetarios
+
+Agregados monetarios privados
+
+Préstamos Totales al sector no financiero en pesos
+
+11.876.664
+
+11.103.805
+
+10.294.817
+
+6.765.414
+
+5.888.095
+
+7,0%
+
+-6,0%
+
+7,0%
+
+-13,5%
+
+101,7%
+
+-16,7%
+
+6,1%
+
+6,4%
+
+11.728.914
+
+10.978.041
+
+10.146.241
+
+6.694.118
+
+5.823.957
+
+6,8%
+
+-6,1%
+
+6,8%
+
+-13,6%
+
+101,4%
+
+-16,8%
+
+6,0%
+
+6,3%
+
+Adelantos
+
+1.237.549
+
+1.224.373
+
+1.175.152
+
+775.219
+
+625.165
+
+1,1%
+
+-7,8%
+
+1,1%
+
+-21,2%
+
+98,0%
+
+-18,2%
+
+0,6%
+
+0,7%
+
+Documentos
+
+3.610.136
+
+3.366.053
+
+3.017.843
+
+1.708.519
+
+1.509.223
+
+7,3%
+
+-6,2%
+
+7,3%
+
+3,1%
+
+139,2%
+
+-1,2%
+
+1,8%
+
+1,6%
+
+Hipotecarios
+
+483.631
+
+458.181
+
+437.870
+
+371.698
+
+360.605
+
+5,6%
+
+-6,8%
+
+5,6%
+
+-37,2%
+
+34,1%
+
+-44,6%
+
+0,3%
+
+0,4%
+
+Prendarios
+
+771.128
+
+725.165
+
+676.928
+
+458.905
+
+408.248
+
+6,3%
+
+-7,1%
+
+6,3%
+
+-19,6%
+
+88,9%
+
+-22,0%
+
+0,4%
+
+0,4%
+
+Personales
+
+1.594.390
+
+1.496.514
+
+1.424.332
+
+1.050.186
+
+932.531
+
+6,5%
+
+-6,3%
+
+6,5%
+
+-26,0%
+
+71,0%
+
+-29,4%
+
+0,8%
+
+1,0%
+
+Tarjetas de crédito
+
+3.506.842
+
+3.221.941
+
+2.941.493
+
+1.999.883
+
+1.686.943
+
+8,8%
+
+-5,1%
+
+8,8%
+
+-10,7%
+
+107,9%
+
+-14,1%
+
+1,8%
+
+1,8%
+
+Otros
+
+525.238
+
+485.814
+
+472.623
+
+329.708
+
+301.242
+
+8,1%
+
+-5,3%
+
+8,1%
+
+-23,4%
+
+74,4%
+
+-28,0%
+
+0,3%
+
+0,3%
+
+147.750
+
+125.765
+
+148.576
+
+71.296
+
+64.138
+
+17,5%
+
+3,6%
+
+17,5%
+
+-0,4%
+
+130,4%
+
+-4,9%
+
+0,1%
+
+0,1%
+
+17.110
+
+17.576
+
+17.835
+
+18.785
+
+17.454
+
+-2,7%
+
+-
+
+-2,7%
+
+-
+
+-2,0%
+
+-
+
+3,1%
+
+3,2%
+
+14.992
+
+15.230
+
+15.477
+
+15.686
+
+14.823
+
+-1,6%
+
+-
+
+-1,6%
+
+-
+
+1,1%
+
+-
+
+2,7%
+
+2,6%
+
+a la vista
+
+11.705
+
+11.877
+
+12.074
+
+11.937
+
+11.074
+
+-1,5%
+
+-
+
+-1,5%
+
+-
+
+5,7%
+
+-
+
+2,1%
+
+2,0%
+
+a plazo fijo y otros
+
+3.287
+
+3.353
+
+3.403
+
+3.749
+
+3.749
+
+-2,0%
+
+-
+
+-2,0%
+
+-
+
+-12,3%
+
+-
+
+0,6%
+
+0,6%
+
+2.118
+
+2.346
+
+2.358
+
+3.100
+
+2.631
+
+-9,7%
+
+-
+
+-9,7%
+
+-
+
+-19,5%
+
+-
+
+0,4%
+
+0,6%
+
+3.968
+
+3.937
+
+3.953
+
+3.645
+
+3.710
+
+0,8%
+
+-
+
+0,8%
+
+-
+
+6,9%
+
+-
+
+0,7%
+
+0,6%
+
+3.769
+
+3.743
+
+3.761
+
+3.491
+
+3.592
+
+0,7%
+
+-
+
+0,7%
+
+-
+
+4,9%
+
+-
+
+0,7%
+
+0,6%
+
+Documentos
+
+2.535
+
+2.561
+
+2.607
+
+2.273
+
+2.345
+
+-1,0%
+
+-
+
+-1,0%
+
+-
+
+8,1%
+
+-
+
+0,5%
+
+0,4%
+
+Tarjetas de Crédito
+
+219
+
+225
+
+223
+
+179
+
+261
+
+-2,5%
+
+-
+
+-2,5%
+
+-
+
+-15,9%
+
+-
+
+0,0%
+
+0,0%
+
+Resto
+
+1.016
+
+957
+
+931
+
+1.039
+
+987
+
+6,1%
+
+-
+
+6,1%
+
+-
+
+2,9%
+
+-
+
+0,2%
+
+0,2%
+
+198
+
+195
+
+193
+
+153
+
+118
+
+1,9%
+
+-
+
+1,9%
+
+-
+
+68,1%
+
+-
+
+0,0%
+
+0,0%
+
+Préstamos al sector privado no financiero
+
+Préstamos al sector público no financiero
+
+Segmento en moneda extranjera
+
+1
+
+Depósitos del sector no financiero en dólares
+Depósitos del sector privado no financiero en dólares
+
+Depósitos del sector público no financiero en dólares
+Préstamos al sector no financiero en dólares
+Préstamos al sector privado no financiero en dólares
+
+Préstamos al sector público no financiero en dólares
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros.
+2 Neto de la utilización de fondos unificados.
+3 Excluye respecto del M2 privado los depósitos a la vista remunerados.
+4 Se calcula en base a la serie sin estacionalidad del mes y al PIB sin estacionalidad estimado promedio móvil de 3 meses.
+Nota: Las definiciones de los agregados monetarios se pueden encontrar en el Glosario
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 15
+
+Tasas en porcentaje nominal anual (salvo especificación en contrario) y montos en millones. Promedios mensuales.
+Tasas de Interés de instrumentos de regulación monetaria
+
+sep-23
+
+TEA sep-23
+
+ago-23
+
+jul-23
+
+dic-22
+
+sep-22
+
+Pasivos 1 día
+
+111,00
+
+202,93
+
+102,61
+
+91,00
+
+70,00
+
+67,25
+
+Pasivos 1 día (FCI)
+
+94,35
+
+154,74
+
+87,22
+
+77,35
+
+52,50
+
+50,44
+
+Activos 1 día
+Tasa LELIQ a 28 días
+Tasa LELIQ a 180 días
+
+140,00
+118,00
+120,50
+
+304,44
+209,45
+157,48
+
+129,94
+109,19
+114,21
+
+116,00
+97,00
+105,50
+
+95,00
+75,00
+83,50
+
+91,50
+72,25
+79,75
+sep-22
+
+Tasas de pases BCRA
+
+sep-23
+
+TEA sep-23
+
+ago-23
+
+jul-23
+
+dic-22
+
+Tasas de pases entre terceros rueda REPO a 1 día
+
+Tasas de Interés del Mercado Interbancario
+
+90,47
+
+146,84
+
+87,77
+
+82,71
+
+66,63
+
+65,22
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+
+26.958
+
+13.054
+
+14.268
+
+7.500
+
+6.393
+
+Call en pesos (a 1 día hábil)
+Tasa
+
+105,68
+
+Monto operado
+
+20.650
+Tasas de Interés Pasivas
+
+187,28
+
+97,57
+
+85,43
+
+67,38
+
+63,85
+
+20.813
+
+18.007
+
+22.471
+
+24.289
+
+sep-23
+
+TEA sep-23
+
+ago-23
+
+jul-23
+
+dic-22
+
+sep-22
+
+93,17
+
+145,41
+
+86,11
+
+77,86
+
+57,46
+
+52,85
+
+Personas humanas hasta $1 millón (30-35 días)
+
+117,53
+
+207,09
+
+107,05
+
+96,66
+
+74,67
+
+71,98
+
+TM20 Total (más de $20 millones, 30-35 días)
+
+109,92
+
+186,42
+
+102,02
+
+89,48
+
+65,91
+
+63,66
+
+TM20 Bancos Privados (más de $20 millones, 30-35 días)
+
+110,90
+
+189,02
+
+102,72
+
+90,04
+
+66,48
+
+64,30
+
+BADLAR Total (más de $1 millón, 30-35 días)
+
+112,43
+
+193,10
+
+103,72
+
+92,16
+
+68,58
+
+65,97
+
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+113,84
+
+196,91
+
+104,59
+
+92,82
+
+69,45
+
+66,84
+
+108,93
+
+183,85
+
+101,19
+
+91,80
+
+71,00
+
+68,25
+
+sep-23
+
+TEA sep-23
+
+ago-23
+
+jul-23
+
+dic-22
+
+sep-22
+
+117,03
+
+221,68
+
+104,70
+
+97,34
+
+75,64
+
+68,50
+
+113,52
+
+207,41
+
+102,06
+
+91,70
+
+73,27
+
+69,63
+
+Documentos a sola firma
+
+104,70
+
+173,02
+
+92,78
+
+87,30
+
+61,64
+
+59,01
+
+Hipotecarios
+
+90,43
+
+139,23
+
+78,57
+
+75,93
+
+62,71
+
+49,10
+
+Prendarios
+
+78,83
+
+114,64
+
+69,74
+
+67,55
+
+51,52
+
+50,86
+
+Personales
+
+97,61
+
+155,72
+
+108,96
+
+103,13
+
+81,26
+
+78,34
+
+Tarjetas de crédito
+
+91,06
+
+140,64
+
+88,67
+
+84,21
+
+77,10
+
+59,53
+
+sep-23
+
+TEA sep-23
+
+ago-23
+
+jul-23
+
+dic-22
+
+sep-22
+
+Depósitos a plazo fijo en dólares (30 a 44 días)
+
+0,33
+
+0,33
+
+0,32
+
+0,33
+
+0,32
+
+0,34
+
+Documentos a sola firma en dólares
+
+6,94
+
+7,17
+
+4,75
+
+4,79
+
+5,44
+
+4,96
+
+sep-23
+
+Var. Mensual (%)
+
+ago-23
+
+jul-23
+
+dic-22
+
+sep-22
+
+350,00
+357,25
+
+8,82
+8,87
+
+321,62
+328,13
+
+266,05
+272,03
+
+172,45
+175,20
+
+143,13
+145,69
+
+70,85
+373,72
+
+8,03
+6,58
+
+65,58
+350,66
+
+55,48
+294,16
+
+32,92
+182,58
+
+27,33
+141,71
+
+Depósitos a la Vista
+Remunerados
+Plazo Fijo
+
+Tasa de precancelación de depósitos en UVA
+Tasas de Interés Activas
+Préstamos al sector privado no financiero en pesos
+Adelantos en cuenta corriente
+1 a 7 días —con acuerdo a empresas— más de $10 millones
+
+Tasas de interés del segmento en moneda extranjera
+
+Tipo de Cambio
+TCN peso/ dólar
+Mayorista (Com. "A" 3.500)
+Minorista1
+TCN peso/ real
+TCN peso/ euro
+ITCNM
+
+2.312,02
+
+7,68
+
+2.147,22
+
+1.801,99
+
+1.116,28
+
+911,77
+
+ITCRM
+
+101,83
+
+-3,66
+
+105,69
+
+96,67
+
+93,21
+
+89,21
+
+1 El Tipo de Cambio Minorista de Referencia ofrecido en la Ciudad Autónoma de Buenos Aires se calcula considerando los tipos de cambio comprador y vendedor anotados por las entidades adheridas, ponderados por su
+participación en el mercado minorista. (Comunicación "B " 9791)
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 16
+
+Glosario
+ANSES: Administración Nacional de Seguridad Social.
+AFIP: Administración Federal de Ingresos Públicos.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35
+días de plazo.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en el BCRA.
+CC BCRA: Depósitos en cuenta corriente en el BCRA.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEG: Derechos Especiales de Giro.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+FCI: Fondo Común de Inversión.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales.
+IPC: Índice de Precios al Consumidor.
+ITCNM: Índice de Tipo de Cambio Nominal Multilateral.
+ITCRM: Índice de Tipo de Cambio Real Multilateral.
+LEBAC: Letras del Banco Central.
+LELIQ: Letras de Liquidez del BCRA.
+LFIP: Línea de Financiamiento a la Inversión Productiva.
+M2 Total: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en
+pesos y los depósitos a la vista en pesos del sector público y privado no financiero.
+M2 privado: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en
+pesos y los depósitos a la vista en pesos del sector privado no financiero.
+M2 privado transaccional: Medios de pago, comprende el circulante en poder del público, los cheques
+cancelatorios en pesos y los depósitos a la vista no remunerados en pesos del sector privado no financiero.
+M3 Total: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques
+cancelatorios en pesos y el total de depósitos en pesos del sector público y privado no financiero.
+M3 privado: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques
+cancelatorios en pesos y el total de depósitos en pesos del sector privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+MM: Money Market.
+n.a.: nominal annual.
+e.a.: efectiva anual.
+NOCOM: Notas de Compensación de efectivo.
+ON: Obligación Negociable.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+PSP: Proveedor de Servicios de Pago.
+p.p.: Puntos porcentuales.
+MiPyMEs: Micro, Pequeñas y Medianas Empresas.
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 17
+
+ROFEX: Mercado a término de Rosario.
+s.e.: sin estacionalidad.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+SIMPES: Sistema Integral de Monitoreo de Pagos al Exterior de Servicios.
+TCN: Tipo de Cambio Nominal.
+TIR: Tasa Interna de Retorno.
+TM20: Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35
+días de plazo.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo.
+
+Informe Monetario Mensual | Septiembre de 2023 | BCRA | 18
+
+

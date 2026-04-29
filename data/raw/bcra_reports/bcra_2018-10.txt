@@ -1,0 +1,2151 @@
+Informe Monetario Mensual
+Octubre de 2018
+
+Informe Monetario Mensual
+Octubre 2018
+
+1. Síntesis
+
+
+A partir de octubre comenzó a implementarse el nuevo marco de política monetaria. El BCRA se comprometió
+a no aumentar el saldo de la base monetaria por encima del nivel promedio que presentó en septiembre ($1,271
+billones). En octubre se cumplió con la meta establecida: el saldo promedio mensual de la base monetaria
+resultó $1,252 billones, 1,5% por debajo del nivel de septiembre
+
+
+
+La instrumentación del nuevo marco se realiza mediante subastas diarias de LELIQ, en las que diariamente se
+anuncia un monto indicativo de colocación y la tasa de interés mínima. La cantidad de LELIQ adjudicada determina la expansión diaria de la base monetaria y la tasa de interés de corte. A fin de octubre, la tasa promedio
+resultante de la colocación de las LELIQ se ubicó en 68%, frente al 65% que había sido fijado a fines de septiembre.
+
+
+
+Para absorber la expansión asociada a la continuación del proceso de desarme de LEBAC, en octubre el BCRA
+dispuso un aumento de 3 p.p. de los requisitos de efectivo mínimo sobre los depósitos en pesos, que pueden
+integrarse con LELIQ.
+
+
+
+También dispuso que el aumento de la exigencia de encaje correspondiente al crecimiento de los depósitos a
+plazo pueda integrarse completamente con LELIQ. Esto favoreció el traspaso de la tasa de LELIQ hacia la de
+plazo fijos. La TM20 de bancos privados promedió 53,8% en octubre, 10,2 p.p. por encima de septiembre,
+mientras que la BADLAR de bancos privados promedió 50,7%, 8,9 p.p. más que el mes pasado.
+
+
+
+Los mejores rendimientos propiciaron que los depósitos a plazo pasaran de un crecimiento nominal promedio
+mensual de 3,5% en el trimestre julio-septiembre a 10,5% en octubre. Parte de este crecimiento estuvo nutrido
+por los fondos liberados de la renovación parcial de las LEBAC y también por parte de las colocaciones que
+antes estaban a la vista.
+
+
+
+Los préstamos en pesos al sector privado continuaron con la tendencia descendente que vienen mostrando
+desde mediados de año. En términos reales y ajustados por estacionalidad, presentaron una caída de 5,3% en
+octubre, observándose una disminución generalizada en todas las líneas de crédito. La evolución de los préstamos a las empresas (no agropecuarias) tuvo como correlato el desarme de parte de su posición en divisas,
+lo que refleja la sustitución de fuentes de fondeo.
+
+El cierre estadístico de este informe fue el 7 de noviembre de 2018.
+Todas las cifras son provisorias y están sujetas a revisión.
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA
+
+Informe Monetario | Octubre de 2018 | BCRA | 1
+
+2. Base monetaria
+A partir de octubre, el Banco Central adoptó un nuevo esquema de política monetaria, de estricto
+control de agregados monetarios. Específicamente, se comprometió a no aumentar el nivel de la
+base monetaria1 respecto al promedio mensual de septiembre ($1,271 billones) hasta junio de
+2019.23 En octubre se cumplió con la meta establecida: el saldo promedio mensual de la base monetaria resultó $1,252 billones, 1,5% inferior al nivel de septiembre (ver Gráfico 2.1).
+
+Gráfico 2.1
+
+Gráfico 2.2
+Base Monetaria
+
+miles de
+millones de $
+
+miles de
+millones de $
+250
+
+(saldo promedio mensual)
+
+1.500
+1.400
+
+Observado
+
+1.300
+
+Meta
+
+200
+Otras
+contrapartes
+
+150
+100
+
+1.200
+
+50
+
+1.100
+
+0
+
+Bancos
+
+-50
+
+1.000
+
+Integración de
+Encajes
+
+-100
+
+900
+
+-150
+
+800
+
+-200
+
+700
+600
+dic-16
+
+Factores de Variación de la Base Monetaria
+octubre- flujos promedio
+
+"Arrastre" de
+operaciones de
+septiembre
+
+-250
+
+jun-17
+
+dic-17
+
+jun-18
+
+dic-18
+
+jun-19
+
+Fuente: BCRA
+
+Compras Compras
+de US$ de US$
+al S. Priv. al TN
+
+AT y
+Util.
+
+Pases LEBAC
+y LELIQ
+
+Otros
+
+BM
+
+Circ. en
+Púb.
+
+CC
+BCRA
+
+Efectivo
+
+Fuente: BCRA
+
+La reducción mensual de la base monetaria estuvo compuesta por las disminuciones del circulante
+en poder del público ($11.500 millones; 1,7%) y, en menor medida, de las reservas bancarias no
+remuneradas, que incluyen los saldos de las cuentas corrientes de las entidades financieras en el
+Banco Central y el efectivo en entidades financieras (ver gráfico 2.2). En particular, la ausencia de
+crecimiento del efectivo en bancos estuvo relacionada con la posibilidad –vigente a partir de octubre– de que las entidades financieras usen sus saldos de efectivo en pesos no afectados a la compensación interbancaria para comprar Notas de Compensación de Efectivo (NOCOM). 4 Estos títulos,
+de 30 días de plazo, devengan una tasa de interés equivalente a 1/5 de la tasa de LELIQ. El saldo de
+NOCOM promedió $1.800 millones en octubre.
+Los saldos de las cuentas corrientes de las entidades financieras en el BCRA cayeron 1,6% ($8.400
+millones). Los principales factores que contribuyeron a su disminución fueron las modificaciones
+en los requisitos de efectivo mínimo y el considerable cambio en la composición de los depósitos
+en favor de las colocaciones a plazo –tanto de las del sector privado como de las del sector público–
+y en detrimento de los mantenidos a la vista.
+Los cambios de encajes incluyeron el aumento de 3 p.p. de los coeficientes de encajes sobre los
+depósitos en pesos, integrables con LELIQ5, destinado principalmente a contrarrestar el efecto mo-
+
+1 Incluye el circulante en poder del público, el efectivo en bancos en pesos y las cuentas corrientes en pesos de las entidades financieras en el BCRA.
+2 Ver http://www.bcra.gob.ar/Noticias/presentacion-plan-monetario.asp.
+
+3 Para evitar una contracción monetaria excesiva, la base monetaria estará ajustada por el efecto estacional de diciembre y junio.
+4 Comunicación “B” 11.760.
+
+5 También se pueden integrar con NOBAC, pero este tipo de instrumentos no fue emitido en los últimos meses.
+
+Informe Monetario | Octubre de 2018 | BCRA | 2
+
+netario expansivo asociado a la continuación del proceso de desarme del stock de LEBAC; y la incorporación de la posibilidad de integrar el total del encaje marginal –correspondiente al aumento
+neto– de los depósitos a plazo en pesos con LELIQ. Esta última medida favoreció el traspaso desde
+la tasa que los bancos obtienen por sus tenencias de LELIQ hacia las que pagan a sus depositantes
+y se tradujo en la aceleración del crecimiento de los depósitos a plazo en pesos del sector privado
+hasta 10,5% mensual (ver Agregados monetarios amplios y tasas de interés pasivas). De este modo,
+en octubre, la expansión monetaria vinculada a la reducción del saldo de LEBAC fue compensada
+principalmente por el aumento del stock de las LELIQ, destinado fundamentalmente a integrar los
+requisitos de encajes. (ver Gráfico 2.2).
+La colocación de LELIQ –el mecanismo elegido para instrumentar el control de los agregados monetarios– se realizó mediante subastas diarias, en las que se anuncia el monto indicativo a colocar
+y la tasa de interés mínima de adjudicación. A partir de la tasa de interés de 65% que estaba vigente
+para las LELIQ a fines de septiembre, las tasas de interés promedio ponderadas por montos de las
+licitaciones aumentaron durante la primera semana de octubre, hasta 73,5%, y luego comenzaron a
+descender, especialmente tras la liberación de fondos resultante de la renovación parcial del vencimiento de LEBAC, hasta alcanzar a 68% al término del mes. A su vez, en la medida en que los participantes incorporaron gradualmente la información de los sucesivos resultados, las ofertas se concentraron en intervalos más reducidos de tasas de interés (ver Gráfico 2.3).
+Las tasas de interés de los mercados de préstamos interfinancieros se alinearon con las resultantes
+de las licitaciones de LELIQ: mientras que la de las operaciones de call a 1 día hábil finalizó octubre
+en 67,2%, 5,4 p.p. por arriba del valor registrado a fin del mes anterior, la tasa de interés promedio
+de las operaciones a 1 día hábil entre entidades financieras en el mercado de pases se ubicó al
+cierre del mes en 60,7%, completando un aumento mensual de 6,5 p.p. La distribución de las operaciones entre los distintos canales mediante los que se reasigna la liquidez entre terceros (sin incluir
+al BCRA) también comenzó a reflejar la consolidación gradual de las LELIQ como el principal instrumento de administración de la liquidez. En octubre, el monto negociado en el mercado secundario
+de LELIQ aumentó, mientras que los montos operados en los mercados de pases y call disminuyeron
+(ver Gráfico 2.4).
+Gráfico 2.4
+
+Gráfico 2.3
+TNA; %
+100
+95
+90
+
+75
+
+Posturas aceptadas
+
+Posturas rechazadas
+
+Tasa de corte
+
+Tasa promedio
+
+70
+65
+60
+
+85
+
+55
+
+80
+
+50
+
+75
+
+45
+40
+
+70
+
+35
+
+65
+
+Repo entre terceros a 1 día
+
+Call a 1 día
+
+Tasa de Política Monetaria
+
+miles de Monto promedio diario negociado
+millones de $
+Repo entre terceros
+Call
+LELIQ
+
+16
+14
+12
+10
+8
+6
+4
+2
+0
+
+0,6
+
+0,8
+
+7,3
+
+3,0
+
+7,0
+
+6,6
+
+6,9
+
+5,4
+
+4,2
+
+ago-18
+
+sep-18
+
+oct-18
+
+30
+
+60
+
+25
+
+55
+
+20
+
+50
+01-Oct
+Fuente: BCRA
+
+Tasas de Interés en Pesos
+
+TNA, %
+
+Tasas de interés de las licitaciones de LELIQ
+
+08-Oct
+
+16-Oct
+
+23-Oct
+
+30-Oct
+
+15
+ene-17
+abr-17
+Fuente: BCRA
+
+jul-17
+
+oct-17
+
+ene-18
+
+abr-18
+
+jul-18
+
+oct-18
+
+Informe Monetario | Octubre de 2018 | BCRA | 3
+
+3. Agregados monetarios amplios y tasas de interés pasivas
+Debido a la mayor respuesta que habitualmente muestran los depósitos de mayores montos –que
+concentran las colocaciones de empresas– a los cambios en los rendimientos, las tasas pagadas
+en esos segmentos reflejaron más notoriamente el traspaso de los aumentos de la tasa de referencia hacia las que obtuvieron los depositantes (ver Gráfico 3.1). No obstante, el comportamiento fue
+heterogéneo entre las diferentes entidades financieras, tal como se observa en la evolución de la
+dispersión de la TM 20 –tasa de interés por depósitos a plazo fijo de $20 millones o más, de 30 a
+35 días de plazo– de bancos privados, que en las últimas semanas reflejó la actitud más agresiva
+de algunos bancos en particular (ver Gráfico 3.2). Ello se tradujo en incipientes cambios en la distribución por entidad de la captación de fondos a plazo. En definitiva, la TM20 de bancos privados
+promedió 53,8% en octubre, 10,2 p.p. por encima de septiembre, mientras que la BADLAR –tasa de
+interés por depósitos a plazo fijo de $1 millón y más, de 30 a 35 días de plazo– de bancos privados
+promedió 50,7%, mostrando un incremento mensual de 8,9 p.p.
+Gráfico 3.2
+
+Gráfico 3.1
+TNA; %
+
+60
+56
+
+80
+
+PF de Personas Físicas hasta $100 mil (hasta 35 días)
+
+70
+
+TM20 Bcos. Priv
+
+52
+
+BADLAR Bcos. Privados
+
+TM20 y LELIQ
+
+%; TNA
+
+Tasas de Interés de Corto Plazo
+(Datos diarios)
+
+p.p.
+
+16
+
+Desvio tasa diaria TM20 (prom. movil 5 días; eje der.)
+TM20 Bancos privados
+Tasa LELIQ
+
+14
+
+60
+
+12
+
+50
+
+10
+
+40
+
+40
+
+8
+
+36
+
+30
+
+6
+
+20
+
+4
+
+10
+
+2
+
+48
+44
+
+32
+28
+24
+20
+01-jun-18
+
+01-jul-18
+
+01-ago-18
+
+01-sep-18
+
+01-oct-18
+
+Fuente: BCRA
+
+Esta evolución de las tasas de interés pasivas
+permitió que las entidades financieras captaran
+una elevada proporción de los fondos liberados
+tras la renovación parcial del vencimiento de
+LEBAC que estaba en manos de tenedores del
+sector privado no financiero y que también se
+produjera un traspaso de colocaciones a la
+vista hacia depósitos a plazo. En términos nominales, los plazos fijos en pesos del sector privado aceleraron su tasa de crecimiento mensual desde un promedio de 3,5% durante el trimestre julio-septiembre hasta 10,5% en octubre
+(ver Gráfico 3.3).
+
+0
+11-ene-18
+
+0
+11-mar-18
+
+11-may-18
+
+11-jul-18
+
+11-sep-18
+
+Fuente: BCRA
+
+Gráfico 3.3
+
+Informe Monetario | Octubre de 2018 | BCRA | 4
+
+El aumento de los depósitos a plazo del sector privado fue el que impulsó el crecimiento nominal
+mensual de 2,8% del M3 Privado.6 En cambio, tanto
+el circulante en poder del público como los depósitos la vista disminuyeron y explicaron la reducción mensual de 1,3% del M2 Privado, que acumula
+en los últimos doce meses una suba nominal de
+15,2%.7 Al considerar los saldos en términos reales
+y ajustados por estacionalidad, se comprueba que
+los agregados monetarios del sector privado mantuvieron la tendencia decreciente que vienen mostrando desde comienzos de este año. En particular, en octubre, el M2 privado disminuyó 4,8% (ver
+Gráfico 3.4), mientras que el M3 privado se redujo
+0,4%, a pesar del aumento real de los depósitos a plazo en pesos del sector privado.
+Gráfico 3.4
+
+En el segmento en moneda extranjera, el saldo total de depósitos finalizó octubre en US$30.800
+millones, con una reducción en las colocaciones del sector público que resultó parcialmente
+compensada por la suba de las del sector privado. Estas últimas crecieron US$230 millones a lo largo
+del mes, dejando atrás la trayectoria descendente que habían mostrado durante los días de mayor
+volatilidad cambiaria, entre fines de agosto y la primera quincena de septiembre.
+
+4. Préstamos al sector privado y tasas de interés activas
+Los préstamos en pesos al sector privado continuaron con la tendencia descendente que vienen
+mostrando desde mediados de año (ver Gráfico 4.1). En términos reales8 y ajustados por estacionaGráfico 4.1
+
+Gráfico 4.2
+Préstamos Pesos al Sec. Priv. - Real Sin Estacionalidad
+
+Préstamos en Pesos al Sector Privado
+
+Saldo promedio mensual
+
+miles de
+millones $
+
+Variación del saldo promedio mensual
+
+%
+
+%
+
+6
+
+1.900
+
+60
+Var. Mensual - Sin Estacionalidad
+
+5
+
+1.800
+
+50
+Var. i.a. (eje der.)
+
+1.700
+
+4
+
+40
+
+3
+
+30
+
+2
+
+20
+
+1
+
+10
+
+0
+
+0
+
+-1
+
+-10
+
+1.600
+
+1.500
+
+1.400
+
+1.300
+
+1.200
+
+oct-14
+Fuente: BCRA
+
+abr-15
+
+oct-15
+
+abr-16
+
+oct-16
+
+abr-17
+
+oct-17
+
+abr-18
+
+oct-18
+
+-2
+oct-14
+
+abr-15
+
+oct-15
+
+abr-16
+
+oct-16
+
+abr-17
+
+oct-17
+
+abr-18
+
+-20
+oct-18
+
+Fuente: BCRA
+
+lidad, presentaron una caída de 5,3% en octubre, observándose una disminución generalizada en
+6 M3 privado incluye el circulante en poder del público y el total de depósitos en pesos del sector privado no financiero.
+7 M2 privado incluye el circulante en poder del público y los depósitos a la vista en pesos del sector privado.
+
+8 Los valores en términos reales se calcularon con índices de inflación núcleo: se utilizaron las series de IPC Nacional de INDEC desde enero de 2017, entre
+
+mayo 2016 y diciembre de 2016 el IPC GBA de INDEC y entre julio 2012 y diciembre de 2015 el IPC de la Ciudad de Buenos Aires, base jul-11/jun-12.
+
+Informe Monetario | Octubre de 2018 | BCRA | 5
+
+todas las líneas de crédito. En términos nominales también registraron una disminución mensual,
+aunque en los últimos doce meses acumularon un aumento de 31,8% (ver Gráfico 4.2).
+En un contexto de aceleración de la inflación y depreciación del peso, los préstamos hipotecarios
+dejaron atrás el dinamismo que habían mostrado durante 2017 y hasta abril de este año, período de
+fuerte crecimiento de los préstamos denominados en UVA. Así, en octubre crecieron 1% en términos
+nominales, equivalente a una disminución de 3,2% ajustados por inflación y sin estacionalidad. Los
+créditos hipotecarios en UVA se otorgaron a una tasa de interés promedio ponderada por monto de
+6%, similar a la observada en el mes anterior.
+Por otra parte, en línea con la caída de las ventas
+en el mercado automotor observada a lo largo Gráfico 4.3
+Créditos Prendarios en pesos y Venta de Automotores
+$
+del año, los montos otorgados de créditos prendarios mostraron una nueva disminución mensual (ver Gráfico 4.3). A su vez, la participación
+de los denominados en UVA pasó de alrededor
+del 25% en los meses previos a más del 50% en
+octubre, ya que disminuyeron a una tasa menor
+que los otorgados a tasa fija. Los denominados
+en UVA se otorgaron a una tasa promedio de
+16,2% (+1.7 p.p. respecto a septiembre), mientras que los otorgados sin actualización por inflación se pactaron a una tasa promedio de
+29,5% (+4,6 p.p. en el mes). En este marco, el
+saldo de préstamos prendarios se mantuvo estable en términos nominales respecto a septiembre,
+lo que implicó que retrocediera 4,7% en términos reales y sin estacionalidad.
+miles de
+unidades
+
+millones
+500
+450
+400
+
+100
+
+Prendarios - Monto promedio diario real (precios de Oct-18; eje der.)
+
+90
+
+Venta de automotores a concesionarios
+
+80
+
+350
+
+70
+
+300
+
+60
+
+250
+
+50
+
+200
+
+40
+
+150
+
+30
+
+100
+
+20
+
+50
+oct-13
+
+10
+
+jun-14
+
+feb-15
+
+oct-15
+
+jun-16
+
+feb-17
+
+oct-17
+
+jun-18
+
+Fuente: BCRA y ADEFA.
+
+Entre las principales líneas destinadas mayormente a financiar a las empresas, ajustados por estacionalidad, los adelantos y los documentos registraron disminuciones en términos reales, de 9,6% y
+7,1%, respectivamente, y también en términos nominales. Las tasas de interés cobradas en estos
+segmentos dejaron de aumentar durante los últimos días del mes y, en particular, la de documentos
+a sola firma mostró un descenso, arrastrada por
+Gráfico 4.4
+operaciones puntuales (ver Gráfico 4.4). Los
+Tasas de interés Activas
+préstamos en pesos al sector privado continuaTNA; %
+78
+Documentos Descontados Préstamos Personales Documentos a Sola Firma
+ron con la tendencia descendente que vienen
+68
+mostrando desde mediados de año. En términos
+reales y ajustados por estacionalidad, presenta58
+ron una caída de 5,3% en octubre, observándose
+48
+una disminución generalizada en todas las líneas de crédito. La evolución de los préstamos
+38
+a las empresas no agropecuarias tuvo como co28
+rrelato el desarme de parte de su posición en di18
+visas, lo que refleja la sustitución de fuentes de
+ene-18 feb-18 mar-18 abr-18 may-18 jun-18 jul-18 ago-18 sep-18 oct-18
+fondeo.9
+Fuente: BCRA
+
+9 Ver Informe de la Evolución del Mercado de Cambios y Balance Cambiario: http://www.bcra.gob.ar/PublicacionesEstadisticas/Mercado_de_cambios.asp
+
+Informe Monetario | Octubre de 2018 | BCRA | 6
+
+En cuanto a los préstamos destinados mayormente a las familias, tanto las financiaciones con tarjetas de crédito como los préstamos personales siguieron disminuyendo en términos reales y ajustados por estacionalidad, con una caída de 3,3% y 4,1 mensual, en cada caso. En términos nominales, dichas líneas presentaron variaciones poco significativas.
+Por último, el saldo de los préstamos en dólares al sector privado disminuyó 2,3% (US$375 millones),
+ubicándose el saldo promedio del mes en US$15.780 millones. Los documentos a sola firma (principalmente prefinanciación de exportaciones) explicaron casi la totalidad de la caída del mes.
+
+5. Liquidez bancaria
+La combinación del aumento de los depósitos en pesos y la caída de los préstamos llevó a que en
+octubre aumentara la liquidez bancaria.10 Debido a los cambios en la instrumentación de la política
+monetaria y al aumento de los requisitos de encajes que pueden integrarse con las letras que emite
+el BCRA, el incremento estuvo conformado completamente por mayores tenencias de LELIQ. De este
+modo, continuó reduciéndose la liquidez voluntaria, que no está afectada a integración de encajes
+o destinada a cubrir las necesidades de efectivo en caja de las entidades financieras (ver Gráficos
+5.1 y 5.2)
+Gráfico 5.1
+
+Gráfico 5.2
+
+Var. de los activos y pasivos en pesos de las entidades fin.
+octubre, flujos promedio
+miles de
+millones de $
+200
+150
+100
+50
+0
+-50
+-100
+Prést. al Fin. al CC EfectivoLEBAC Pases LELIQ Dep. Dep. Dep. Otros
+S. Priv. S. Púb. BCRA
+S. Priv. S. Púb. No Res.
+Fuente: BCRA
+
+Por otra parte, la liquidez en moneda extranjera (suma del efectivo en bancos, la cuenta corriente
+de las entidades en el Banco Central, como porcentaje de los depósitos en dólares) registró una
+suba de 2,2 p.p. respecto al mes previo, promediando un 50,8% de los depósitos durante el mes de
+octubre. El incremento se explica por sendas subas de 1 p.p. en el efectivo en bancos y en las cuentas corrientes en el BCRA.
+
+10 Se define como la suma de las cuentas corrientes en el BCRA, el efectivo y las tenencias de LELIQ, LEBAC, bono 2020 y NOCOM; en porcentaje de los depó-
+
+sitos en pesos.
+
+Informe Monetario | Octubre de 2018 | BCRA | 7
+
+6. Reservas internacionales y mercado de divisas
+A partir de octubre, la implementación del nuevo régimen monetario restableció la estabilidad en el
+mercado cambiario. Así, el tipo de cambio peso/dólar estadounidense se movió hacia la baja dentro
+de la zona de no intervención cambiaria y finalizó el mes en 36,2, registrando una caída de 11,5%
+con respecto al nivel alcanzado el mes anterior (ver Gráfico 6.1). El tipo de cambio real se ubicó en
+niveles similares a los de mediados de 2010, al registrar una disminución de 15,3% en el transcurso
+de octubre (ver Gráfico 6.2).
+
+Gráfico 6.1
+
+Gráfico 6.2
+Índice de Tipo de Cambio Real Multilateral
+17-dic-15=100
+170
+160
+150
+140
+130
+120
+110
+
+124,3
+
+119,9
+107,6
+
+100
+90
+80
+70
+ago-07 dic-08 abr-10 ago-11 dic-12 abr-14 ago-15 dic-16 abr-18
+Fuente: BCRA en base a datos de INDEC, DPECSL, DEGCBA y Datastream
+
+Las reservas internacionales finalizaron octubre con un saldo de US$53.995 millones, lo que implicó
+un aumento de US$4.952 millones respecto al término de septiembre. Dicho incremento estuvo explicado por el desembolso del segundo tramo del programa stand-by acordado con el FMI.
+
+Informe Monetario | Octubre de 2018 | BCRA | 8
+
+7. Indicadores Monetarios y Financieros
+Cifras en millones, expresadas en la moneda de origen.
+Variaciones porcentuales
+promedio
+
+Promedios mensuales
+Principales variables monetarias y del sistema financiero
+oct-18
+
+sep-18
+
+dic-17
+
+oct-17
+
+Mensual
+
+Ultimos 12
+meses
+
+1.252.103
+748.146
+647.648
+100.498
+0,3
+503.957
+
+1.270.761
+758.377
+659.162
+99.215
+0,3
+512.384
+
+982.660
+741.724
+658.652
+83.071
+1,2
+240.936
+
+887.850
+675.524
+610.490
+65.034
+0,3
+212.326
+
+-1,5%
+-1,3%
+-1,7%
+1,3%
+3,0%
+-1,6%
+
+41,0%
+10,8%
+6,1%
+54,5%
+-24,2%
+137,4%
+
+Stock de Pases del BCRA
+Pasivos
+Activos
+
+7.899
+0
+
+10.374
+0
+
+63.989
+3.679
+
+66.637
+257
+
+-23,9%
+
+-88,1%
+
+Stock de LELIQ (en valor nominal)
+
+513.539
+
+320.495
+
+-
+
+-
+
+60,2%
+
+-
+
+Stock de LEBAC (en valor nominal)
+
+268.002
+
+496.706
+
+1.144.103
+
+1.109.942
+
+-46,0%
+
+-75,9%
+
+268.002
+29.102
+0
+
+496.706
+106.509
+0
+
+1.144.103
+365.366
+0
+
+1.109.942
+350.972
+0
+
+-46,0%
+-72,7%
+-
+
+-75,9%
+-91,7%
+-
+
+Reservas internacionales del BCRA
+
+48.952
+
+50.303
+
+55.582
+
+51.692
+
+-2,7%
+
+-5,3%
+
+Depósitos del sector privado y del sector público en pesos (1)
+Depósitos del sector privado
+
+2.483.952
+
+2.420.404
+
+1.746.325
+
+1.590.872
+
+2,6%
+
+56,1%
+
+1.728.361
+
+1.652.252
+
+1.377.906
+
+1.262.064
+
+4,6%
+
+36,9%
+
+338.093
+467.306
+847.504
+19.191
+56.267
+
+342.016
+471.229
+770.851
+13.393
+54.764
+
+307.609
+427.879
+587.942
+1.903
+52.573
+
+286.228
+364.299
+564.401
+1.132
+46.004
+
+-1,1%
+-0,8%
+9,9%
+43,3%
+2,7%
+
+18,1%
+28,3%
+50,2%
+1594,8%
+22,3%
+
+755.592
+
+768.152
+
+368.419
+
+328.809
+
+-1,6%
+
+129,8%
+
+30.856
+
+30.790
+
+30.536
+
+28.982
+
+0,2%
+
+6,5%
+
+1.576.467
+
+1.593.461
+
+1.321.449
+
+1.205.374
+
+-1,1%
+
+30,8%
+
+1.550.089
+165.566
+264.408
+207.146
+99.983
+422.295
+345.360
+45.330
+
+1.566.584
+173.750
+274.346
+205.160
+100.633
+420.892
+342.865
+48.938
+
+1.293.516
+130.466
+278.052
+122.762
+87.098
+347.638
+277.787
+49.713
+
+1.175.708
+118.736
+256.865
+101.506
+81.377
+319.821
+251.422
+45.981
+
+-1,1%
+-4,7%
+-3,6%
+1,0%
+-0,6%
+0,3%
+0,7%
+-7,4%
+
+31,8%
+39,4%
+2,9%
+104,1%
+22,9%
+32,0%
+37,4%
+-1,4%
+
+Base monetaria
+Circulación monetaria
+Billetes y Monedas en poder del público
+Billetes y Monedas en entidades financieras
+Cheques Cancelatorios
+Cuenta corriente en el BCRA
+
+En pesos
+En bancos
+
+En dólares
+
+Cuenta corriente (2)
+Caja de ahorro
+Plazo fijo no ajustable por CER / UVA
+Plazo fijo ajustable por CER / UVA
+Otros depósitos (3)
+Depósitos del sector público
+Depósitos del sector privado y del sector público en dólares
+
+(1)
+
+Préstamos al sector privado y al sector público en pesos (1)
+Préstamos al sector privado
+Adelantos
+Documentos
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+Otros
+Préstamos al sector público
+Préstamos al sector privado y al sector público en dólares (1)
+Agregados monetarios totales
+
+26.378
+
+26.876
+
+27.933
+
+29.666
+
+-1,9%
+
+-11,1%
+
+15.826
+
+16.202
+
+14.846
+
+14.453
+
+-2,3%
+
+9,5%
+
+14,1%
+
+(1)
+
+M1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos)
+
+1.194.783
+
+1.355.515
+
+1.154.437
+
+1.046.696
+
+-11,9%
+
+M2 (M1 + caja de ahorro en pesos)
+
+1.715.038
+
+1.878.298
+
+1.604.514
+
+1.425.895
+
+-8,7%
+
+20,3%
+
+3.131.601
+
+3.079.566
+
+2.404.978
+
+2.201.363
+
+1,7%
+
+42,3%
+
+4.276.749
+
+4.268.774
+
+2.947.727
+
+2.708.991
+
+0,2%
+
+57,9%
+
+M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales en
+pesos)
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+Agregados monetarios privados
+M1 ((Billetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte. priv. en pesos)
+
+985.741
+
+1.001.178
+
+966.262
+
+896.719
+
+-1,5%
+
+9,9%
+
+M2 (M1 + caja de ahorro privada en pesos)
+
+1.453.048
+
+1.472.407
+
+1.394.141
+
+1.261.018
+
+-1,3%
+
+15,2%
+
+2.376.009
+
+2.311.414
+
+2.036.559
+
+1.872.554
+
+2,8%
+
+26,9%
+
+3.389.419
+
+3.363.729
+
+2.493.654
+
+2.302.478
+
+0,8%
+
+47,2%
+
+M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales priv. en
+pesos)
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+Informe Monetario | Octubre de 2018 | BCRA | 9
+
+Variaciones promedio
+Factores de variación
+
+Mensual
+
+Trimestral
+
+Acumulado 2018
+
+Ultimos 12 meses
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+-1,5%
+-2,3%
+-2,9%
+-1,0%
+0,1%
+3,8%
+0,9%
+
+141.363
+-159.856
+-104.928
+-34.523
+27.710
+353.436
+59.522
+
+12,7%
+-14,4%
+-9,4%
+-3,1%
+2,5%
+31,8%
+5,4%
+
+269.444
+-410.753
+-38.767
+33.016
+-4.510
+614.683
+75.774
+
+27,4%
+-41,8%
+-3,9%
+3,4%
+-0,5%
+62,6%
+7,7%
+
+364.253
+-410.753
+3.723
+68.323
+-4.886
+629.469
+78.377
+
+41,0%
+-46,3%
+0,4%
+7,7%
+-0,6%
+70,9%
+8,8%
+
+-2,7%
+-1,5%
+0,0%
+-1,5%
+0,6%
+-0,3%
+
+-11.151
+-4.532
+-70
+-5.056
+-498
+-994
+
+-18,6%
+-7,5%
+-0,1%
+-8,4%
+-0,8%
+-1,7%
+
+-6.630
+-15.968
+13.635
+-5.481
+-971
+2.155
+
+-11,9%
+-28,7%
+24,5%
+-9,9%
+-1,7%
+3,9%
+
+-2.740
+-15.968
+13.365
+-2.024
+-291
+2.178
+
+-5,3%
+-30,9%
+25,9%
+-3,9%
+-0,6%
+4,2%
+
+Nominal
+
+Contribución
+
+Base monetaria
+Compra de divisas al sector privado y otros
+Compra de divisas al Tesoro Nacional
+Adelantos Transitorios y Transferencia de Utilidades
+Otras operaciones de sector público
+Esterilización (Pases, LEBAC y LELIQ)
+Otros
+
+-18.658
+-29.787
+-36.796
+-12.857
+1.629
+47.984
+11.168
+
+Reservas Internacionales del BCRA
+Intervención en el mercado cambiario
+Pago a organismos internacionales
+Otras operaciones del sector público
+Efectivo mínimo
+Resto (incl. valuación tipo de cambio)
+
+-1.351
+-760
+-12
+-737
+326
+-168
+
+(4)
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. Cifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de BODEN contabilizado.
+4 El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+Fuentes: Contabilidad del Banco Central de la República Argentina y Régimen Informativo SISCEN.
+
+Requerimiento e Integración de Efectivo Mínimo
+oct-18
+Moneda Nacional
+Exigencia
+Integración
+Posición (1)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizado para el cálculo de la exigencia (2)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+más de 180 días
+Moneda Extranjera
+Exigencia
+Integración (incluye defecto de aplicación de recursos)
+Posición (1)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizada para el cálculo de la exigencia (2)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+180 a 365 días
+más de 365 días
+
+sep-18
+
+ago-18
+
+% de depósitos totales en pesos
+20,1
+20,7
+18,0
+20,0
+20,9
+18,2
+-0,2
+0,2
+0,2
+%
+73,9
+16,4
+4,1
+4,3
+1,3
+
+73,9
+16,4
+4,1
+4,3
+1,3
+
+73,9
+16,4
+4,1
+4,3
+1,3
+
+% de depósitos totales en moneda extranjera
+24,2
+43,7
+19,5
+
+24,2
+43,7
+19,5
+
+56,4
+18,0
+11,7
+10,8
+3,0
+0,1
+
+56,4
+18,0
+11,7
+10,8
+3,0
+0,1
+
+24,2
+43,7
+19,5
+
+%
+56,4
+18,0
+11,7
+10,8
+3,0
+0,1
+
+(1) Posición= Exigencia - Integración
+(2) Excluye depósitos a plazo fijo judiciales.
+* No incluye la exigencia ni la integración de efectivo mínimo realizada con títulos del sector público o Leliq.
+** Los datos correspondientes a agosto y septiembre son estimados.
+Fuente: BCRA
+
+Informe Monetario | Octubre de 2018 | BCRA | 10
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés Pasivas
+
+oct-18
+
+sep-18
+
+ago-18
+
+dic-17
+
+oct-17
+
+Call en pesos (a 15 días)
+Tasa
+Monto operado
+
+69,60
+6.607
+
+60,30
+6.966
+
+45,52
+7.251
+
+29,04
+4.917
+
+25,99
+4.232
+
+Plazo Fijo
+En pesos
+30-44 días
+60 días o más
+BADLAR Total (más de $1 millón, 30-35 días)
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+47,73
+47,13
+48,94
+50,86
+
+39,16
+38,95
+39,84
+41,75
+
+32,47
+32,63
+32,55
+35,15
+
+21,48
+22,75
+21,63
+23,18
+
+19,71
+20,17
+20,76
+21,60
+
+En dólares
+30-44 días
+
+1,37
+
+1,25
+
+0,99
+
+0,50
+
+0,45
+
+60 días o más
+
+1,70
+
+2,34
+
+1,21
+
+0,74
+
+0,76
+
+BADLAR Total (más de US$1 millón, 30-35 días)
+BADLAR Bancos privados (más de US$1 millón, 30-35 días)
+
+1,54
+1,46
+
+1,39
+1,43
+
+1,20
+1,50
+
+0,55
+0,74
+
+0,51
+0,78
+
+oct-18
+
+sep-18
+
+ago-18
+
+dic-17
+
+oct-17
+
+Cauciones en pesos
+Tasa de interés bruta a 30 días
+Monto operado (total de plazos)
+
+50,76
+1.937
+
+46,60
+1.806
+
+41,29
+1.689
+
+28,06
+1.236
+
+26,22
+1.236
+
+Préstamos al sector privado en pesos (1)
+Adelantos en cuenta corriente
+Documentos a sóla firma
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+
+73,70
+62,10
+41,65
+29,55
+63,26
+s/d
+
+63,57
+50,84
+36,94
+24,84
+56,56
+49,93
+
+51,78
+41,56
+33,95
+21,31
+48,65
+47,31
+
+34,14
+25,35
+18,67
+17,42
+39,99
+42,21
+
+31,49
+22,64
+18,83
+18,41
+38,36
+39,39
+
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones
+
+78,13
+
+67,76
+
+49,85
+
+31,24
+
+27,13
+
+Tasas de Interés Internacionales
+
+oct-18
+
+sep-18
+
+ago-18
+
+dic-17
+
+oct-17
+
+LIBOR
+1 mes
+6 meses
+
+2,29
+2,69
+
+2,18
+2,57
+
+2,07
+2,52
+
+1,49
+1,77
+
+1,24
+1,54
+
+US Treasury Bond
+2 años
+10 años
+
+2,86
+3,16
+
+2,76
+3,00
+
+2,64
+2,89
+
+1,84
+2,40
+
+1,54
+2,36
+
+FED Funds Rate
+
+2,25
+
+2,04
+
+2,00
+
+1,41
+
+1,25
+
+SELIC (a 1 año)
+
+6,50
+
+6,50
+
+6,50
+
+7,08
+
+8,07
+
+Tasas de Interés Activas
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden al requerimiento
+informativo diario SISCEN 18.
+
+Informe Monetario | Octubre de 2018 | BCRA | 11
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés de Referencia
+
+oct-18
+
+sep-18
+
+ago-18
+
+dic-17
+
+oct-17
+
+51,75
+
+50,00
+
+36,36
+
+26,75
+
+24,61
+
+Tasas de pases entre terceros rueda REPO
+1 día
+
+63,57
+
+56,65
+
+44,03
+
+27,78
+
+24,88
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+
+4.140
+
+5.389
+
+6.908
+
+10.724
+
+9.770
+
+Tasa LELIQ
+
+71,59
+
+60,25
+
+43,86
+
+-
+
+-
+
+Tasas de pases BCRA
+Pasivos 1 día
+
+Tasas de LEBAC en pesos
+1 mes
+
+(1)
+
+57,00
+
+45,0
+
+45,0
+
+28,8
+
+26,5
+
+2 meses
+
+57,00
+
+45,0
+
+45,0
+
+28,8
+
+26,84
+
+3 meses
+
+s/o
+
+45,00
+
+42,75
+
+28,80
+
+27,00
+
+1.303
+
+5.827
+
+20861
+
+41260
+
+29983
+
+oct-18
+
+sep-18
+
+ago-18
+
+dic-17
+
+oct-17
+
+Mayorista
+
+37,05
+
+38,62
+
+30,20
+
+17,73
+
+17,46
+
+Minorista
+
+37,12
+
+38,50
+
+30,31
+
+17,79
+
+17,52
+
+Dólar Futuro
+NDF 1 mes
+ROFEX 1 mes
+Monto operado (total de plazos, millones de pesos)
+
+38,67
+38,82
+34.288
+
+30,07
+39,97
+32.436
+
+17,40
+31,19
+27.111
+
+17,40
+18,10
+17.441
+
+17,40
+17,82
+10.929
+
+Real (Pesos x Real)
+
+9,85
+
+9,39
+
+7,66
+
+5,38
+
+5,47
+
+Euro (Pesos x Euro)
+
+42,54
+
+44,94
+
+34,85
+
+20,99
+
+20,52
+
+oct-18
+
+sep-18
+
+ago-18
+
+dic-17
+
+oct-17
+
+MERVAL
+Indice
+Monto operado (millones de pesos)
+
+29.606
+789
+
+31.351
+1162
+
+26.995
+928
+
+27.798
+671
+
+27.105
+742
+
+Bonos del Gobierno (en paridad)
+DISCOUNT (US$ - Leg. NY)
+BONAR 24 (US$)
+DISCOUNT ($)
+
+86,6
+97,5
+88,1
+
+87,4
+96,2
+83,1
+
+88,9
+98,7
+80,1
+
+117,2
+115,6
+102,6
+
+116,9
+116,3
+108,6
+
+Riesgo País (puntos básicos)
+Spread BONAR 24 vs. US Treasury Bond
+EMBI+ Argentina
+EMBI+ Latinoamérica
+
+685
+660
+542
+
+752
+673
+554
+
+656
+669
+546
+
+217
+356
+464
+
+231
+354
+433
+
+Monto operado de LEBAC en el mercado secundario (promedio diario)
+Mercado Cambiario
+Dólar Spot
+
+Mercado de Capitales
+
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+
+Informe Monetario | Octubre de 2018 | BCRA | 12
+
+8. Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35
+días de plazo.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en
+el BCRA.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEGs: Derechos Especiales de Giro.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+FCI: Fondo Común de Inversión.
+FF: Fideicomiso Financiero.
+GBA: Gran Buenos Aires.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos
+y los depósitos a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios
+en pesos y el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques cancelatorios y el total de depósitos en pesos y en moneda extranjera del sector público y privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+NDF: Non deliverable forward.
+NOBAC: Notas del Banco Central.
+NOCOM: Notas de Compensación de efectivo.
+ON: Obligación Negociable.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+TIR: Tasa Interna de Retorno.
+TM20: Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35
+días de plazo.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo
+VN: Valor Nominal.
+
+Informe Monetario | Octubre de 2018 | BCRA | 13
+
+

@@ -1,0 +1,2716 @@
+Informe Monetario Mensual
+
+Mayo de 2017
+
+Contenidos
+1. Síntesis | Pág. 3
+2. Tasas de interés | Pág. 4
+Tasas de interés de política monetaria | Pág. 4
+Tasas de interés del mercado | Pág. 4
+3. Agregados monetarios | Pág. 5
+4. Préstamos | Pág. 7
+5. Liquidez de las entidades financieras | Pág. 8
+6. Reservas internacionales y mercado de divisas | Pág. 9
+7. Indicadores monetarios y financieros | Pág. 10
+8. Glosario | Pág. 14
+
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA
+
+El cierre estadístico de este informe fue el 6 de junio de 2017. Todas las cifras son provisorias y están sujetas a revisión.
+
+1. Síntesis1
+
+•
+En mayo se difundieron los índices de precios de abril. Según el IPC GBA del INDEC el nivel
+general de precios minoristas aumentó 2,6%, mientras que su componente núcleo creció 2,3%. En
+ambos casos, el crecimiento fue superior al registrado en marzo. En cambio, en otras jurisdicciones el
+aumento de precios se desaceleró en abril y fue inferior al computado por el IPC GBA. Los indicadores
+de alta frecuencia que monitorea el Banco Central señalan que en mayo se habría retomado el sendero
+de desinflación.
+•
+En este escenario, el BCRA decidió mantener inalterada su tasa de política monetaria, el centro
+del corredor de pases de 7 días, en 26,25%. Así, el corredor de pases de 7 días permaneció en 25,5%27%.
+•
+Tal como lo viene haciendo desde principios de marzo, en mayo el BCRA absorbió liquidez
+mediante operaciones de mercado abierto. Vendió LEBAC en el mercado secundario por un total de
+VN $166,9 mil millones, lo que generó una absorción monetaria que compensó holgadamente la renovación parcial de los vencimientos en el mercado primario y la expansión asociada a la caída del
+saldo de pases pasivos.
+
+•
+Las tasas de interés del mercado monetario se mantuvieron estables en el transcurso de mayo.
+Así, las tasas de interés de los mercados de préstamos interfinancieros se mantuvieron en el límite
+inferior del corredor de pases del Banco Central y tanto las activas como pasivas permanecieron en
+niveles similares a los que habían alcanzado a fines de abril.
+
+•
+Las contrapartes del Banco Central en el mercado de LEBAC fueron tanto bancos como compradores del sector no financiero. Así, el sector privado no financiero continuó aumentando la proporción de sus ahorros mantenidos en estos títulos.
+
+•
+Considerando su valor ajustado por estacionalidad, el saldo real del M2 privado se mantuvo
+respecto al mes previo, mientras que los depósitos a plazo en pesos del sector privado disminuyeron,
+lo que explicó la reducción mensual del saldo real y ajustado por estacionalidad del M3 Privado. En
+términos nominales, los agregados monetarios han mantenido una gran estabilidad en lo que va del
+año.
+•
+El indicador de liquidez bancaria en moneda local (cuenta corriente en el BCRA, efectivo,
+saldo de LEBAC y pases en el BCRA, en términos de los depósitos) se mantuvo en 45,4% ya que, si
+bien las entidades financieras compraron LEBAC, también redujeron sus saldos de pases y de efectivo.
+
+•
+Los préstamos al sector privado continuaron aumentando tanto en términos nominales como
+reales. En el segmento en pesos, si bien los préstamos personales fueron los que explicaron la mayor
+parte del aumento real, los préstamos hipotecarios y prendarios fueron las líneas que más crecieron en
+términos absolutos y las que presentan un cambio más abrupto en su trayectoria, habiendo revertido
+varios años de caídas consecutivas. En el caso de los préstamos hipotecarios, su mayor dinamismo ha
+sido favorecido por los préstamos denominados en UVA. En términos nominales, crecieron 4,2%
+($2.820 millones) en el mes y 28,3% en los últimos doce meses. En lo que respecta al financiamiento
+en UVA, desde el lanzamiento de este instrumento se han otorgado aproximadamente $11.160 millones ($7.460 millones de hipotecarios y $3.700 millones de prendarios y personales).
+
+1 Excepto que se indique lo contrario, las cifras a las que se hace referencia son promedios mensuales de datos diarios.
+
+Informe Monetario | Mayo de 2017 | BCRA | 3
+
+2. Tasas de interés2
+
+Tasas de interés de política monetaria
+
+Gráfico 2.1
+
+En mayo se difundieron los índices de precios de abril.
+Según el IPC GBA del INDEC el nivel general de precios
+minoristas aumentó 2,6%, mientras que su componente
+núcleo creció 2,3%. En ambos casos, el crecimiento fue
+superior al registrado en marzo. En cambio, en otras jurisdicciones el aumento de precios se desaceleró en abril
+y fue inferior al computado por el IPC GBA (ver Gráfico
+2.1). Por su parte, los indicadores de alta frecuencia de
+fuentes públicas y privadas que monitorea el Banco Central señalan que en mayo se habría retomado el sendero
+de desinflación.
+
+Inflación Mensual - Niveles Generales
+
+%
+
+6
+
+INDEC
+
+5
+
+Ciudad de Buenos Aires
+
+Córdoba
+
+San Luis
+
+4
+3
+2
+1
+0
+-1
+-2
+
+May-16
+
+Jul-16
+
+Sept-16
+
+Nov-16
+
+Ene-17
+
+Mar-17
+
+Fuentes: Dirección General de Estadística y Censos del GCBA, INDEC, Direcciones Provinciales de Estadísticas
+y Censos de San Luis y Córdoba.
+
+Como resultado de toda la información disponible, el
+BCRA decidió mantener inalterada su tasa de política
+monetaria, el centro del corredor de operaciones de pases
+a 7 días, en 26,25%. Así, el corredor de este plazo permaneció en 25,5%- 27% (ver Gráfico 2.2).
+
+Gráfico 2.2
+Tasas de Interés en Pesos - 7 días
+
+%
+
+33
+
+En mayo el Banco Central continuó realizando
+operaciones de mercado abierto, como lo ha estado
+haciendo a partir de marzo, procurando manejar las condiciones de liquidez de tal forma de asegurar que el proceso de desinflación se consolide. En el mes bajo análisis
+vendió LEBAC en el mercado secundario por un total de
+VN $166,9 mil millones, lo que generó una absorción
+monetaria que compensó holgadamente la renovación
+parcial de los vencimientos en la licitación y la expansión
+asociada a la caída del saldo de pases pasivos. Los títulos
+negociados fueron principalmente las especies con vencimientos el tercer miércoles de mayo (32%) y de junio
+(33%). Entre fines de abril y mayo la tasa de interés de la
+LEBAC de 35 días en el mercado secundario aumentó
+170 puntos básicos (ver Gráfico 2.3).
+
+Adelantos Hasta 7 días - Más de $10 M - Bcos. Privados
+
+31
+
+Corredor de pases del BCRA a 7 días
+Centro del Corredor de pases a 7 días
+
+29
+27
+25
+23
+21
+Nov-16
+Dic-16
+Fuente: BCRA
+
+Gráfico 2.3
+27
+
+%
+
+Ene-17
+
+Feb-17
+
+Mar-17
+
+Abr-17
+
+May-17
+
+Mercado Secundario de LEBAC
+
+Miles de
+millones
+18
+
+Tras los aumentos que experimentaron en la segunda
+quincena de abril, acompañando el de las tasas del Banco
+Central, en el transcurso de mayo la mayoría de las tasas
+14
+de interés se mantuvo estable
+
+Monto Operado por el BCRA (eje der.)
+Tasa LEBAC 35 días
+
+26
+
+16
+
+25
+
+12
+
+24
+
+10
+
+23
+
+8
+
+22
+
+6
+
+21
+
+4
+
+20
+19
+02-Mar-17
+
+2
+17-Mar-17
+
+01-Abr-17
+
+16-Abr-17
+
+01-May-17
+
+Tasas de interés del mercado
+
+16-May-17
+
+0
+
+Las tasas de interés de menor plazo permanecieron próximas al límite inferior del corredor de tasas establecido por
+el BCRA en el mercado de pases. En los mercados interfinancieros, la tasa de interés de las operaciones de call a
+1 día hábil promedió 24,5% en mayo, 0,5 p.p. por encima
+del valor registrado el mes anterior (ver Gráfico 2.4). Por
+su parte, la tasa de interés promedio de las operaciones a
+
+2 Las tasas de interés a que se hace referencia en esta sección están expresadas como tasas nominales anuales (TNA).
+
+Informe Monetario | Mayo de 2017 | BCRA | 4
+
+Gráfico 2.4
+TNA, %
+
+45
+
+1 día hábil entre entidades financieras en el mercado garantizado (rueda REPO) se ubicó en 24,6%, registrando
+una suba de 1,6 p.p. El monto promedio diario negociado
+en ambos mercados aumentó $1.300 millones, totalizando alrededor de $7.400 millones.
+
+Tasas de Interés en Pesos - 1 día
+
+40
+35
+30
+25
+20
+Corredor de pases del BCRA a 1 día
+
+15
+10
+Ene-16
+
+Mar-16
+
+May-16
+
+Fuente: BCRA
+
+Gráfico 2.5
+
+TNA; %
+
+42
+
+Jul-16
+
+Sept-16
+
+Nov-16
+
+Call a 1 día
+
+Ene-17
+
+Mar-17
+
+May-17
+
+Tasas de Interés de Corto Plazo
+(Datos diarios)
+
+BADLAR Bcos. Privados
+BADLAR Bcos. Privados corregida por encajes
+PF de Personas Físicas hasta $100 mil (hasta 35 días)
+LEBAC 35 Días - M. Secundario
+LEBAC 35 días - M. Primario
+
+38
+34
+30
+26
+22
+18
+14
+Ene-16
+
+Mar-16
+
+Fuente: BCRA
+
+Gráfico 2.6
+TNA; %
+
+45
+
+May-16
+
+Jul-16
+
+Sept-16
+
+Ene-17
+
+Mar-17
+
+May-17
+
+Tasas de interés Activas
+
+Préstamos Personales
+Prendarios
+
+Nov-16
+
+Documentos a Sola Firma
+
+Documentos Descontados
+
+40
+35
+30
+25
+20
+15
+01-Ene-17 21-Ene-17 10-Feb-17 02-Mar-17 22-Mar-17 11-Abr-17 01-May-17 21-May-17
+
+En tanto, las tasas pagadas por los plazos fijos se mantuvieron prácticamente estables a lo largo del mes. La BADLAR –tasa de interés por depósitos a plazo fijo de $1
+millón y más, de 30 a 35 días de plazo– de bancos privados finalizó mayo en 20,1%. Así continuó ampliándose el
+spread entre esta tasa mayorista y la tasa de la LEBAC de
+35 días. En tanto, la tasa de interés pagada por los depósitos a plazo fijo de hasta $100 mil y hasta 35 días se
+ubicó en 16,9% al término de mayo (ver Gráfico 2.5).
+Por otra parte, la mayoría de las tasas activas tampoco
+mostraron cambios significativos de tendencia en mayo y
+las variaciones en sus valores promedio estuvieron asociadas a cambios de tendencia en abril –el caso de los documentos descontados–o bien a la volatilidad característica que muestran, vinculada a cambios en la participación de las diferentes entidades financieras en el promedio observado cada día. En lo que respecta a los créditos
+destinados principalmente a las familias, la tasa de interés
+aplicada sobre los préstamos otorgados mediante créditos
+prendarios promedió 19,6%, mostrando un incremento de
+0,2 p.p. En tanto, la tasa de interés de los préstamos personales promedió 38,3%, aumentando 0,1 p.p. respecto al
+promedio de abril. Por otra parte, las tasas de las líneas
+destinadas a financiar la actividad de las empresas mostraron comportamientos mixtos. La correspondiente a los
+documentos a sola firma se ubicó en 21,9%, mostrando
+una caída de 0,5 p.p. promedio mensual. Mientras tanto,
+la tasa de los documentos descontados promedió 20,5%
+en mayo, 0,5 p.p. por encima del mes previo (ver Gráfico
+2.6).
+
+3. Agregados monetarios1
+
+El saldo real3 y ajustado por estacionalidad del M3 privado presentó en mayo una reducción, alcanzando un nivel similar al de fines de 2016 (ver Gráfico 3.1). Su comportamiento mensual estuvo explicado por la caída de los
+depósitos a plazo fijo, ya que los medios de pago del sector privado (M2 privado) se mantuvieron estables.
+
+Fuente: BCRA
+
+3 Se deflactan con el nivel general del indicador nacional (IPC-NP). El BCRA calcula el IPC-NP a partir de los índices de precios
+
+al consumidor de la Ciudad de Buenos Aires, San Luis y Córdoba ponderados de acuerdo a la Encuesta Nacional de Gasto de los
+Hogares correspondiente al período 2004-2005 (ENGHo 2004/05). Tomando como referencia la distribución del gasto de consumo
+por región de dicha encuesta, para la construcción del IPC-NP el IPCBA pondera 44% (utilizándose como representativo de la
+evolución de los precios del GBA), y el 56% restante se asigna al interior del país. En base a la participación de la Región Pampeana,
+el IPC de Córdoba pondera 34%, y el resto del interior del país queda representado por la evolución del IPC de San Luis (22% del
+IPC-NP). Para el último mes se consideró la mediana de las expectativas del REM.
+
+Informe Monetario | Mayo de 2017 | BCRA | 5
+
+Gráfico 3.1
+
+Saldo de agregados monetarios desestacionalizados en términos reales a
+billones $
+precios de May-17
+
+billones $
+
+1,4
+
+2,1
+
+1,3
+
+2,0
+
+1,2
+
+1,9
+
+1,1
+
+1,8
+
+1,0
+
+1,7
+
+0,9
+
+1,6
+
+Circulante en poder del público
+M2 Privado
+
+0,8
+
+1,5
+
+M3 Privado (eje der.)
+
+0,7
+
+1,4
+
+0,6
+
+1,3
+
+0,5
+
+1,2
+
+0,4
+Dic-07
+
+Dic-08
+
+Dic-09
+
+Dic-10
+
+Dic-11
+
+Dic-12
+
+Dic-13
+
+Dic-14
+
+Fuente BCRA. Agregados deflactados con IPC Nacional observado y según expectativas del REM.
+
+Dic-15
+
+1,1
+
+Dic-16
+
+Gráfico 3.2
+
+Depósitos a Plazo Fijo en Pesos del Sector Privado
+(en términos reales a precios de May-17)
+
+billones $
+
+1,1
+
+Plazo Fijo
+
+1,0
+
+0,8
+0,7
+0,6
+0,5
+0,4
+0,3
+Dic-08
+
+Dic-09
+
+Dic-10
+
+Dic-11
+
+Dic-12
+
+Dic-13
+
+Dic-14
+
+Fuente BCRA. Saldos deflactados con IPC Nacional observado y según expectativas del REM.
+
+50
+
+%
+
+Gráfico 3.3
+
+Dic-15
+
+Dic-16
+
+Agregados Monetarios
+(variación interanual)
+
+45
+40
+35
+30
+25
+20
+15
+May-12
+
+Fuente: BCRA
+
+Base Monetaria
+M2 Privado
+M3 Privado
+M3
+
+May-13
+
+May-14
+
+Entre los depósitos del sector privado, crecieron tanto los
+colocados a la vista como a plazo fijo. A su vez, el aumento de éstos últimos estuvo explicado exclusivamente
+por los de menor monto (menos de $1 millón), mientras
+que los plazos fijos mayoristas mantuvieron un saldo promedio mensual similar, en términos nominales, al del mes
+anterior. Dicha trayectoria tuvo lugar en un contexto en
+el que las tenencias de LEBAC del sector privado no financiero continuaron creciendo y en el que el spread entre
+las tasas de LEBAC y la BADLAR siguió siendo positivo
+(ver sección “Tasas de interés del mercado”). En términos
+reales, ello significó que el actual saldo de los depósitos
+a plazo fijo del sector privado resultara similar al de fines
+de 2012, aunque si se considera el saldo total en plazo fijo
+y LEBAC, el ahorro del sector privado no financiero continuó aumentando (ver Gráfico 3.2).
+En términos interanuales, los agregados monetarios presentaron comportamientos heterogéneos. Por un lado, los
+agregados del sector privado registraron una aceleración
+menor a 1 p.p. Por otro lado, el M3 Total y la base monetaria redujeron su ritmo de crecimiento interanual (ver
+Gráfico 3.3).
+
+Plazo Fijo + LEBAC Sector Privado no financiero
+
+0,9
+
+En términos nominales, los saldos de los agregados monetarios en pesos y sus componentes presentaron variaciones acotadas en mayo. El incremento que registró el
+M3 Total (0,7%) estuvo explicado por las subas del circulante en poder del público y de los depósitos del sector
+privado, dado que las colocaciones del sector público
+mostraron una disminución.
+
+May-15
+
+May-16
+
+May-17
+
+La evolución mencionada para los agregados monetarios
+amplios fue consistente con un saldo promedio mensual
+de la base monetaria estable ($784.356 millones), comprobándose una suba en el circulante en poder del público
+y una disminución en las reservas bancarias. La expansión generada por las operaciones de compra de divisas
+del Banco Central y por las transferencias al Tesoro Nacional (consistentes con el límite anual de $150.000 millones) resultó compensada por el efecto contractivo de la
+absorción mediante la colocación de LEBAC (ver Gráfico 3.4).
+Los depósitos en moneda extranjera disminuyeron en
+mayo, con caídas tanto en las colocaciones del sector público como en las del sector privado. La reducción en las
+colocaciones del sector público estuvo principalmente
+asociada a pagos en moneda extranjera realizados por el
+Tesoro Nacional, mientras que la merma correspondiente
+al sector privado estaría asociada a una decisión de cartera por una preferencia por otros instrumentos financieros (Letes del Tesoro Nacional y Fondos Comunes de Inversión). Así, los depósitos en dólares del sector privado
+
+Informe Monetario | Mayo de 2017 | BCRA | 6
+
+Gráfico 3.4
+
+alcanzaron un saldo de US$23.100 millones al término
+del mes.
+
+Factores de Explicación de la Base Monetaria
+
+miles de
+millones de $
+
+(Mayo 2017, en promedio)
+
+30
+
+Finalmente, el agregado monetario más amplio, M3*4,
+disminuyó 1,2%, presentando una variación interanual de
+39%.
+
+20
+10
+
+4. Préstamos 1 5
+
+0
+-10
+-20
+-30
+-40
+-50
+-60
+
+S. Privado y
+Otros
+
+Tesoro
+Nacional
+
+Compras de Divisas
+
+Fuente: BCRA
+
+Adelantos y
+Utilidades
+
+Resto
+
+Otras Operaciones con el
+Tesoro Nacional
+
+LEBAC y Pases Circulante en
+Público
+
+Reservas
+Bancarias
+
+Gráfico 4.1
+
+Préstamos al Sector Privado - Real Sin Estacionalidad
+(saldo promedio mensual)
+
+miles de
+millones $
+
+1.250
+1.200
+1.150
+1.100
+1.050
+1.000
+
+950
+
+Pesos y Moneda Extranjera
+
+900
+850
+May-14 Sept-14
+Fuente: BCRA
+
+Pesos
+Ene-15
+
+May-15 Sept-15
+
+Ene-16
+
+May-16 Sept-16
+
+Ene-17
+
+Gráfico 4.2
+
+4
+
+%
+
+Préstamos con Gtía. real en Pesos al S. Priv. - Real Sin Estacionalidad
+(variación mensual de saldos promedios)
+
+3
+2
+1
+
+Prendarios
+
+Hipotecarios
+
+May-15
+
+Nov-15
+
+0
+-1
+-2
+-3
+-4
+-5
+May-14
+
+Nov-14
+
+May-16
+
+Nov-16
+
+May-17
+
+En mayo, los préstamos al sector privado continuaron
+mostrando incrementos en términos reales y
+desestacionalizados3 tanto si se considera el total en pesos
+y moneda extranjera como el financiamiento en pesos
+solamente (ver Gráfico 4.1). Las líneas de financiamiento
+que contribuyeron al crecimiento mensual fueron la de
+préstamos personales, documentos, hipotecarios y prendarios. Si bien los personales son los que continúan explicando la mayor parte del crecimiento total, los otorgados con garantía real son los que están creciendo a mayor
+tasa y los que muestran un cambio más drástico en su evolución durante los últimos meses (ver Gráfico 4.2).
+En el caso de los préstamos hipotecarios, su mayor dinamismo ha sido favorecido por los préstamos denominados en UVA. En términos nominales, crecieron 4,2%
+($2.820 millones) en el mes y 28,3% en los últimos doce
+meses. En lo que respecta al financiamiento en UVA,
+desde el lanzamiento de este instrumento se han otorgado
+aproximadamente $7.460 millones. En particular, en el
+último mes se otorgaron más de $1.600 millones, concentrando alrededor de la mitad de los créditos hipotecarios
+otorgados a las familias (ver Gráfico 4.3). Por su parte,
+los préstamos con garantía prendaria registraron un aumento nominal mensual de 4,1% ($2.510 millones) y siguieron acelerando su ritmo de expansión interanual, que
+se ubicó en 54,7%. Cabe mencionar que, recientemente,
+también se han comenzado a otorgar créditos prendarios
+denominados en UVA.
+
+En cuanto al financiamiento destinado mayormente al
+consumo de las familias, los préstamos personales continuaron mostrando un muy buen desempeño. El crecimiento nominal que registraron en mayo fue de 3,9%
+($9.970 millones), con una variación interanual superior
+al 50%. En esta línea también se están otorgando préstamos en UVA. En tanto, las financiaciones con tarjetas de
+mantuvieron su saldo promedio mensual
+May-17 crédito
+prácticamente estable por cuarto mes consecutivo.
+
+4 Incluye el M3 y los depósitos de los sectores público y privado no financieros en moneda extranjera.
+
+5 Las variaciones mensuales de préstamos se encuentran ajustadas por los movimientos contables, fundamentalmente ocasionados
+
+por traspasos de créditos en cartera de las entidades a fideicomisos financieros. En el presente informe se entiende por “montos
+otorgados” o “nuevos préstamos” a los préstamos (nuevos y renovaciones) concertados en un período. En cambio, la variación del
+saldo se compone de los préstamos concertados, menos las amortizaciones y cancelaciones del período.
+
+Informe Monetario | Mayo de 2017 | BCRA | 7
+
+Gráfico 4.3
+
+1.400
+
+Préstamos Hipotecarios con UVA
+
+(montos y participación en préstamos otorgados a pers. físicas )
+
+millones $
+
+1.600
+
+%
+
+Monto
+
+1.200
+
+50
+
+UVAS / Pers. Físicas (%; eje der.)
+
+1.000
+
+40
+
+800
+
+30
+
+600
+
+20
+
+400
+
+10
+
+200
+0
+
+60
+
+May-16
+
+Fuente: BCRA
+
+Jul-16
+
+Gráfico 5.1
+
+Sept-16
+
+Nov-16
+
+Ene-17
+
+Mar-17
+
+May-17
+
+0
+
+Los préstamos con destino esencialmente comercial siguieron presentando comportamientos disímiles. Por un
+lado, las financiaciones instrumentadas mediante documentos reflejaron un aumento nominal mensual de 1,6%
+($3.200 millones), acumulando un crecimiento de 15,8%
+en los últimos doce meses. Así, en los últimos tres meses
+vienen presentando una trayectoria creciente, impulsados
+tanto por los documentos a sola firma como por los descontados, los cuales son pactados a corto plazo y a una
+tasa relativamente baja. Esto obedece, en parte, a que muchas de las financiaciones otorgadas en el marco de la Línea de Financiamiento a la Producción y la Inclusión Financiera (LFPIF) se canalizan a través de documentos
+descontados. Por otro lado, en el mismo período los adelantos han mostrado una tendencia descendente.
+Así, en términos nominales, los préstamos en pesos al
+sector privado mantuvieron su tasa de crecimiento
+mensual en el orden del 1,9% ($18.650 millones),
+mientras que la variación interanual continuó
+incrementándose hasta ubicarse en 26,8%.
+Por último, los préstamos en moneda extranjera al sector
+privado registraron un crecimiento de 5,3% (US$540 millones), el mayor de los últimos seis meses. Los documentos a sola firma, asociados a la prefinanciación de exportaciones fueron los que explicaron el aumento del mes.
+
+5. Liquidez
+de las entidades financieras1
+
+Gráfico 5.2
+
+Durante mayo, y por segundo mes consecutivo, la liquidez de las entidades financieras en el segmento en moneda local (medida como la suma del efectivo en bancos,
+la cuenta corriente de las entidades en el Banco Central,
+los pases netos con tal entidad y la tenencia de LEBAC,
+como porcentaje de los depósitos en pesos) se mantuvo
+prácticamente inalterada en 45,3%.
+
+Al igual que en abril, hubo un cambio en su composición,
+en favor de las LEBAC y en detrimento de saldos en efectivo y los mantenidos en pases en el Banco Central (ver
+Gráfico 5.1). El nivel de cuentas corrientes en el Banco
+Central fue consistente con un excedente en la integración
+de encajes equivalente a 0,3% del total de depósitos en
+pesos (ver Gráfico 5.2).
+Por su parte, la liquidez en moneda extranjera (suma del
+efectivo en bancos, la cuenta corriente de las entidades en
+el Banco Central, los pases netos con tal entidad, como porcentaje de los depósitos en dólares) se redujo nuevamente,
+promediando 67,4% (6 p.p. por debajo del mes anterior),
+en un escenario de menores depósitos y aumento de préstamos en dólares.
+
+Informe Monetario | Mayo de 2017 | BCRA | 8
+
+6. Reservas internacionales y mercado
+de divisas6
+
+Gráfico 6.1
+% PIB
+
+miles de
+millones de US$
+60
+
+Millares
+
+16
+
+Reservas Internacionales y PIB
+(en base a saldos promedio mensuales)
+
+14
+
+50
+
+12
+
+40
+
+10
+8
+
+30
+
+6
+4
+2
+0
+May-05
+
+Saldo de Reservas Internacionales (eje der.)
+
+May-07
+
+*Datos provisorios. Fuente: BCRA
+
+Fu
+
+20
+
+Reservas Internacionales / PIB s.e.*
+
+May-09
+
+May-11
+
+10
+
+May-13
+
+May-15
+
+0
+May-17
+
+Las reservas internacionales finalizaron mayo con un
+saldo de US$46.146 millones, presentando una disminución de US$2.071 millones respecto a fines de abril (ver
+Gráfico 6.1). La misma se explicó fundamentalmente por
+el descenso de las cuentas corrientes en dólares de las entidades financieras en el BCRA, que reflejaron el comportamiento de los depósitos en moneda extranjera y, a su
+vez, los pagos de deuda del sector público (entre los que
+destacaron principalmente, el pago al Club de París y del
+Global 2017).
+Asimismo, cabe mencionar que el BCRA efectuó compras de divisas por un total de US$1.100 millones, en sintonía con su objetivo de aumentar las reservas en términos del PIB hasta un nivel similar al de las economías investment grade de la región. El tipo de cambio de referencia del peso / dólar estadounidense finalizó mayo en
+16,14, depreciándose 4,6% respecto al mes previo.
+
+6 En esta sección las cifras corresponden a los valores a fin de cada mes.
+
+Informe Monetario | Mayo de 2017 | BCRA | 9
+
+7. Indicadores Monetarios y Financieros
+Cifras en millones, expresadas en la moneda de origen.
+Principales variables monetarias y del sistema financiero
+Base monetaria
+
+Circulación monetaria
+
+Promedios mensuales
+
+May-17
+
+Dic-16
+
+May-16
+
+784.356
+
+789.258
+
+787.895
+
+584.173
+
+-0,6%
+
+522.490
+
+515.308
+
+494.853
+
+400.665
+
+1,4%
+
+587.525
+
+Billetes y Monedas en poder del público
+
+Billetes y Monedas en entidades financieras
+
+65.034
+
+Cheques Cancelatorios
+
+Stock de Pases
+Pasivos
+
+Activos
+
+1,0
+
+562.994
+68.140
+0,4
+
+453.005
+
+Mensual
+-0,5%
+
+0,0
+
+-8,8%
+
+131.168
+
+-1,1%
+
+50,1%
+
+130.703
+
+146.150
+
+52.777
+
+33.574
+
+-10,6%
+
+289,3%
+
+0
+
+En pesos
+
+832.997
+
+749.810
+
+669.036
+
+507.271
+
+11,1%
+
+NOBAC
+
+0
+
+0
+
+0
+
+47.707
+
+50.372
+
+1.498.706
+325.454
+
+0
+
+Caja de ahorro
+
+Plazo fijo no ajustable por CER
+Plazo fijo ajustable por CER
+
+0
+
+419.659
+
+690.562
+
+64,2%
+
+0
+
+-
+
+37.888
+
+31.581
+
+-5,3%
+
+51,1%
+
+1.492.347
+
+1.397.462
+
+1.159.237
+
+0,4%
+
+29,3%
+
+323.374
+
+327.229
+
+229.447
+
+0,6%
+
+41,8%
+
+1.203
+
+403.232
+
+605.084
+397
+
+2.201
+
+54,7%
+
+24,9%
+
+-100,0%
+
+420.871
+
+14
+
+4,6%
+
+-
+
+686.698
+
+1.362
+
+669.257
+
+0
+
+11,1%
+
+Cuenta corriente (2)
+
+749.810
+
+340
+
+538.568
+
+Depósitos del sector privado y del sector público en pesos
+
+-
+
+224.901
+
+272.648
+
+(1)
+
+30,4%
+
+24,3%
+
+322.853
+
+Reservas internacionales del BCRA (5)
+
+29,7%
+
+-13,2%
+
+325.617
+
+En dólares
+
+34,3%
+
+198.996
+
+832.997
+
+LEBAC (no incluye cartera para pases)
+
+meses
+
+52.340
+
+340.657
+
+En bancos
+
+Ultimos 12
+
+196.832
+
+0
+
+Stock de Títulos del BCRA (en valor nominal)
+
+590.261
+74.952
+
+0,9
+
+Cuenta corriente en el BCRA
+
+Variaciones porcentuales
+
+Abr-17
+
+320.617
+
+-0,3%
+
+562.896
+
+0,6%
+
+21
+
+-
+
+30,9%
+
+22,7%
+
+13,2%
+
+6506,7%
+
+61.669
+
+60.203
+
+61.520
+
+46.256
+
+1.158.124
+
+1.149.336
+
+1.093.014
+
+914.417
+244.821
+
+-0,7%
+
+0,8%
+
+26,7%
+
+Depósitos del sector privado y del sector público en dólares (1)
+
+27.335
+
+30.698
+
+24.472
+
+14.210
+
+-11,0%
+
+92,4%
+
+Préstamos al sector privado y al sector público en pesos (1)
+
+1.015.010
+
+997.659
+
+932.208
+
+837.185
+
+1,7%
+
+21,2%
+
+980.988
+
+962.340
+
+886.640
+
+773.801
+
+1,9%
+
+26,8%
+
+189.882
+
+177.543
+
+1,6%
+
+15,8%
+
+51.925
+
+41.029
+
+Otros depósitos (3)
+
+Depósitos del sector privado
+Depósitos del sector público
+
+Préstamos al sector privado
+Adelantos
+
+Documentos
+Hipotecarios
+Prendarios
+
+340.582
+
+343.011
+
+304.449
+
+104.730
+
+104.867
+
+107.280
+
+70.233
+
+67.414
+
+59.274
+
+205.588
+
+202.384
+
+63.485
+
+60.974
+
+99.212
+
+-0,1%
+
+54.758
+
+4,2%
+
+Personales
+
+264.593
+
+254.625
+
+217.673
+
+175.620
+
+Otros
+
+40.386
+
+38.665
+
+36.776
+
+37.689
+
+Tarjetas de crédito
+Préstamos al sector público
+Préstamos al sector privado y al sector público en dólares (1)
+Agregados monetarios totales (1)
+
+M1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos)
+
+M2 (M1 + caja de ahorro en pesos)
+
+M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+
+en pesos)
+
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+Agregados monetarios privados
+M1 ((Billetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte. priv. en
+
+pesos)
+
+231.973
+
+233.410
+
+34.021
+
+35.320
+
+11.414
+
+10.646
+
+942.150
+
+1.267.604
+2.021.197
+
+2.451.964
+783.370
+
+936.180
+
+1.259.553
+2.007.656
+
+2.480.822
+771.792
+
+223.830
+
+5,6%
+
+28,3%
+
+54,7%
+
+50,7%
+
+45.568
+
+63.384
+
+-3,7%
+
+-46,3%
+
+9.224
+
+5.361
+
+7,2%
+
+112,9%
+
+898.085
+
+721.283
+
+0,6%
+
+1.225.314
+1.892.316
+
+950.730
+
+1.559.902
+
+4,5%
+
+0,6%
+0,7%
+
+23,4%
+7,2%
+
+30,6%
+
+33,3%
+29,6%
+
+2.282.598
+
+1.764.515
+
+-1,2%
+
+39,0%
+
+744.776
+
+606.641
+
+1,5%
+
+29,1%
+
+1.587.867
+
+1.315.082
+
+1,0%
+
+1.080.080
+
+1.054.527
+
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+2.054.530
+
+2.034.864
+
+1.930.917
+
+priv. en pesos)
+
+3,9%
+
+39,1%
+
+-0,6%
+
+1.091.114
+
+1.664.645
+
+4,1%
+
+33,3%
+
+187.949
+
+M2 (M1 + caja de ahorro privada en pesos)
+M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+
+1.680.616
+
+2,4%
+
+820.462
+
+1.485.180
+
+1,0%
+
+1,0%
+
+33,0%
+27,8%
+
+38,3%
+
+Informe Monetario | Mayo de 2017 | BCRA | 10
+
+Factores de variación
+Base monetaria
+
+Compra de divisas al sector privado y otros
+
+Nominal
+-4.901
+
+Variaciones promedio
+
+Mensual
+
+Contribución
+
+12.062
+
+(4)
+
+-0,6%
+1,5%
+
+Trimestral
+
+Nominal
+-42.680
+
+Contribución
+-5,2%
+
+21.408
+
+2,6%
+
+(4)
+
+Acumulado 2017
+
+Nominal
+-3.539
+
+Contribución
+-0,4%
+
+28.282
+
+3,6%
+
+(4)
+
+Ultimos 12 meses
+
+Nominal
+
+Contribución
+
+58.298
+
+10,0%
+
+200.184
+
+Compra de divisas al Tesoro Nacional
+
+17.632
+
+2,2%
+
+47.535
+
+5,7%
+
+83.514
+
+10,6%
+
+227.183
+
+Otras operaciones de sector público
+
+-233
+
+0,0%
+
+-236
+
+0,0%
+
+-1.809
+
+-0,2%
+
+-6.770
+
+Adelantos Transitorios y Transferencia de Utilidades
+
+15.540
+
+2,0%
+
+51.135
+
+6,2%
+
+54.706
+
+6,9%
+
+165.255
+
+38,9%
+28,3%
+-1,2%
+
+Esterilización (Pases y Títulos)
+
+-52.071
+
+-6,6%
+
+-170.214
+
+-20,6%
+
+-177.489
+
+-22,5%
+
+-258.835
+
+-44,3%
+
+Reservas Internacionales del BCRA
+
+-2.664
+
+-5,3%
+
+-757
+
+-1,6%
+
+9.819
+
+25,9%
+
+16.126
+
+51,1%
+
+Pago a organismos internacionales
+
+-196
+
+-0,4%
+
+-551
+
+-1,1%
+
+-679
+
+-1,8%
+
+-1.692
+
+Efectivo mínimo
+
+-3.801
+
+-7,5%
+
+-5.385
+
+-11,1%
+
+Otros
+
+Intervención en el mercado cambiario
+Otras operaciones del sector público
+Resto (incl. valuación tipo de cambio)
+
+2.169
+781
+
+451
+
+101
+
+0,3%
+
+7.692
+
+1,5%
+
+1.381
+
+0,9%
+
+3.687
+
+0,2%
+
+0,9%
+
+2,8%
+
+111
+
+9.257
+1.815
+
+1,2%
+
+4,8%
+
+15.053
+3.944
+
+2,6%
+
+12,5%
+-5,4%
+
+7,6%
+
+5.793
+
+15,3%
+
+13.301
+
+42,1%
+
+0,2%
+
+666
+
+1,8%
+
+-6.567
+
+-20,8%
+
+2.225
+
+5,9%
+
+7.140
+
+(4)
+
+34,3%
+
+22,6%
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. Cifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de BODEN contabilizado.
+
+4 El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+5 Cifras provisorias sujetas a cambio de valuación
+
+Fuentes: Contabilidad del Banco Central de la República Argentina y Régimen Informativo SISCEN.
+
+Requerimiento e Integración de Efectivo Mínimo
+may-17
+
+abr-17
+
+mar-17
+
+Exigencia
+
+12,8
+
+12,8
+
+12,9
+
+Posición (1)
+Estructura de plazo residual de los depósitos a plazo
+
+0,3
+
+0,4
+
+0,3
+
+Moneda Nacional
+Integración
+
+fijo utilizado para el cálculo de la exigencia (2)
+
+13,2
+%
+
+13,2
+
+66,8
+
+68,3
+
+66,6
+
+60 a 89 días
+
+6,5
+
+5,5
+
+5,0
+
+90 a 179 días
+
+más de 180 días
+
+Moneda Extranjera
+Exigencia
+
+Integración (incluye defecto de aplicación de recursos)
+Posición (2)
+
+Estructura de plazo residual de los depósitos a plazo
+fijo utilizada para el cálculo de la exigencia (3)
+
+20,8
+3,5
+2,3
+
+20,6
+3,3
+2,3
+
+23,3
+3,0
+2,1
+
+% de depósitos totales en moneda extranjera
+24,3
+
+24,5
+
+24,4
+
+35,6
+
+41,5
+
+46,6
+
+59,9
+
+66,0
+
+70,9
+
+%
+
+Hasta 29 días
+
+54,8
+
+57,3
+
+57,5
+
+60 a 89 días
+
+9,9
+
+9,0
+
+8,8
+
+30 a 59 días
+
+90 a 179 días
+
+180 a 365 días
+
+(2)
+
+13,0
+
+Hasta 29 días
+30 a 59 días
+
+(1)
+
+% de depósitos totales en pesos
+
+más de 365 días
+
+Posición= Exigencia - Integración
+
+19,8
+7,9
+2,9
+
+4,7
+
+20,1
+8,7
+2,9
+
+1,9
+
+22,5
+8,1
+2,9
+
+0,1
+
+Excluye depósitos a plazo fijo judiciales.
+
+Fuente: BCRA
+
+Informe Monetario | Mayo de 2017 | BCRA | 11
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés Pasivas
+Call en pesos (a 15 días)
+Tasa
+
+Monto operado
+
+May-17
+
+Abr-17
+
+Mar-17
+
+Dic-16
+
+May-16
+
+24,50
+
+23,96
+
+22,76
+
+24,66
+
+34,45
+
+18,10
+
+17,66
+
+18,09
+
+18,78
+
+28,49
+
+19,00
+
+18,55
+
+19,04
+
+19,54
+
+29,43
+
+3.392
+
+Plazo Fijo
+En pesos
+
+30-44 días
+
+60 días o más
+
+18,23
+
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+19,60
+
+BADLAR Total (más de $1 millón, 30-35 días)
+En dólares
+
+30-44 días
+
+0,38
+
+3.273
+
+18,33
+
+19,20
+0,38
+
+2.467
+
+18,59
+
+19,53
+0,39
+
+4.576
+
+19,06
+
+22,10
+0,39
+
+3.280
+
+29,20
+
+30,92
+0,69
+
+60 días o más
+
+0,55
+
+0,67
+
+0,79
+
+0,68
+
+1,22
+
+BADLAR Bancos privados (más de US$1 millón, 30-35 días)
+
+0,73
+
+0,73
+
+0,74
+
+0,55
+
+1,00
+
+BADLAR Total (más de US$1 millón, 30-35 días)
+
+0,50
+
+Tasas de Interés Activas
+
+0,54
+
+0,54
+
+0,45
+
+0,59
+
+May-17
+
+Abr-17
+
+Mar-17
+
+Dic-16
+
+May-16
+
+23,82
+
+21,98
+
+20,33
+
+25,50
+
+34,74
+
+Adelantos en cuenta corriente
+
+30,58
+
+30,14
+
+29,78
+
+30,99
+
+40,31
+
+Hipotecarios
+
+19,86
+
+19,47
+
+19,09
+
+19,70
+
+24,21
+
+Cauciones en pesos
+
+Tasa de interés bruta a 30 días
+
+Monto operado (total de plazos)
+
+913
+
+Préstamos al sector privado en pesos (1)
+Documentos a sóla firma
+
+21,89
+
+Prendarios
+
+19,62
+
+921
+
+22,40
+
+19,44
+
+895
+
+22,24
+
+18,83
+
+795
+
+23,54
+
+20,73
+
+641
+
+33,28
+
+25,74
+
+Personales
+
+38,30
+
+38,37
+
+38,91
+
+39,15
+
+43,13
+
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones
+
+25,52
+
+24,98
+
+24,27
+
+25,92
+
+37,17
+
+Tasas de Interés Internacionales
+
+May-17
+
+Abr-17
+
+Mar-17
+
+Dic-16
+
+May-16
+
+1,01
+
+0,99
+
+0,93
+
+0,72
+
+0,44
+
+1,30
+
+1,23
+
+1,31
+
+1,19
+
+0,81
+
+Tarjetas de crédito
+
+LIBOR
+
+1 mes
+
+6 meses
+
+US Treasury Bond
+2 años
+
+10 años
+
+FED Funds Rate
+SELIC (a 1 año)
+
+s/d
+
+1,42
+
+2,30
+1,00
+
+11,20
+
+42,89
+
+1,42
+
+2,29
+
+1,00
+
+11,64
+
+42,49
+
+1,43
+
+2,48
+
+0,89
+
+12,25
+
+44,37
+
+1,31
+
+2,50
+
+0,66
+
+13,75
+
+39,39
+
+0,93
+
+1,80
+
+0,50
+
+14,25
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden al
+requerimiento informativo diario SISCEN 18.
+
+Informe Monetario | Mayo de 2017 | BCRA | 12
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés de Referencia
+
+May-17
+
+Abr-17
+
+Mar-17
+
+Dic-16
+
+May-16
+
+Pasivos 1 día
+
+24,25
+
+23,70
+
+22,75
+
+22,02
+
+30,00
+
+Activos 7 días
+
+27,00
+
+26,45
+
+25,50
+
+26,69
+
+40,00
+
+24,42
+
+22,95
+
+21,45
+
+24,01
+
+34,20
+
+Tasas de pases BCRA
+Pasivos 7 días
+
+25,50
+
+Tasas de pases entre terceros rueda REPO
+1 día
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+Tasas de LEBAC en pesos
+1 mes
+
+(1)
+
+2 meses
+
+Tasas de LEBAC en dólares (1) (2)
+1 mes
+3 meses
+6 meses
+
+12 meses
+
+Monto operado de LEBAC en el mercado secundario (promedio diario)
+Mercado Cambiario
+Dólar Spot
+
+Mayorista
+Minorista
+
+NDF 1 mes
+
+ROFEX 1 mes
+
+Monto operado (total de plazos, millones de pesos)
+
+Real (Pesos x Real)
+
+Euro (Pesos x Euro)
+Mercado de Capitales
+MERVAL
+Indice
+
+Monto operado (millones de pesos)
+
+Bonos del Gobierno (en paridad)
+DISCOUNT (US$ - Leg. NY)
+BONAR 24 (US$)
+DISCOUNT ($)
+
+Riesgo País (puntos básicos)
+
+Spread BONAR 24 vs. US Treasury Bond
+EMBI+ Argentina (3)
+
+EMBI+ Latinoamérica
+
+22,81
+
+31,00
+
+2.871
+
+3.462
+
+8.300
+
+25,50
+
+24,3
+
+22,3
+
+24,8
+
+24,69
+
+22,50
+
+21,75
+
+24,16
+
+33,10
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+s/o
+
+23,0
+
+s/o
+s/o
+
+22,0
+
+s/o
+s/o
+
+24,4
+
+s/o
+s/o
+
+5.595
+36,3
+
+34,70
+
+s/o
+s/o
+
+30.267
+
+23.534
+
+18152
+
+11758
+
+12352
+
+May-17
+
+Abr-17
+
+Mar-17
+
+Dic-16
+
+May-16
+
+15,71
+
+15,35
+
+15,52
+
+15,84
+
+14,12
+
+15,85
+
+15,61
+
+16,02
+
+15,42
+
+14,51
+
+10.174
+
+9.286
+
+8.205
+
+8.423
+
+5.214
+
+17,38
+
+16,46
+
+16,58
+
+16,69
+
+15,98
+
+May-17
+
+Abr-17
+
+Mar-17
+
+Dic-16
+
+May-16
+
+21.564
+
+20.835
+
+19.493
+
+16.711
+
+13.027
+
+15,78
+
+Dólar Futuro
+
+24,00
+
+4.119
+
+25,25
+
+3 meses
+
+24,95
+
+16,00
+4,91
+
+445
+
+112,1
+
+117,5
+114,0
+258
+
+412
+
+440
+
+15,45
+
+15,61
+4,89
+
+418
+
+109,9
+
+116,3
+116,0
+284
+
+431
+
+446
+
+15,60
+
+15,74
+4,96
+
+366
+
+106,5
+
+114,7
+120,0
+306
+
+452
+
+446
+
+15,89
+
+16,22
+4,73
+
+282
+
+103,7
+
+115,0
+117,0
+332
+
+494
+
+491
+
+14,22
+
+14,45
+3,99
+
+193
+
+106,4
+
+109,0
+100,8
+526
+
+546
+
+556
+
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+
+(2) A partir del 22/12/2015 las Letras en dólares liquidables en la misma moneda se dividen en segmento Interno para los plazos de 1 y 3 meses, y
+segmento Externo para los plazos de 6 y 12 meses.
+
+(3) El 27-abr-16 la prima de riesgo del EMBI subió más de 100 p.b. debido a factores técnicos (corrección de precios
+del efecto de cupones que no pudieron ser cobrados desde mediados de 2014).
+
+Informe Monetario | Mayo de 2017 | BCRA | 13
+
+8. Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35 días de plazo
+BCBA: Bolsa de Comercio de Buenos Aires.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en el BCRA.
+BOVESPA: Índice accionario de la Bolsa de Valores de San Pablo (Brasil).
+CAFCI: Cámara Argentina de Fondos Comunes de Inversión.
+CDS: Credit Default Swaps.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEGs: Derechos Especiales de Giro.
+EE.UU.: Estados Unidos de América.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+EMBI: Emerging Markets Bonds Index.
+FCI: Fondo Común de Inversión.
+FF: Fideicomiso Financiero.
+GBA: Gran Buenos Aires.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IGBVL: Índice General de la Bolsa de Valores de Lima.
+IGPA: Índice General de Precios de Acciones.
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+LFPIP: Línea de Financiamiento para la Producción y la Inclusión Financiera
+LIBOR: London Interbank Offered Rate.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos y los depósitos
+a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios en pesos y
+el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques cancelatorios y el
+total de depósitos en pesos y en moneda extranjera del sector público y privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+MULC: Mercado Único y Libre de Cambios.
+MSCI: Morgan Stanley Capital Investment.
+NDF: Non deliverable forward.
+NOBAC: Notas del Banco Central.
+OCT: Operaciones Concertadas a Término.
+ON: Obligación Negociable.
+PFPB: Programa de Financiamiento Productivo del Bicentenario.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+S&P: Standard and Poors.
+TIR: Tasa Interna de Retorno.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo
+VCP: Valor de deuda de Corto Plazo.
+VN: Valor Nominal.
+
+Informe Monetario | Mayo de 2017 | BCRA | 14
+
+

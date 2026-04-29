@@ -1,0 +1,3090 @@
+Informe Monetario Mensual
+Septiembre de 2016
+
+Contenidos
+
+1. Síntesis | Pág. 3
+2. Tasas de interés | Pág. 4
+Tasas de interés de política monetaria | Pág. 4
+Tasas de interés del mercado | Pág. 5
+3. Agregados monetarios | Pág. 6
+4. Préstamos | Pág. 7
+5. Liquidez de las entidades financieras | Pág. 9
+6. Reservas internacionales y mercado de divisas | Pág. 10
+7. Principales medidas de política de otros bancos centrales | Pág. 10
+8. Indicadores monetarios y financieros | Pág. 12
+9. Glosario | Pág. 16
+
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA
+
+El cierre estadístico de este informe fue el 6 de octubre de 2016. Todas las cifras son provisorias y
+están sujetas a revisión.
+
+1. Síntesis1
+•
+En septiembre el Banco Central de la República Argentina (BCRA) lanzó oficialmente el Régimen de Metas de Inflación, que comenzará a estar operativo en forma plena desde enero del año 2017.
+Para evaluar el cumplimento de las metas se considerará la variación interanual a diciembre del nivel
+general del índice de precios al consumidor de mayor cobertura geográfica que publique el Instituto Nacional de Estadísticas y Censos (INDEC). Para 2017, la meta del BCRA es lograr que la inflación se
+ubique entre 12% y 17%. A su vez, se propone que la inflación continúe desacelerándose en los años
+subsiguientes, hasta alcanzar 5% en 2019.
+•
+A partir del año 2017 la tasa de interés de política monetaria será la del centro del corredor de las
+operaciones que se instrumenten a 7 días y será definida semanalmente por el Consejo de Política Monetaria los días martes. Por otra parte, las LEBAC serán licitadas una vez al mes y sus vencimientos se
+concentrarán el tercer miércoles de cada mes.
+•
+Con el objetivo de eliminar la dominancia fiscal y maximizar los grados de libertad de la política
+monetaria para cumplir sus metas, el próximo año continuarán reduciéndose las transferencias del BCRA
+al Tesoro Nacional. Así, de manera consistente con lo incluido en el Proyecto del Presupuesto Nacional
+2017, el límite anual para las transferencias será de $150.000 millones, pasando de representar el 2,1%
+del PIB en 2016 a, aproximadamente, 1,5% en 2017.
+•
+Hasta fines de 2016 se mantendrá el actual marco operacional de la política monetaria. La tasa de
+interés de referencia del BCRA continuará siendo la de la LEBAC de 35 días. En septiembre se dispuso
+reducirla por un total de 1,5 p.p. hasta 26,75% mediante disminuciones de 0,5 p.p. en las primeras 3 licitaciones del mes. Las tasas de interés de pases descendieron en la misma magnitud, y el corredor se ubicó en 22,5%-31,5% para las operaciones de 1 día y en 23,5%-32,5% para las de 7 días.
+•
+Si bien los índices de precios publicados en el transcurso del mes indicaron que el proceso de
+desinflación siguió su curso durante los últimos meses, tanto considerando los niveles generales como las
+medidas de inflación núcleo, las expectativas de inflación para 2017 observadas en septiembre en el
+REM todavía se ubican por encima del rango objetivo del BCRA.
+•
+El BCRA seguirá manteniendo un claro sesgo antiinflacionario para asegurar que el proceso de
+desinflación continúe hacia su objetivo para este año de una inflación mensual de 1,5% o menor en el
+último trimestre y que las expectativas de inflación para 2017 sigan disminuyendo.
+•
+Prácticamente la totalidad de las tasas de interés del mercado monetario descendieron en septiembre, siguiendo una trayectoria similar a las de referencia del BCRA. Mientras que las de los mercados interfinancieros continuaron ubicándose dentro del corredor de pases, tantos las tasas de interés pasivas como las aplicadas sobre los préstamos otorgados bajo la forma de documentos acumularon caídas en
+torno a 1,5 p.p.
+•
+Los préstamos en pesos al sector privado aceleraron su tasa de crecimiento mensual a 2%, impulsados por el financiamiento destinado al consumo. Entre los préstamos hipotecarios, los montos otorgados de los denominados en Unidades de Valor Adquisitivo (UVA) continuaron aumentando. En septiembre, se desembolsaron alrededor de $280 millones, lo que representó cerca del 30% del total de préstamos hipotecarios otorgados a personas físicas. Así, desde el lanzamiento de este instrumento en abril y
+hasta finales de septiembre se otorgaron más de $450 millones. En tanto, los préstamos en moneda extranjera continuaron mostrando un gran dinamismo, concentrado en la línea de documentos a sola firma.
+Así, acumularon un aumento de US$4.950 millones (170%) en lo que va del año.
+
+1
+
+Excepto que se indique lo contrario, las cifras a las que se hace referencia son promedios mensuales de datos diarios.
+
+Informe Monetario | Septiembre de 2016 | BCRA | 3
+
+2. Tasas de interés2
+Gráfico 2.1
+
+Tasas de interés de política monetaria
+
+Tasa de Interés de LEBAC en el Mercado Primario
+TNA %
+
+(por licitación)
+
+29,0
+
+30-Ago-16
+
+28,5
+
+6-Sept-16
+
+27-Sept-16
+
+28,0
+27,5
+27,0
+26,5
+26,0
+25,5
+25,0
+24,5
+24,0
+
+Plazo
+23,5
+0
+
+30
+
+60
+
+90
+
+120
+
+150
+
+180
+
+210
+
+240
+
+270
+
+300
+
+330
+
+Fuente: BCRA
+
+Gráfico 2.2
+Tasas de Interés Mercado Primario y Secundario
+
+miles de
+millones $
+
+(especies de 35 días de plazo, datos diarios)
+
+42
+
+Monto operado por el BCRA en el M. Secundario (eje derecho)
+Tasa de política monetaria
+Tasas Mercado Secundario
+Tasa de política +/- 0.5 p.p.
+
+40
+
+20
+18
+16
+
+38
+
+14
+
+36
+
+12
+34
+10
+32
+8
+30
+
+6
+
+28
+
+4
+
+26
+
+2
+
+24
+01-Mar
+
+31-Mar
+
+30-Abr
+
+30-May
+
+29-Jun
+
+29-Jul
+
+28-Ago
+
+Inflación Núcleo Mensual
+
+En tanto, como en los meses previos, el Banco Central
+siguió operando en el mercado secundario con el objetivo de inducir una convergencia de los rendimientos observados dentro de un corredor de +/- 0,5 p.p. respecto a
+la tasa de política monetaria. Las operaciones se efectuaron con la especie de 35 días, realizándose ventas en el
+mes por un total de VN$46.300 millones aproximadamente (ver Gráfico 2.2).
+
+5
+IPCBA Resto
+INDEC Núcleo
+
+4
+
+Córdoba - Núcleo
+
+3
+
+2
+
+1
+
+0
+jun-16
+
+jul-16
+
+ago-16
+
+Fuentes: Dirección General de Estadística y Censos del GCBA, INDEC, Dirección Provincial de Estadística y
+Censos de Córdoba.
+
+2
+
+3
+
+En lo que resta del año, se mantendrá el actual marco
+operativo de la política monetaria. La tasa de interés de
+la LEBAC de 35 días continuará siendo la principal tasa
+de referencia. En septiembre, el BCRA decidió reducirla
+1,5 p.p. hasta 26,75%, con bajas de 0,5 p.p. en cada una
+de las 3 primeras licitaciones.
+Las tasas de interés de las LEBAC con plazos superiores
+a los 35 días disminuyeron en una magnitud similar. En
+la última licitación del mes, la tasa de corte de la LEBAC
+de 252 días se ubicó en 24%, 1,6 p.p. por debajo de su nivel a fines de agosto (ver Gráfico 2.1).
+
+Gráfico 2.3
+
+may-16
+
+A partir de 2017 la tasa de interés de política monetaria
+será la del centro del rango de tasas de las operaciones
+que se instrumenten a 7 días y su nivel será definido semanalmente por el Consejo de Política Monetaria, los
+martes a las 17 horas. En tanto, las LEBAC serán licitadas una vez al mes y sus vencimientos se concentrarán
+el tercer miércoles de cada mes.
+
+0
+27-Sept
+
+Fuente: BCRA
+
+%
+
+Millares
+
+TNA%
+
+En el mes de septiembre (tal como había sido estipulado
+en el cronograma presentado el 28 de abril por el
+BCRA) se dieron a conocer los detalles de la implementación del Régimen de Metas de Inflación que comenzará a ejecutarse en enero de 20173. El cumplimiento de
+las metas de inflación del BCRA se evaluará considerando la variación del nivel general del índice de precios
+al consumidor de cobertura más amplia del INDEC, que
+en este momento es el IPC-GBA. La meta establecida
+para 2017 es una inflación anual entre 12% y 17% (en la
+comparación entre diciembres); manteniéndose el objetivo de una reducción en los siguientes años, hasta llegar
+a 5% en 2019.
+
+Las tasas de interés de las operaciones de pases del
+BCRA disminuyeron a la par de la correspondiente a la
+
+Las tasas de interés a que se hace referencia en esta sección están expresadas como tasas nominales anuales (TNA).
+Ver http://www.bcra.gov.ar/Noticias/Regimen_de_Metas_de_Inflacion_en_Argentina.asp
+
+Informe Monetario | Septiembre de 2016 | BCRA | 4
+
+LEBAC de 35 días. Así, al término de septiembre, el corredor de pases se ubicó en 22,5%-31,5% para las operaciones de 1 día y 23,5%-32,5% para las concertadas
+por 7 días.
+
+Gráfico 2.4
+Metas de Inflación y Expectativas
+
+var. % i.a.
+25
+
+REM IPC GBA. Mediana sep-16
+
+20,0
+20
+
+17
+15
+
+12
+
+12
+
+10
+
+8
+5
+
+0
+ene-17
+jul-17
+ene-18
+jul-18
+ene-19
+jul-19
+Fuente: Elaboración propia en base a Relevamiento de Expectativas de Mercado (REM) - BCRA
+
+Gráfico 2.5
+
+Todos los índices de precios publicados en el transcurso
+del mes mostraron que el proceso de desinflación continuó su curso (ver Gráfico 2.3). El nivel general del IPCGBA del INDEC mostró una variación mensual de 0,2%
+en agosto, afectado parcialmente por la reversión de los
+6,5
+precios del gas. Si se descuenta este efecto, la variación
+5
+mensual del nivel general de precios fue de 0,9% en
+3,5
+agosto, y 1,7% la inflación núcleo. De acuerdo al Releene-20 vamiento de Expectativas de Mercado (REM) de septiembre, las expectativas de inflación para 2017 todavía
+se ubican por encima de la banda meta del BCRA (ver
+Gráfico 2.4). El BCRA seguirá manteniendo un claro
+sesgo antiinflacionario para asegurar que el proceso de
+desinflación continúe hacia su objetivo para este año de
+una inflación mensual de 1,5% o menor en el último
+trimestre, y que las expectativas de inflación para 2017
+muestren una convergencia hacia la banda objetivo de la
+Institución.
+
+Tasas de interés del mercado
+La mayoría de las tasas de interés del mercado monetario mostraron trayectorias descendentes en septiembre,
+alineando su evolución con las de las tasas de interés de
+referencia del BCRA.
+Las de menor plazo continuaron manteniéndose dentro
+del corredor de tasas de interés establecido por el Banco
+Central en el mercado de pases. A su vez, desde que se
+implementó el actual instrumento de política monetaria,
+en marzo, han reducido sustancialmente su volatilidad
+(ver Gráfico 2.5). En septiembre, la tasa de interés de las
+operaciones de call a 1 día hábil promedió 26,85%, nivel 1,5 p.p. inferior al valor registrado el mes anterior.
+De manera similar, la tasa de interés promedio de las
+operaciones a 1 día hábil entre entidades financieras en
+el mercado garantizado (rueda REPO) se ubicó en
+26,4%, exhibiendo un descenso de 1,3 p.p..
+
+Gráfico 2.6
+Tasas de documentos y LEBAC
+
+TNA
+%
+
+(datos diarios)
+
+40
+
+A Sola Firma
+Descontados Total
+
+38
+
+LEBAC 35 días
+
+36
+34
+32
+30
+28
+26
+24
+22
+Mar-16
+
+Abr-16
+
+May-16
+
+Jun-16
+
+Jul-16
+
+Ago-16
+
+Sept-16
+
+Oct-16
+
+En lo que respecta a las tasas de interés asociadas al financiamiento de las operaciones vinculadas a la actividad comercial, la aplicada sobre los préstamos otorgados
+mediante documentos a sola firma promedió 28,1%,
+mostrando una caída de 1,8 p.p. respecto al mes previo.
+Por su parte, la tasa de interés de los documentos descontados mostró una tendencia decreciente a lo largo del
+mes y se ubicó en promedio en 24,5%, 0,9 p.p. por debajo del nivel observado en agosto (ver Gráfico 2.6).
+
+Informe Monetario | Septiembre de 2016 | BCRA | 5
+
+Gráfico 2.7
+%; p.p.
+
+Tasas de Interés de Corto Plazo
+
+44
+
+(datos diarios)
+Depósitos hasta $100 mil hasta 35 días - bancos privados
+BADLAR bancos privados
+LEBAC 35 días
+
+40
+
+36
+
+32
+
+28
+
+24
+
+20
+
+16
+01-Mar-16
+
+01-May-16
+
+01-Jul-16
+
+Gráfico 3.1
+miles de
+millones de $
+
+Factores de Explicación de la Base Monetaria
+(Septiembre 2016, en promedio)
+
+25
+20
+15
+10
+5
+
+01-Sept-16
+
+Las tasas de interés activas destinadas principalmente al
+financiamiento de las familias mostraron comportamientos disímiles. La tasa de interés de los préstamos personales se mantuvo relativamente estable, al promediar
+42,6%, nivel similar al que presentó desde el comienzo
+de 2016. No obstante, debe mencionarse que a partir de
+septiembre el BCRA dispuso que las entidades financieras no pueden cobrar comisiones por seguros de vida
+sobre las nuevas financiaciones que otorguen4; por consiguiente, la estabilidad de la tasa de interés implicó una
+disminución del costo financiero total de los préstamos
+personales. Por otra parte, la tasa de interés correspondiente a los créditos prendarios promedió en septiembre
+22,8%, mostrando una caída de 1 p.p. respecto a agosto.
+En lo que respecta a las tasas de interés pasivas, la BADLAR –tasa de interés por depósitos a plazo fijo de $1
+millón y más, de 30 a 35 días de plazo– de bancos privados, se ubicó en 23,04%, acumulando una caída de
+1,8 p.p. respecto al mes previo. Por su parte, la tasa de
+interés pagada por las entidades privadas por los depósitos a plazo fijo de hasta $100 mil y hasta 35 días de plazo acumuló un descenso mensual de 1,8 p.p. y pasó a
+promediar 20,3% en agosto (ver Gráfico 2.7).
+
+3. Agregados monetarios1
+
+0
+
+La base monetaria creció 0,9% en septiembre, con aumentos tanto en el circulante en poder del público como
+en las reservas bancarias. La expansión primaria estuvo
+-15
+asociada al arrastre estadístico dejado por las operacio-20
+S. Privado y
+Tesoro
+Adelantos y
+Resto
+Otros
+Nacional
+Utilidades
+nes entre el Banco Central y el Tesoro Nacional durante
+Compras de Divisas
+Otras Operaciones con el LEBAC y
+Pases
+Circulante
+Reservas
+Tesoro Nacional
+NOBAC
+en Público
+Bancarias
+agosto, las cuales fueron consistentes con el límite anual
+Fuente: BCRA
+de $160.000 millones establecido para 2016 para este tipo de operaciones. Gran parte de esta expansión monetaria resultó compensada por la contracción por las ventas de divisas al Tesoro Nacional y por la esterilización
+mediante la colocación de LEBAC (ver Gráfico 3.1). En
+Gráfico 3.2
+términos interanuales, la base monetaria presentó una
+Agregados Monetarios
+%
+variación de 27,7%, 0,4 p.p. menor al mes previo (ver
+(variación interanual)
+45
+Gráfico 3.2). Cabe mencionar que, en consonancia con
+lo previsto en el Proyecto del Presupuesto Nacional de
+40
+2017, el año próximo las transferencias del BCRA al
+35
+Tesoro Nacional disminuirán a $150.000 millones. Así,
+pasarán de representar el 2,1% del PIB en 2016 a apro30
+ximadamente 1,5% en 2017. A su vez, se estima que el
+aumento de la demanda de base monetaria superará la
+25
+Base Monetaria
+expansión monetaria asociada a estas operaciones; con
+M2 Privado
+20
+lo cual, si el BCRA no realizara compras de divisas, el
+M3
+stock de LEBAC en relación a la base monetaria dismi15
+Sept-11 Mar-12 Sept-12 Mar-13 Sept-13 Mar-14 Sept-14 Mar-15 Sept-15 Mar-16 Sept-16
+nuiría a lo largo del próximo año.
+-5
+
+-10
+
+Nota: el M3 incluye el circulante en poder del público y el total de depósitos en pesos.
+Fuente: BCRA
+
+4
+
+Ver Comunicación “A” 5928.
+
+Informe Monetario | Septiembre de 2016 | BCRA | 6
+
+Los depósitos a plazo fijo del sector privado aumentaron
+1,2% en septiembre, manteniendo su ritmo de variación
+interanual relativamente estable en torno al 29% (ver
+%
+60
+Gráfico 3.3). Al distinguir por estrato de monto, las co50 locaciones de menos de $1 millón mostraron un crecimiento de 1,2% en el mes (49% i.a.) y los depósitos del
+40
+segmento mayorista registraron un incremento de 1,1%
+30
+(8% i.a.). Paralelamente, las tenencias de LEBAC del
+20
+sector privado no financiero continuaron mostrando una
+10 trayectoria ascendente durante el mes.
+
+Gráfico 3.3
+Depósitos a Plazo Fijo en Pesos del Sector Privado
+
+miles de
+millones de $
+
+550
+Saldo
+
+Var. i.a. (eje der.)
+
+500
+450
+400
+350
+
+300
+250
+
+0
+
+200
+
+El aumento de los depósitos a plazo y el observado en
+las colocaciones a la vista llevaron a que el total de de-20 pósitos en pesos del sector privado presentara un creciSept-16
+miento mensual de 1,6%, mientras que los correspondientes al sector público subieron 1,1%. De esta forma,
+el total de depósitos en pesos (incluyendo los del sector
+público como los del sector privado) aumentó 1,5%, exhibiendo una variación interanual de 21,3%.
+-10
+
+150
+Mar-13
+
+Sept-13
+
+Mar-14
+
+Sept-14
+
+Mar-15
+
+Sept-15
+
+Mar-16
+
+Fuente: BCRA
+
+Gráfico 3.4
+Depósitos en Moneda Extranjera del Sector Privado
+
+miles de
+millones de US$
+
+16
+
+Total Privados
+
+14
+
+De esta forma, el agregado monetario amplio continuó
+disminuyendo su ritmo de expansión. La variación interanual del M35 disminuyó 0,6 p.p. hasta 20,1%, mientras
+que la de los medios de pago privados (M2 Privado6) se
+mantuvo en 19,4%.
+
+Menos US$1 milllón (eje der.)
+12
+
+10
+
+8
+
+El saldo promedio mensual de los depósitos en moneda
+extranjera aumentó 1%, impulsado por las colocaciones
+del sector privado, que crecieron US$500 millones a lo
+largo de septiembre, alcanzando un saldo de US$13.220
+millones, el mayor nivel desde fines de 2011 (ver Gráfico 3.4). El aumento se observó especialmente en las imposiciones de menos de US$1 millón, que mantuvieron
+su tendencia creciente. Por su parte, se observó una leve
+caída en los depósitos del sector público.
+
+6
+
+4
+Jul-11
+
+Ene-12
+
+Jul-12
+
+Ene-13
+
+Jul-13
+
+Ene-14
+
+Jul-14
+
+Ene-15
+
+Jul-15
+
+Ene-16
+
+Jul-16
+
+Fuente: BCRA
+
+Gráfico 4.1
+Préstamos en Pesos al Sector Privado
+
+%
+
+%
+
+6
+
+70
+Variación mensual
+
+5
+
+Finalmente, el agregado monetario más amplio, M3*7 ,
+aumentó 1,5%, presentando una variación interanual de
+50
+28,3%.
+
+5,1
+
+Var. i.a. (eje derecho)
+
+4 3,6
+
+60
+
+3,4
+3,1
+
+3,1
+3
+
+2,7
+2,2
+1,9
+
+2
+1,1
+
+2,0
+
+40
+
+30
+
+4. Préstamos 1 8
+
+1
+20
+
+En septiembre, los préstamos en pesos al sector privado
+exhibieron un aumento de 2% ($16.000 millones), impulsados por las líneas asociadas al consumo. Así, acele-2
+0
+Sept-07 Sept-08 Sept-09 Sept-10 Sept-11 Sept-12 Sept-13 Sept-14 Sept-15 Sept-16
+raron su ritmo de expansión mensual, aunque la varia0
+
+-1
+
+10
+
+Fuente: BCRA
+
+5
+Incluye el circulante en poder del público, los cheques cancelatorios en pesos y los depósitos de los sectores privado y público
+no financieros en pesos.
+6
+Incluye el circulante en poder del público, los cheques cancelatorios en pesos y los depósitos a la vista del sector privado.
+7
+Incluye el M3 y los depósitos de los sectores público y privado no financieros en moneda extranjera.
+8
+Las variaciones mensuales de préstamos se encuentran ajustadas por los movimientos contables, fundamentalmente ocasionados
+por traspasos de créditos en cartera de las entidades a fideicomisos financieros. En el presente informe se entiende por “montos
+otorgados” o “nuevos préstamos” a los préstamos (nuevos y renovaciones) concertados en un período. En cambio, la variación
+del saldo se compone de los préstamos concertados, menos las amortizaciones y cancelaciones del período.
+
+Informe Monetario | Septiembre de 2016 | BCRA | 7
+
+ción interanual continuó mostrando un descenso, ubicándose en 20,8% (ver Gráfico 4.1).
+
+Gráfico 4.2
+Préstamos Personales en Pesos al Sector Privado
+(promedio diario de montos otorgados, plazo promedio y TNA)
+
+millones $
+
+700
+
+TNA %; meses
+
+52
+
+Las líneas destinadas principalmente a financiar el consumo de los hogares, que lideraron el crecimiento del
+mes, aumentaron su tasa de crecimiento mensual. Los
+44 préstamos personales crecieron 3,7% ($6.890 millones),
+tratándose del mayor incremento desde noviembre de
+40
+2015. No obstante, su variación interanual se mantuvo
+relativamente estable en el orden del 32%. Analizando
+36
+la evolución de los nuevos préstamos, el monto prome32 dio diario volvió a presentar un aumento en septiembre,
+alcanzando a $670 millones, otorgados con un plazo
+28
+promedio cercano a los 42 meses (ver Gráfico 4.2). Por
+Sept-16
+su parte, las financiaciones con tarjetas de crédito registraron en el mes un aumento de 3,5% ($6.730 millones),
+luego de varios meses de escaso dinamismo. En los últimos doce meses, estas financiaciones acumularon un
+crecimiento de 39,1%, 0,7 p.p. menos que en agosto (ver
+Gráfico 4.3).
+
+Montos
+
+650
+
+Tasa de interés (eje der.)
+
+600
+
+Plazo promedio (en meses - eje der.)
+
+48
+
+550
+500
+450
+400
+350
+300
+250
+200
+150
+100
+50
+0
+Sept-13
+
+Mar-14
+
+Sept-14
+
+Mar-15
+
+Sept-15
+
+Mar-16
+
+Fuente: BCRA
+
+Gráfico 4.3
+Tarjetas de Crédito en Pesos al Sector Privado
+
+%
+
+%
+
+9
+
+90
+Var. prom. mensual
+
+En cuanto a los préstamos con garantía real, los prendarios continuaron mostrando una mejora. En el mes, re6
+60
+5
+50 gistraron un crecimiento mensual de 3,6% ($1.590 mi4
+40 llones), que superó al observado en igual mes del año
+3
+30
+pasado. Así, la variación con respecto al mismo mes del
+2
+20
+1
+10 año pasado alcanzó a 24,2%, incrementándose 1,1 p.p.
+0
+0
+Por su parte, los préstamos con garantía hipotecaria pre-1
+-10
+sentaron un aumento de 0,7% ($400 millones), superior
+-2
+-20
+-3
+-30 al del mes previo y similar al de julio. Asimismo, man-4
+-40
+tuvieron su tasa de crecimiento interanual en torno a
+-5
+-50
+Sept-07 Sept-08 Sept-09 Sept-10 Sept-11 Sept-12 Sept-13 Sept-14 Sept-15 Sept-16
+10%. En particular, en lo que respecta a los préstamos
+Fuente: BCRA
+hipotecarios denominados en Unidades de Valor Adquisitivo (UVA), continuó observándose un aumento en los
+montos otorgados. En septiembre, se desembolsaron alrededor de $280 millones, lo que representó cerca del
+30% del total de préstamos hipotecarios otorgados a personas físicas (ver Gráfico 4.4). Así, desde el lanzamienGráfico 4.4
+to de este instrumento en abril y hasta finales de sepPréstamos Hipotecarios a Personas Físicas
+tiembre se otorgaron más de $450 millones9.
+8
+
+80
+
+Var. i.a. (eje derecho)
+
+7
+
+70
+
+(monto acumulado mensual y participación en préstamos pers. físicas)
+
+millones $
+
+%
+
+UVAS
+
+1000
+
+35
+
+Resto
+
+900
+
+29,7
+
+UVAS / Pers. Físicas (%; eje der.)
+
+800
+700
+600
+16,1
+
+500
+400
+300
+200
+
+6,1
+
+100
+0
+
+0,3
+
+May-16
+Fuente: BCRA
+
+2,2
+
+Jun-16
+
+Jul-16
+
+Los préstamos con destino esencialmente comercial
+mostraron variaciones muy acotadas. Los adelantos
+mantuvieron un saldo promedio mensual estable, con un
+25
+crecimiento interanual del orden del 23%, lo que impli20
+có una disminución de alrededor de 1,5 p.p. En la misma
+15 dirección, las financiaciones instrumentadas mediante
+documentos crecieron 0,1% ($230 millones), marcada10
+mente por debajo del aumento observado en el mismo
+5
+período de 2015. En consecuencia, la variación interanual se redujo 4,4 p.p. respecto a agosto, alcanzando a
+0
+7,8%. Distinguiendo según el tipo de operación, el des30
+
+Ago-16
+
+Sept-16
+
+9
+
+A la fecha de publicación de este informe (con datos al 5 de octubre), se habían otorgado préstamos en UVAs por un total de
+$530 millones aproximadamente.
+
+Informe Monetario | Septiembre de 2016 | BCRA | 8
+
+cuento de documentos continuó creciendo, mientras que
+los documentos a sola firma siguieron mostrando una
+tendencia descendente. Cabe señalar que esta última línea viene mostrando un fuerte crecimiento en el segmento en dólares. De hecho, el crecimiento mensual del
+total de documentos a sola firma (en pesos y en moneda
+extranjera) rondó el 3%, acumulando en los últimos doce meses un incremento de 47%. De este modo, habría
+una sustitución de financiamiento comercial en pesos
+por préstamos en moneda extranjera, instrumentados
+mediante documentos a sola firma.
+
+Gráfico 4.5
+miles de
+millones de US$
+
+Préstamos en Moneda Extranjera al Sector Privado
+millones u$s
+
+8,5
+
+Variación de saldos promedios mensuales
+
+1.000
+
+En efecto, los préstamos en moneda extranjera al sector
+privado registraron en septiembre un aumento de 8,9%
+(US$640 millones) y en lo que va del año acumularon
+un crecimiento de 170% (US$4.950 millones). Así, el
+financiamiento en dólares continúa mostrando un muy
+buen desempeño, que como fuera mencionado, ha sido
+promovido por los documentos a sola firma, línea fuertemente asociada al comercio exterior (ver Gráfico 4.5).
+
+600
+
+7,5
+
+200
+-200
+
+6,5
+
+Documentos a sola firma
+Tarjetas
+
+-600
+
+Resto
+
+5,5
+
+-1.000
+Sept-15
+
+Dic-15
+
+Mar-16
+
+Jun-16
+
+Sept-16
+
+4,5
+
+3,5
+
+Saldo diario
+Saldo promedio mensual
+
+2,5
+30-Sept-12
+
+30-Sept-13
+
+30-Sept-14
+
+30-Sept-15
+
+30-Sept-16
+
+5. Liquidez
+de las entidades financieras1
+
+Fuente: BCRA
+
+Gráfico 5.1
+Liquidez en Pesos de las Entidades Financieras
+% de los
+depósitos
+
+CCBCRA
+
+50
+
+Efectivo
+
+Pases Netos
+
+LEBAC y NOBAC
+
+Liquidez Amplia
+
+45
+
+42,1
+
+42,1
+
+43,4
+
+40,2
+
+40
+
+38,0
+
+36,9
+
+36,7
+
+36,9
+
+37,9
+
+38,6
+
+37,5
+
+36,8
+
+37,6
+
+35
+21,8
+
+30
+
+22,8
+
+25
+20
+
+1,1
+
+1,5
+
+4,2
+
+4,0
+
+15,0
+
+15,1
+
+15
+
+Durante septiembre, el aumento de los depósitos totales
+en pesos en las entidades financieras se destinó en parte al
+aumento de los préstamos al sector privado y en parte al
+de sus activos más líquidos. Este contexto implicó que el
+ratio de liquidez amplia en moneda local (suma del efectivo en bancos, la cuenta corriente de las entidades en el
+Banco Central, los pases netos con tal entidad y la tenencia de LEBAC, como porcentaje de los depósitos en pesos) alcanzara a 43,4% (ver Gráfico 5.1), 1,3 p.p. por encima del máximo registrado el mes previo. El aumento
+del mencionado ratio estuvo mayormente explicado por
+un incremento de la tenencia de LEBAC de las entidades
+financieras públicas. En este marco, las entidades financieras finalizaron el mes con un excedente en la posición
+de Efectivo Mínimo equivalente a 0,3% de los depósitos
+totales en pesos.
+
+10
+5
+0
+Sep-15
+
+Oct-15 Nov-15
+
+* LEBAC y NOBAC a valor efectivo.
+Fuente: BCRA
+
+Dic-15
+
+Ene-16
+
+Feb-16
+
+Mar-16 Abr-16 May-16
+
+Jun-16
+
+Jul-16
+
+Ago-16 Sep-16
+
+Por su parte, en el segmento en moneda extranjera, se
+prolongó el fuerte crecimiento de los préstamos en dólares, que volvieron a superar el incremento en el total de
+depósitos. De esta manera, el ratio de liquidez en moneda
+extranjera (suma del efectivo en bancos, la cuenta corriente de las entidades en el Banco Central, los pases netos
+con tal entidad y la tenencia de LEBAC en moneda extranjera, como porcentaje de los depósitos en dólares)
+continuó disminuyendo hasta 70,2%, 5,6 p.p. por debajo
+del observado el mes anterior.
+
+Informe Monetario | Septiembre de 2016 | BCRA | 9
+
+6. Reservas internacionales y mercado de divisas
+
+Gráfico 6.1
+miles de
+millones de U$S
+
+Reservas Internacionales del BCRA
+
+Las reservas internacionales finalizaron septiembre con
+un saldo de US$29.902 millones, disminuyendo
+US$1.248 millones a lo largo del mes (ver Gráfico 6.1).
+La reducción estuvo asociada principalmente a la disminución de las cuentas de Efectivo Mínimo de las entidades financieras y al pago neto de deuda en moneda extranjera por parte del sector público nacional.
+
+60
+
+50
+
+40
+
+miles de
+millones de U$S
+
+30
+
+36
+34
+
+20
+
+32
+30
+
+17-Dic-15
+Unificación
+Cambiaria
+
+28
+
+10
+
+26
+24
+01-Dic
+
+0
+Ene-02
+
+Ene-04
+
+Ene-06
+
+01-Mar
+
+Ene-08
+
+01-Jun
+
+Ene-10
+
+Ene-12
+
+01-Sept
+
+Ene-14
+
+Ene-16
+
+Fuente: BCRA
+
+El tipo de cambio de referencia del peso / dólar estadounidense finalizó septiembre en 15,26, aumentando 2,5%
+respecto del cierre de agosto. Al igual que en los meses
+previos, el Banco Central permitió que el mercado estableciera libremente la paridad de las operaciones de
+compraventa de moneda extranjera, sólo realizando operaciones puntuales con el Tesoro Nacional. Este régimen
+cambiario brinda un grado de flexibilidad indispensable
+a la economía nacional para afrontar vaivenes externos.
+
+Gráfico 7.1
+
+7. Principales medidas de política
+de otros bancos centrales
+
+Tasa de Inflación
+Japón
+
+%
+
+4
+
+3
+
+Durante el mes de septiembre las principales novedades
+en materia de política monetaria surgieron de los
+bancos centrales de países avanzados. Principalmente,
+los casos de Japón –que anunció un nuevo programa de
+estímulo monetario– y EE.UU.
+
+2
+
+1
+
+0
+
+-1
+
+-2
+
+-3
+Ene-06 Oct-06 Jul-07 Abr-08 Ene-09 Oct-09
+
+Jul-10 Abr-11 Ene-12 Oct-12
+
+Jul-13 Abr-14 Ene-15 Oct-15 Jul-16
+
+Fuente: BCRA en base a Banco de Japón
+
+Gráfico 7.2
+Tasas y Objetivo de Inflación de Estados Unidos
+
+%
+
+7
+6
+
+Personal Consumption Expenditures
+
+Objetivo de Inflación *
+
+Core Personal Consumption Expenditures
+
+Dallas FED Trimmed Mean
+
+CPI
+
+CPI Core
+
+5
+4
+3
+2
+
+En efecto, el Banco de Japón (BoJ) decidió
+implementar un conjunto de nuevas medidas
+expansivas. En primer lugar, modificó su objetivo de
+inflación: continuará “expandiendo la base monetaria
+hasta que la tasa de inflación esté por encima del
+objetivo de estabilidad de precios de 2% (ver Gráfico
+7.1) y se mantenga por encima del mismo de forma
+estable”. Junto a ello, el BoJ señaló que hará todo lo
+que esté a su alcance para que el objetivo se cumpla lo
+“antes posible”. Además, mantuvo su compromiso de
+expandir la base monetaria a un ritmo –del equivalente
+en dólares– a US$800.000 millones por año. Tampoco
+modificó la tasa de interés a la que remunera las
+reservas bancarias (-0,1%). Por otro lado, decidió fijar
+un objetivo de 0%10 para la tasa de rendimiento del
+bono del tesoro a 10 años de plazo.
+
+1
+0
+-1
+-2
+1/1/2006
+
+1/2/2007
+
+1/3/2008
+
+1/4/2009
+
+1/5/2010
+
+1/6/2011
+
+1/7/2012
+
+1/8/2013
+
+1/9/2014 1/10/2015
+
+Fuente: Elaboración propia en base a Bloomberg, Bureau of Economic Analysis y Reserva Federal de Estados Unidos (FED).
+* La FED no sigue un régimen de metas de inflación, tiene un mandato por el cual debe promover los objetivos de "máximo" nivel de empleo,
+tasas de interés de largo plazo moderadas y precios estables. Sobre esto último, en la reunión del FOMC del 25 de enero de 2012 se fijó un
+objetivo de una variación anual de 2% para el Personal Consumption Expenditures en el largo plazo.
+
+10
+
+Por su parte, en su reunión del 21 de septiembre el
+Comité de Mercado Abierto (FOMC) de la Reserva
+Federal (FED) de EE.UU. decidió mantener el objetivo
+de su tasa de interés de referencia, la tasa de interés de
+fondos federales (TFF) en el rango 0,25-0,5%. No
+
+Este es un valor similar al actual.
+
+Informe Monetario | Septiembre de 2016 | BCRA | 10
+
+obstante, surgieron nuevas señales de que posiblemente
+el FOMC decida un nuevo incremento de la TFF antes
+de fin de año, probablemente en su reunión del 14 de
+diciembre. Específicamente, las señales se refieren a
+que tres miembros del FOMC votaron en disidencia,
+manifestando que preferían un incremento de 0,25 p.p.
+en el rango de la TFF; en un contexto donde las
+distintas mediciones de la inflación se estarían
+acercando al objetivo de 2% (ver Gráfico 7.2).
+Por último, si bien el Comité de Política Monetaria
+(COPOM) del Banco Central de Brasil (BCB) no se
+reunió en septiembre, se publicaron las minutas de la
+última reunión del 31 de agosto, de donde surge que las
+posibilidades de una reducción del objetivo de la Selic
+en 2016 serían menores de lo que se creía hasta el
+momento. No obstante, según las proyecciones de la
+última encuesta Focus que realiza el BCB, se espera
+una reducción de 0,5 p.p. del target de la Selic antes de
+fin de año.
+
+Informe Monetario | Septiembre de 2016 | BCRA | 11
+
+8. Indicadores Monetarios y Financieros
+Cifras en millones, expresadas en la moneda de origen.
+Promedios mensuales
+Principales variables monetarias y del sistema financiero
+
+Variaciones porcentuales
+Ultimos 12
+
+Sep-16
+
+Ago-16
+
+Dic-15
+
+Sep-15
+
+Mensual
+
+681.289
+
+675.460
+
+622.263
+
+533.353
+
+0,9%
+
+27,7%
+
+Circulación monetaria
+
+492.556
+
+489.898
+
+458.844
+
+413.949
+
+0,5%
+
+19,0%
+
+Billetes y Monedas en poder del público
+Billetes y Monedas en entidades financieras
+
+442.120
+50.436
+
+438.160
+51.738
+
+408.595
+50.248
+
+377.556
+36.391
+
+0,9%
+-2,5%
+
+17,1%
+38,6%
+
+Base monetaria
+
+Cheques Cancelatorios
+Cuenta corriente en el BCRA
+
+meses
+
+0,4
+
+0,3
+
+0,4
+
+0,0
+
+39,0%
+
+-
+
+188.732
+
+185.562
+
+163.418
+
+119.404
+
+1,7%
+
+58,1%
+
+32.842
+0
+
+29.044
+0
+
+33.067
+0
+
+17.135
+0
+
+13,1%
+
+91,7%
+
+Stock de Pases
+Pasivos
+Activos
+Stock de Títulos del BCRA (en valor nominal)
+
+638.536
+
+609.014
+
+325.511
+
+358.739
+
+4,8%
+
+78,0%
+
+295.284
+
+277.840
+
+239.287
+
+268.196
+
+6,3%
+
+10,1%
+
+En pesos
+
+637.921
+
+608.269
+
+305.323
+
+341.031
+
+4,9%
+
+87,1%
+
+En dólares
+
+41
+
+50
+
+1.754
+
+1.888
+
+-18,7%
+
+-97,8%
+
+0
+
+0
+
+0
+
+0
+
+-
+
+-
+
+Reservas internacionales del BCRA (5)
+
+30.886
+
+32.141
+
+24.816
+
+33.423
+
+-3,9%
+
+-7,6%
+
+Depósitos del sector privado y del sector público en pesos (1)
+
+En bancos
+
+LEBAC (no incluye cartera para pases)
+
+NOBAC
+
+1.247.549
+
+1.228.993
+
+1.151.991
+
+1.028.767
+
+1,5%
+
+21,3%
+
+Cuenta corriente (2)
+
+326.195
+
+321.491
+
+375.164
+
+291.903
+
+1,5%
+
+11,7%
+
+Caja de ahorro
+
+266.456
+
+261.264
+
+244.807
+
+215.700
+
+2,0%
+
+23,5%
+
+Plazo fijo no ajustable por CER
+
+604.242
+
+596.919
+
+487.987
+
+482.943
+
+1,2%
+
+25,1%
+
+Plazo fijo ajustable por CER
+
+139
+
+93
+
+12
+
+10
+
+50,0%
+
+1297,7%
+
+Otros depósitos (3)
+
+50.517
+
+49.226
+
+44.021
+
+38.212
+
+2,6%
+
+32,2%
+
+Depósitos del sector privado
+
+1.007.889
+
+991.850
+
+887.829
+
+803.438
+
+1,6%
+
+25,4%
+
+Depósitos del sector público
+
+239.660
+
+237.143
+
+264.162
+
+225.329
+
+1,1%
+
+6,4%
+
+15.834
+
+15.679
+
+10.573
+
+10.061
+
+1,0%
+
+57,4%
+
+857.270
+
+856.542
+
+817.634
+
+721.053
+
+0,1%
+
+18,9%
+
+Depósitos del sector privado y del sector público en dólares
+
+(1)
+
+Préstamos al sector privado y al sector público en pesos (1)
+Préstamos al sector privado
+
+809.249
+
+793.308
+
+755.425
+
+669.955
+
+2,0%
+
+20,8%
+
+Adelantos
+
+102.804
+
+102.892
+
+94.068
+
+83.761
+
+-0,1%
+
+22,7%
+
+Documentos
+
+177.388
+
+177.155
+
+191.751
+
+164.517
+
+0,1%
+
+7,8%
+
+Hipotecarios
+
+55.782
+
+55.383
+
+54.270
+
+50.849
+
+0,7%
+
+9,7%
+
+Prendarios
+
+45.476
+
+43.886
+
+39.996
+
+36.605
+
+3,6%
+
+24,2%
+
+Personales
+Tarjetas de crédito
+
+194.176
+198.276
+
+187.348
+191.549
+
+160.768
+174.758
+
+146.768
+142.535
+
+3,6%
+3,5%
+
+32,3%
+39,1%
+
+Otros
+
+35.347
+
+35.095
+
+39.815
+
+44.919
+
+0,7%
+
+-21,3%
+
+48.021
+
+63.234
+
+62.209
+
+51.098
+
+-24,1%
+
+-6,0%
+
+7.948
+
+7.287
+
+2.933
+
+4.026
+
+9,1%
+
+97,4%
+
+Préstamos al sector público
+Préstamos al sector privado y al sector público en dólares
+
+(1)
+
+Agregados monetarios totales (1)
+M1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos)
+
+768.315
+
+759.651
+
+783.759
+
+669.461
+
+1,1%
+
+14,8%
+
+M2 (M1 + caja de ahorro en pesos)
+
+1.034.771
+
+1.020.915
+
+1.028.566
+
+885.161
+
+1,4%
+
+16,9%
+
+1.689.670
+
+1.667.153
+
+1.560.587
+
+1.406.325
+
+1,4%
+
+20,1%
+
+1.931.672
+
+1.903.107
+
+1.686.845
+
+1.505.791
+
+1,5%
+
+28,3%
+
+660.003
+
+652.263
+
+622.266
+
+563.810
+
+1,2%
+
+17,1%
+19,4%
+
+M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+en pesos)
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+Agregados monetarios privados
+M1 ((Billetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte. priv. en
+pesos)
+M2 (M1 + caja de ahorro privada en pesos)
+M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+priv. en pesos)
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+907.850
+
+895.117
+
+849.449
+
+760.583
+
+1,4%
+
+1.450.010
+
+1.430.010
+
+1.296.425
+
+1.180.996
+
+1,4%
+
+22,8%
+
+1.648.739
+
+1.619.481
+
+1.408.180
+
+1.263.817
+
+1,8%
+
+30,5%
+
+Informe Monetario | Septiembre de 2016 | BCRA | 12
+
+Variaciones promedio
+Factores de variación
+
+Mensual
+
+Trimestral
+
+Acumulado 2016
+
+Ultimos 12 meses
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+5.829
+
+0,9%
+
+63.030
+
+10,2%
+
+59.026
+
+8,7%
+
+147.936
+
+27,7%
+
+6
+
+0,0%
+
+7.143
+
+1,2%
+
+35.152
+
+5,2%
+
+-30.983
+
+-5,8%
+
+Compra de divisas al Tesoro Nacional
+
+-4.919
+
+-0,7%
+
+47.275
+
+7,6%
+
+83.942
+
+12,4%
+
+103.143
+
+19,3%
+
+Adelantos Transitorios y Transferencia de Utilidades
+
+20.521
+
+3,0%
+
+59.347
+
+9,6%
+
+127.634
+
+18,9%
+
+191.901
+
+36,0%
+
+Otras operaciones de sector público
+Esterilización (Pases y Títulos)
+
+8.115
+-18.114
+
+1,2%
+-2,7%
+
+-3.394
+-52.012
+
+-0,5%
+-8,4%
+
+-6.610
+-219.895
+
+-1,0%
+-32,6%
+
+-4.934
+-186.051
+
+-0,9%
+-34,9%
+
+Base monetaria
+Compra de divisas al sector privado y otros
+
+Otros
+
+220
+
+0,0%
+
+4.671
+
+0,8%
+
+38.803
+
+5,7%
+
+74.861
+
+14,0%
+
+Reservas Internacionales del BCRA
+
+-1.255
+
+-3,9%
+
+-599
+
+-1,9%
+
+6.071
+
+18,9%
+
+-2.537
+
+-7,6%
+-13,2%
+
+Intervención en el mercado cambiario
+
+1
+
+0,0%
+
+524
+
+1,7%
+
+2.558
+
+8,0%
+
+-4.412
+
+Pago a organismos internacionales
+
+-190
+
+-0,6%
+
+-443
+
+-1,4%
+
+-1.501
+
+-4,7%
+
+-2.072
+
+-6,2%
+
+Otras operaciones del sector público
+Efectivo mínimo
+
+-294
+-769
+
+-0,9%
+-2,4%
+
+2.242
+-1.281
+
+7,1%
+-4,1%
+
+4.013
+428
+
+12,5%
+1,3%
+
+7.081
+2.542
+
+21,2%
+7,6%
+
+Resto (incl. valuación tipo de cambio)
+
+-3
+
+0,0%
+
+-1.640
+
+-5,2%
+
+573
+
+1,8%
+
+-5.676
+
+-17,0%
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. Cifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de BODEN contabilizado.
+4 El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+5 Cifras provisorias sujetas a cambio de valuación
+Fuentes: Contabilidad del Banco Central de la República Argentina y Régimen Informativo SISCEN.
+
+Requerimiento e Integración de Efectivo Mínimo
+Sep-16
+
+Ago-16
+
+Jul-16
+
+(1)
+
+Moneda Nacional
+Exigencia
+Integración
+Posición (2)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizado para el cálculo de la exigencia (3)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+más de 180 días
+Moneda Extranjera
+Exigencia
+Integración (incluye defecto de aplicación de recursos)
+Posición (2)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizada para el cálculo de la exigencia (3)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+180 a 365 días
+más de 365 días
+(1)
+
+Datos estimados de Exigencia, Integración y Posición.
+
+(2)
+
+Posición= Exigencia - Integración
+
+(3)
+
+Excluye depósitos a plazo fijo judiciales.
+
+14,8
+15,0
+0,3
+
+% de depósitos totales en pesos
+14,8
+14,9
+15,0
+15,2
+0,3
+
+0,3
+
+%
+67,7
+20,7
+5,8
+4,0
+1,8
+
+66,9
+21,3
+5,9
+3,9
+1,9
+
+66,2
+21,8
+6,1
+3,5
+2,4
+
+% de depósitos totales en moneda extranjera
+25,1
+63,3
+
+23,7
+69,0
+
+24,1
+72,3
+
+38,2
+
+45,3
+
+48,2
+
+%
+54,5
+21,4
+10,4
+10,7
+3,0
+0,1
+
+53,9
+20,7
+11,5
+10,5
+3,3
+0,1
+
+55,7
+20,4
+10,4
+9,7
+3,7
+0,1
+
+Fuente: BCRA
+
+Informe Monetario | Septiembre de 2016 | BCRA | 13
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés Pasivas
+
+Sep-16
+
+Ago-16
+
+Jul-16
+
+Dic-15
+
+Sep-15
+
+Tasa
+
+26,92
+
+28,36
+
+29,05
+
+25,89
+
+21,92
+
+Monto operado
+
+4.403
+
+4.267
+
+4.108
+
+2.798
+
+3.259
+
+30-44 días
+
+21,53
+
+23,32
+
+24,66
+
+26,50
+
+21,16
+
+60 días o más
+
+21,89
+
+23,60
+
+25,14
+
+28,47
+
+23,73
+
+BADLAR Total (más de $1 millón, 30-35 días)
+
+22,31
+
+24,09
+
+25,38
+
+25,27
+
+18,78
+
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+23,05
+
+24,84
+
+26,02
+
+27,54
+
+21,15
+
+30-44 días
+
+0,57
+
+0,61
+
+0,67
+
+2,10
+
+1,72
+
+60 días o más
+
+0,98
+
+1,09
+
+1,19
+
+3,21
+
+2,57
+
+BADLAR Total (más de US$1 millón, 30-35 días)
+
+0,55
+
+0,55
+
+0,62
+
+1,70
+
+1,41
+
+BADLAR Bancos privados (más de US$1 millón, 30-35 días)
+
+1,11
+
+1,10
+
+1,06
+
+2,57
+
+2,28
+
+Sep-16
+
+Ago-16
+
+Jul-16
+
+Dic-15
+
+Sep-15
+
+Tasa de interés bruta a 30 días
+
+25,81
+
+27,77
+
+27,43
+
+30,90
+
+23,69
+
+Monto operado (total de plazos)
+
+655
+
+660
+
+619
+
+956
+
+642
+
+Adelantos en cuenta corriente
+
+33,62
+
+35,09
+
+35,90
+
+34,50
+
+30,31
+
+Documentos a sóla firma
+
+28,10
+
+29,88
+
+31,47
+
+30,61
+
+25,24
+
+Hipotecarios
+
+23,45
+
+24,03
+
+24,59
+
+22,86
+
+23,64
+
+Prendarios
+
+22,82
+
+23,88
+
+24,83
+
+26,00
+
+24,49
+
+Personales
+
+42,63
+
+42,39
+
+42,50
+
+39,00
+
+36,73
+
+Tarjetas de crédito
+
+s/d
+
+45,24
+
+45,79
+
+40,12
+
+39,39
+
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones
+
+28,53
+
+30,05
+
+30,75
+
+30,33
+
+24,47
+
+Tasas de Interés Internacionales
+
+Sep-16
+
+Ago-16
+
+Jul-16
+
+Dic-15
+
+Sep-15
+
+1 mes
+
+0,53
+
+0,51
+
+0,48
+
+0,36
+
+0,20
+
+6 meses
+
+1,25
+
+1,20
+
+1,00
+
+0,77
+
+0,54
+
+2 años
+
+0,76
+
+0,74
+
+0,67
+
+0,97
+
+0,71
+
+10 años
+
+1,63
+
+1,56
+
+1,50
+
+2,35
+
+2,16
+
+FED Funds Rate
+
+0,50
+
+0,50
+
+0,50
+
+0,39
+
+0,25
+
+SELIC (a 1 año)
+
+14,25
+
+14,25
+
+14,25
+
+14,25
+
+14,25
+
+Call en pesos (a 15 días)
+
+Plazo Fijo
+En pesos
+
+En dólares
+
+Tasas de Interés Activas
+Cauciones en pesos
+
+Préstamos al sector privado en pesos (1)
+
+LIBOR
+
+US Treasury Bond
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden al
+requerimiento informativo diario SISCEN 18.
+
+Informe Monetario | Septiembre de 2016 | BCRA | 14
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés de Referencia
+
+Sep-16
+
+Ago-16
+
+Jul-16
+
+Dic-15
+
+Sep-15
+
+Pasivos 1 día
+
+23,15
+
+25,20
+
+26,08
+
+20,81
+
+18,00
+
+Pasivos 7 días
+
+24,15
+
+26,20
+
+27,08
+
+22,81
+
+20,00
+
+Activos 7 días
+
+33,15
+
+35,20
+
+36,08
+
+27,00
+
+24,00
+
+26,44
+
+27,72
+
+28,18
+
+24,81
+
+22,28
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+
+8.796
+
+6.668
+
+7.340
+
+5.651
+
+3.911
+
+Tasas de LEBAC en pesos (1)
+1 mes
+
+s/o
+
+Tasas de pases BCRA
+
+Tasas de pases entre terceros rueda REPO
+1 día
+
+27,13
+
+29,2
+
+30,2
+
+35,7
+
+2 meses
+
+26,28
+
+28,3
+
+29,4
+
+34,7
+
+s/o
+
+3 meses
+
+25,65
+
+27,71
+
+28,64
+
+32,31
+
+25,95
+
+Tasas de LEBAC en dólares (1) (2)
+1 mes
+
+s/o
+
+s/o
+
+s/o
+
+3,22
+
+3,25
+
+3 meses
+
+s/o
+
+s/o
+
+s/o
+
+3,69
+
+3,90
+
+6 meses
+
+s/o
+
+s/o
+
+s/o
+
+3,75
+
+4,00
+
+12 meses
+
+s/o
+
+s/o
+
+s/o
+
+3,96
+
+4,20
+
+12.068
+
+13.618
+
+11282
+
+2813
+
+3482
+
+Sep-16
+
+Ago-16
+
+Jul-16
+
+Dic-15
+
+Sep-15
+
+Mayorista
+
+15,12
+
+14,84
+
+14,90
+
+11,39
+
+9,36
+
+Minorista
+
+15,15
+
+14,91
+
+14,97
+
+11,51
+
+9,38
+
+NDF 1 mes
+
+15,36
+
+15,21
+
+15,15
+
+13,48
+
+9,53
+
+ROFEX 1 mes
+
+15,41
+
+15,18
+
+15,27
+
+12,80
+
+9,50
+
+7.608
+
+6.265
+
+6.124
+
+3.856
+
+3.929
+
+Real (Pesos x Real)
+
+4,65
+
+4,62
+
+4,56
+
+2,93
+
+2,40
+
+Euro (Pesos x Euro)
+
+16,95
+
+16,63
+
+16,54
+
+12,43
+
+10,52
+
+Sep-16
+
+Ago-16
+
+Jul-16
+
+Dic-15
+
+Sep-15
+
+Indice
+
+16.173
+
+15.532
+
+15.434
+
+12.849
+
+10.433
+
+Monto operado (millones de pesos)
+
+286
+
+240
+
+340
+
+204
+
+183
+
+DISCOUNT (US$ - Leg. NY)
+
+114,9
+
+115,1
+
+114,0
+
+140,5
+
+148,3
+
+BONAR X (US$)
+
+102,6
+
+102,6
+
+102,9
+
+130,5
+
+144,1
+
+DISCOUNT ($)
+
+116,8
+
+116,8
+
+118,8
+
+120,6
+
+81,2
+
+Spread BONAR X vs. US Treasury Bond
+
+240
+
+268
+
+312
+
+639
+
+856
+
+EMBI+ Argentina (3)
+
+447
+
+490
+
+511
+
+476
+
+561
+
+EMBI+ Latinoamérica
+
+469
+
+480
+
+497
+
+576
+
+579
+
+Monto operado de LEBAC en el mercado secundario (promedio diario)
+Mercado Cambiario
+Dólar Spot
+
+Dólar Futuro
+
+Monto operado (total de plazos, millones de pesos)
+
+Mercado de Capitales
+MERVAL
+
+Bonos del Gobierno (en paridad)
+
+Riesgo País (puntos básicos)
+
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+(2) A partir del 22/12/2015 las Letras en dólares liquidables en la misma moneda se dividen en segmento Interno para los plazos de 1 y 3 meses, y
+segmento Externo para los plazos de 6 y 12 meses.
+(3) El 27-abr-16 la prima de riesgo del EMBI subió más de 100 p.b. debido a factores técnicos (corrección de precios
+del efecto de cupones que no pudieron ser cobrados desde mediados de 2014).
+
+Informe Monetario | Septiembre de 2016 | BCRA | 15
+
+9. Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35 días de plazo
+BCBA: Bolsa de Comercio de Buenos Aires.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en el BCRA.
+BOVESPA: Índice accionario de la Bolsa de Valores de San Pablo (Brasil).
+CAFCI: Cámara Argentina de Fondos Comunes de Inversión.
+CDS: Credit Default Swaps.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEGs: Derechos Especiales de Giro.
+EE.UU.: Estados Unidos de América.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+EMBI: Emerging Markets Bonds Index.
+FCI: Fondo Común de Inversión.
+FF: Fideicomiso Financiero.
+GBA: Gran Buenos Aires.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IGBVL: Índice General de la Bolsa de Valores de Lima.
+IGPA: Índice General de Precios de Acciones.
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+LFPIP: Línea de Financiamiento para la Producción y la Inclusión Financiera
+LIBOR: London Interbank Offered Rate.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos y los depósitos a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios en pesos y
+el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques cancelatorios y el
+total de depósitos en pesos y en moneda extranjera del sector público y privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+MULC: Mercado Único y Libre de Cambios.
+MSCI: Morgan Stanley Capital Investment.
+NDF: Non deliverable forward.
+NOBAC: Notas del Banco Central.
+OCT: Operaciones Concertadas a Término.
+ON: Obligación Negociable.
+PFPB: Programa de Financiamiento Productivo del Bicentenario.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+S&P: Standard and Poors.
+TIR: Tasa Interna de Retorno.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo
+VCP: Valor de deuda de Corto Plazo.
+VN: Valor Nominal.
+VRD: Valor Representativo de Deuda.
+
+Informe Monetario | Septiembre de 2016 | BCRA | 16
+
+

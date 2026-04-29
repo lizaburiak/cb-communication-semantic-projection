@@ -1,0 +1,3293 @@
+Informe Monetario M ensual
+Agosto de 2016
+
+Contenidos
+
+1. Síntesis | Pág. 3
+2. Tasas de interés | Pág. 4
+Tasas de interés de política monetaria | Pág. 4
+Tasas de interés del mercado | Pág. 5
+3. Agregados monetarios | Pág. 6
+4.Préstamos | Pág. 7
+5. Liquidez de las entidades financieras | Pág. 9
+6. Reservas internacionales y mercado de divisas | Pág. 10
+7. Principales medidas de política de otros bancos centrales | Pág. 11
+8. Indicadores monetarios y financieros | Pág. 13
+9. Glosario | Pág. 17
+
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA
+
+El cierre estadístico de este informe fue el 6 de septiembre de 2016. Todas las cifras son provisorias
+y están sujetas a revisión.
+
+1. Síntesis1
+•
+Los índices de precios al consumidor publicados en agosto confirmaron que el proceso de desinflación continuó en julio. El nivel general de precios a nivel nacional aumentó en promedio un 2% durante dicho mes2. En adelante, la volatilidad asociada a las correcciones de precios regulados sobre el nivel
+general de los índices de precios tornará más relevante enfocar la atención sobre la evolución del componente núcleo de los mismos. En julio, todos los indicadores de inflación núcleo mostraron una desaceleración mensual.
+•
+Los distintos indicadores que sigue el BCRA señalan que en agosto la desaceleración de la inflación continuó, aún sin considerar el efecto de la reversión en los incrementos de los precios regulados. A
+su vez, los relevamientos publicados indican que las expectativas de inflación para el último trimestre del
+año se mantienen muy cerca del objetivo del BCRA para ese período.
+•
+Teniendo en cuenta toda esta información, en el transcurso de agosto el BCRA disminuyó la tasa
+de interés de la LEBAC de 35 días por un total de 2 p.p., llevándola a 28,25% al término del mes. Las
+tasas de interés de sus operaciones de pases pasivos y activos fueron reducidas en igual magnitud y a
+fines de agosto se ubicaron en 24%-33% y 25%-34%, para los segmentos de 1 día y 7 días, respectivamente. En la primera semana de septiembre el BCRA bajó 0,5 p.p. adicionales su tasa de interés de referencia, dejándola en 27,75%; en igual medida redujo las tasas de las operaciones de pases. El BCRA
+seguirá manteniendo un claro sesgo antiinflacionario para asegurar que el proceso de desinflación continúe hacia su objetivo para este año de una inflación mensual de 1,5% o menor en el último trimestre.
+Asimismo, la autoridad monetaria conducirá sus decisiones acentuando el foco sobre las expectativas de
+mediano plazo, en especial las del año 2017, en vistas de los rezagos que presentan los mecanismos de
+transmisión de la política monetaria.
+•
+Las tasas de interés de más corto plazo –principalmente las operadas en los mercados interfinancieros y las aplicadas a los préstamos otorgados mediante adelantos de hasta 7 días– del mercado monetario se mantuvieron dentro del corredor de tasas de interés establecido por el Banco Central en el mercado de pases. Por otra parte, las tasas de interés pagadas por los depósitos a plazo fijo en pesos mantuvieron una tendencia descendente en el transcurso del mes.
+•
+La base monetaria desaceleró su crecimiento interanual, ya que la expansión asociada a las compras de divisas y las operaciones con el sector público fueron casi completamente esterilizadas mediante
+las colocaciones de LEBAC. A su vez, los agregados monetarios más amplios continuaron moderando su
+ritmo de expansión, tal como ha venido ocurriendo a lo largo de lo que va de 2016.
+•
+Los préstamos en pesos al sector privado continuaron mostrando un crecimiento acotado, que en
+agosto alcanzó a 0,6%. En cambio, el financiamiento en dólares siguió exhibiendo un destacado dinamismo y en agosto aumentó 8,9% (US$590 millones), totalizando en lo que va del año un incremento de
+148% (US$4.310 millones). Así, el saldo promedio del mes superó los US$7.000 millones. La tendencia
+creciente que vienen mostrando estos préstamos se explica por el comportamiento de los documentos a
+sola firma, línea fuertemente asociada al comercio exterior.
+•
+Los depósitos en pesos disminuyeron en el mes, impulsados por las colocaciones del sector público. En cambio, los depósitos en pesos del sector privado aumentaron, principalmente por las colocaciones a plazo del segmento minorista (de menos de $1 millón), que en agosto alcanzaron un crecimiento
+interanual de 52%.
+
+1
+
+Excepto que se indique lo contrario, las cifras a las que se hace referencia son promedios mensuales de datos diarios.
+Ver página 45 del Informe de Política Monetaria de julio 2016, en:
+http://www.bcra.gov.ar/Pdfs/PoliticaMonetaria/IPOM_Julio_2016.pdf
+
+2
+
+Informe Monetario | Agosto de 2016 | BCRA | 3
+
+2. Tasas de interés3
+Tasas de interés de política monetaria
+
+Gráfico 2.1
+Inflación Mensual - Niveles Generales
+
+%
+
+6
+Ciudad de Buenos Aires
+
+San Luis
+
+INDEC
+
+Córdoba
+
+Los índices de precios publicados en el transcurso de
+agosto confirmaron que el proceso de desinflación continuó en julio (ver Gráfico 2.1). A nivel nacional, los
+precios al consumidor aumentaron en promedio un 2%
+en dicho mes. La volatilidad que generan las correcciones de precios regulados sobre el nivel general de los índices de precios tornará aún más relevante enfocar la
+atención sobre la evolución del componente núcleo de
+los mismos. En ese sentido, todos los indicadores públicos de inflación núcleo conocidos mostraron una desaceleración de este componente en julio (ver Gráfico
+2.2).
+
+Mendoza
+
+5
+4
+3
+2
+1
+0
+may-16
+
+jun-16
+
+jul-16
+
+Fuentes: Dirección General de Estadística y Censos del GCBA, INDEC, Direcciones Provinciales de
+Estadísticas y Censos de San Luis, Córdoba y Mendoza.
+
+Para agosto, los diversos indicadores que sigue el BCRA
+señalan que la desaceleración de la inflación continuó,
+aún sin considerar el efecto de la reversión en los incrementos de los precios regulados. Por otra parte, los distintos relevamientos publicados indican que las expectativas de inflación para el último trimestre del año se
+mantienen muy cerca del objetivo del BCRA para ese
+período.
+
+Gráfico 2.2
+Inflación Núcleo Mensual
+
+%
+
+6
+IPCBA Resto
+
+5
+
+INDEC Núcleo
+Córdoba - Núcleo
+
+4
+3
+2
+1
+0
+may-16
+
+jun-16
+
+jul-16
+
+Fuentes: Dirección General de Estadística y Censos del GCBA, INDEC, Dirección Provincial de Estadística y
+Censos de Córdoba.
+
+En el mercado primario las tasas de interés de las LEBAC
+con plazos superiores experimentaron menores descensos
+que los que exhibieron las especies más cortas, lo que generó una pendiente de la curva de rendimientos más aplanada. En la última licitación del mes, la tasa de corte de la
+LEBAC de 252 días se ubicó en 25,6%, 1,4 p.p. por debajo de su nivel a fines de julio (ver Gráfico 2.3).
+
+Gráfico 2.3
+Tasa de Interés de LEBAC en el Mercado Primario
+TNA %
+
+(por licitación)
+
+32
+
+30-Ago-16
+
+02-Ago-16
+
+28-Jun-16
+
+31
+
+30
+
+29
+
+28
+
+27
+
+26
+
+Plazo
+25
+0
+
+30
+
+60
+
+90
+
+120
+
+150
+
+180
+
+210
+
+240
+
+270
+
+Considerando toda esta información, en el transcurso de
+agosto el BCRA disminuyó la tasa de interés de la LEBAC de 35 días por un total de 2 p.p., llevándola a
+28,25% al término del mes. Antes de la publicación de
+este informe, en la primera licitación de septiembre se
+dispuso una reducción adicional de 0,5 p.p., llevando esta tasa de interés a 27,75%.
+
+300
+
+330
+
+En tanto, el Banco Central siguió operando activamente
+en el mercado secundario de forma de inducir una convergencia de los rendimientos observados dentro de un
+corredor de +/- 0,5 p.p. respecto a la tasa de política monetaria. Las operaciones se efectuaron con la especie de
+35 días, realizándose ventas en el mes por un total de
+VN$40.600 millones aproximadamente (ver Gráfico
+2.4).
+
+Fuente: BCRA
+
+3
+
+Las tasas de interés a que se hace referencia en esta sección están expresadas como tasas nominales anuales (TNA).
+
+Informe Monetario | Agosto de 2016 | BCRA | 4
+
+Gráfico 2.4
+Tasas de Interés Mercado Primario y Secundario
+
+TNA%
+
+(especies de 35 días de plazo, datos diarios)
+
+42
+
+millones $
+
+18.000
+
+Monto operado por el BCRA en el M. Secundario (eje derecho)
+Tasa de política monetaria
+Tasas Mercado Secundario
+Tasa de política +/- 0.5 p.p.
+
+40
+
+16.000
+14.000
+
+38
+
+12.000
+
+36
+
+10.000
+34
+8.000
+32
+6.000
+30
+
+De manera compatible con lo dispuesto para la tasa de
+interés de la LEBAC de 35 días, en agosto el Banco
+Central decidió reducir las tasas de interés de sus operaciones de pases por un total de 2 p.p., tanto para las operaciones de 1 día como a 7 días. De esta forma, a fines
+de agosto las tasas de interés para las operaciones de pases pasivos y activos de 1 día se ubicaron en 24%-33% y
+las correspondientes a pases de 7 días en 25%-34%, respectivamente. Estas tasas de interés también fueron reducidas 0,5 p.p. adicionales en la primera licitación de
+septiembre.
+
+4.000
+
+28
+
+2.000
+
+26
+01-Mar
+
+0
+31-Mar
+
+30-Abr
+
+30-May
+
+29-Jun
+
+29-Jul
+
+28-Ago
+
+A
+Fuente: BCRA
+
+El BCRA seguirá manteniendo un claro sesgo antiinflacionario para asegurar que el proceso de desinflación
+continúe hacia su objetivo para este año de una inflación
+mensual de 1,5% o menor en el último trimestre.
+
+Tasas de interés del mercado
+Las tasas de interés de corto plazo exhibieron trayectorias descendentes, manteniéndose dentro del corredor de
+tasas de interés establecido por el Banco Central en el
+mercado de pases (ver Gráfico 2.5).
+
+Gráfico 2.5
+
+En los mercados interfinancieros, la tasa de interés de
+las operaciones de call a 1 día hábil promedió 28,3% en
+agosto, nivel 0,7 p.p. inferior al valor registrado el mes
+anterior. La tasa de interés promedio de las operaciones
+a 1 día hábil entre entidades financieras en el mercado
+garantizado (rueda REPO) se ubicó en 27,7%, exhibiendo un descenso de 0,6 p.p. El monto promedio diario
+negociado en ambos mercados se mantuvo en torno a los
+$11.100 millones.
+Las tasas de interés activas destinadas principalmente al
+financiamiento de las familias mostraron comportamientos disímiles. Mientras que la tasa de interés promedio
+de los préstamos personales se ubicó en 42,4%, manteniéndose prácticamente estable respecto a julio; la correspondiente a los créditos prendarios promedió en
+agosto 23,9%, mostrando una caída de 1 p.p. respecto a
+julio.
+
+Gráfico 2.6
+Tasas de Interés de Corto Plazo
+(datos diarios)
+
+%; p.p.
+
+LEBAC 35 días
+Depósitos hasta $100 mil hasta 35 días - bancos privados
+BADLAR bancos privados
+
+40
+
+En lo que respecta a las tasas de interés asociadas al financiamiento de las operaciones vinculadas a la actividad comercial, la aplicada sobre los préstamos otorgados
+mediante documentos a sola firma promedió 29,9%,
+mostrando una caída de 1,6 p.p. respecto al mes previo.
+Por su parte, la tasa de interés de los documentos descontados se mantuvo prácticamente estable respecto al
+mes previo y se ubicó en 25,3%.
+
+36
+
+32
+
+28
+
+24
+
+20
+Dic-15
+
+Dic-15
+
+Fuente: BCRA
+
+Ene-16
+
+Feb-16
+
+Mar-16
+
+Abr-16
+
+May-16
+
+Jun-16
+
+Jul-16
+
+Ago-16
+
+En lo que respecta a las tasas pasivas, la BADLAR –tasa
+de interés por depósitos a plazo fijo de $1 millón y más,
+de 30 a 35 días de plazo– de bancos privados, se ubicó
+
+Informe Monetario | Agosto de 2016 | BCRA | 5
+
+en 24,8%, acumulando una caída de 1,2 p.p. respecto al
+mes previo. Por su parte, la tasa de interés pagada por
+las entidades privadas por los depósitos a plazo fijo de
+hasta $100 mil y hasta 35 días de plazo acumuló un descenso mensual de 1,6 p.p. y pasó a promediar 22,2% en
+julio (ver Gráfico 2.6).
+
+Gráfico 3.1
+Factores de Explicación de la Base Monetaria
+
+miles de
+millones de $
+
+(Agosto 2016, en promedio)
+
+30
+20
+10
+0
+
+3. Agregados monetarios1
+
+-10
+-20
+-30
+-40
+
+S. Privado Tesoro Adelantos
+y Otros Nacional
+y
+Utilidades
+Compras de Divisas
+
+Resto
+
+Otras Operaciones
+con el Tesoro
+Nacional
+
+LEBAC y
+NOBAC
+
+Pases
+
+Fuente: BCRA
+
+Gráfico 3.2
+Agregados Monetarios
+
+%
+
+(variación interanual)
+
+45
+
+40
+
+En agosto, la base monetaria presentó un crecimiento
+mensual de 0,6%, con un incremento en el circulante en
+poder del público que resultó parcialmente compensado
+Otros Circulante Reservas
+en Público Bancarias por la disminución de las reservas bancarias. El aumento
+de la demanda de base monetaria en el período se abasteció mediante las compras netas de divisas de la autoridad monetaria al sector privado y al sector público, y las
+transferencias del Banco Central al Tesoro, consistentes
+con el límite anual de $160.000 millones (ver Gráfico
+3.1). Gran parte de la expansión monetaria asociada a
+dichas operaciones fue esterilizada mediante la colocación de LEBAC. En términos interanuales, la base monetaria presentó una variación de 28,2%, 1,7 p.p. por
+debajo del nivel de julio (ver Gráfico 3.2).
+
+35
+
+Los restantes agregados monetarios continuaron moderando su ritmo de expansión. La variación interanual del
+25
+M34 disminuyó 2,3 p.p. hasta 20,7%, mientras que la del
+Base Monetaria
+dinero transaccional del sector privado (M2 Privado5) se
+M2 Privado
+20
+M3
+redujo 1,2 p.p. hasta 19,4%. Este último agregado mantuvo su saldo estable, con una reducción en los depósitos
+15
+Ago-11 Feb-12 Ago-12 Feb-13 Ago-13 Feb-14 Ago-14 Feb-15 Ago-15 Feb-16 Ago-16
+a la vista que compensó la mencionada suba en el circuNota: el M3 incluye el circulante en poder del público y el total de depósitos en pesos.
+Fuente: BCRA
+lante en poder del público.
+30
+
+Los depósitos a plazo fijo del sector privado aumentaron
+2,2% en agosto, impulsados principalmente por el segmento minorista. En efecto, las colocaciones de menos
+de $1 millón crecieron 3,2% (52% i.a.), manteniendo un
+elevado dinamismo (ver Gráfico 3.3). En tanto, los depósitos del segmento mayorista registraron un incremento de 1%, en un contexto en el que desde mediados de
+julio las tenencias de LEBAC del sector privado no financiero volvieron a mostrar una trayectoria ascendente.
+
+Gráfico 3.3
+Depósitos a Plazo Fijo en Pesos del Sector Privado
+
+miles de
+millones de $
+
+300
+
+280
+
+260
+
+(evolución del saldo diario)
+
+%
+
+Var. Prom. Mensual
+
+8
+6
+4
+2
+0
+-2
+-4
+-6
+-8
+Feb-16
+
+Mar-16
+
+Abr-16
+
+May-16
+
+Jun-16
+
+Jul-16
+
+Ago-16
+
+240
+
+Más de $1 millón
+Menos de $1 millón
+
+220
+
+200
+
+180
+Ago-15
+
+Oct-15
+
+Dic-15
+
+Feb-16
+
+Abr-16
+
+Jun-16
+
+Ago-16
+
+El total de depósitos en pesos del sector privado presentó en agosto un crecimiento de 0,2%, mientras que los
+correspondientes al sector público cayeron 2,7%. La
+disminución de las colocaciones del sector público estuvo explicada por la caída de los depósitos a plazo del
+Fondo de Garantía de Sustentabilidad del Sistema Integrado Previsional Argentino (FGS) que en los últimos
+
+Fuente: BCRA
+
+4
+
+Incluye el circulante en poder del público, los cheques cancelatorios en pesos y los depósitos de los sectores privado y público
+no financieros en pesos.
+5
+Incluye el circulante en poder del público, los cheques cancelatorios en pesos y los depósitos a la vista del sector privado.
+
+Informe Monetario | Agosto de 2016 | BCRA | 6
+
+días del mes, efectuó el préstamo asociado a la devolución del 15% de los recursos coparticipables que habían
+sido retenidos a las provincias desde 19926. De esta
+forma, el total de depósitos en pesos (incluyendo tanto
+los del sector público como los del sector privado) dis31-Ago-16
+12,7
+minuyó 0,4%, exhibiendo una variación interanual de
+31-Ago-16 21,8%.
+
+Gráfico 3.4
+Depósitos en Moneda Extranjera del Sector Privado
+
+miles de
+millones de US$
+
+16
+
+Total Privados
+
+14
+
+Menos US$1 milllón (eje der.)
+12
+
+10,5
+10
+
+El saldo promedio mensual de los depósitos en moneda
+extranjera aumentó 2%, con leves reducciones en las colocaciones del sector público que resultaron más que
+compensadas por el aumento en los depósitos del sector
+privado. Estos últimos aumentaron US$400 millones a
+lo largo de agosto, alcanzando un saldo de US$12.700
+millones, el mayor nivel desde fines de 2011 (ver Gráfico 3.4), impulsadas por las imposiciones de menos de
+US$1 millón que mantuvieron su tendencia creciente.
+
+8
+
+6
+
+4
+Jul-11
+
+Ene-12
+
+Jul-12
+
+Ene-13
+
+Jul-13
+
+Ene-14
+
+Jul-14
+
+Ene-15
+
+Jul-15
+
+Ene-16
+
+Jul-16
+
+Fuente: BCRA
+
+Gráfico 4.1
+
+Préstamos en Pesos al Sector Privado
+
+%
+
+%
+
+6
+Variación mensual
+5
+
+Var. i.a. (eje derecho)
+
+Finalmente, el agregado monetario más amplio, M3*7 ,
+aumentó 0,3%, presentando una variación interanual de
+70
+28,4%.
+60
+
+4
+
+50
+
+4. Préstamos 1 8
+
+3
+40
+
+2
+
+En agosto, los préstamos en pesos al sector privado presentaron un ligero incremento y continuaron desacelerando su ritmo de expansión interanual (ver Gráfico
+20
+4.1). El crecimiento del mes fue de 0,6% ($4.950 millo10 nes) y estuvo impulsado fundamentalmente por los préstamos personales, mientras que la variación respecto al
+0
+mismo mes de 2015 se ubicó en 22%, 2,2 p.p. por debaAgo-16
+jo de la observada el mes pasado.
+30
+
+1
+0
+-1
+-2
+Ago-07
+
+Ago-08
+
+Ago-09
+
+Ago-10
+
+Ago-11
+
+Ago-12
+
+Ago-13
+
+Ago-14
+
+Ago-15
+
+Fuente: BCRA
+
+Gráfico 4.2
+
+Préstamos Personales en Pesos al Sector Privado
+
+(promedio diario de montos otorgados, plazo promedio y TNA)
+
+millones $
+
+650
+
+TNA %; meses
+
+52
+
+Montos
+
+600
+
+Tasa de interés (eje der.)
+
+550
+
+Plazo promedio (en meses - eje der.)
+
+48
+
+500
+450
+
+44
+
+400
+350
+
+40
+
+300
+250
+
+36
+
+200
+150
+
+32
+
+100
+50
+0
+Ago-12
+Fuente: BCRA
+
+Feb-13
+
+Ago-13
+
+Feb-14
+
+Ago-14
+
+Feb-15
+
+Ago-15
+
+Feb-16
+
+28
+Ago-16
+
+Dentro de las líneas destinadas a financiar el consumo
+de los hogares, se destacaron los préstamos personales,
+con un crecimiento mensual de 3,1% ($5.620 millones),
+el mayor de los últimos nueve meses. Así, la variación
+interanual se mantuvo relativamente estable respecto al
+mes previo, ubicándose en 32,5%. Contemplando la
+evolución de los nuevos préstamos, se verifican aumentos en julio y agosto. Así, el monto promedio diario alcanzó a $600 millones en el último mes, superando el
+máximo observado en noviembre de 2015 (ver Gráfico
+4.2). En cuanto a las financiaciones con tarjetas de crédito, mantuvieron su saldo promedio mensual prácticamente estable. Esto llevó a una nueva disminución de su
+tasa de crecimiento interanual, que se redujo 3,6 p.p.
+hasta ubicarse en 39,8%.
+
+6
+
+En el marco de los convenios ratificados por la Ley 27.260.
+Incluye el M3 y los depósitos de los sectores público y privado no financieros en moneda extranjera.
+8
+Las variaciones mensuales de préstamos se encuentran ajustadas por los movimientos contables, fundamentalmente ocasionados
+por traspasos de créditos en cartera de las entidades a fideicomisos financieros. En el presente informe se entiende por “montos
+otorgados” o “nuevos préstamos” a los préstamos (nuevos y renovaciones) concertados en un período. En cambio, la variación
+del saldo se compone de los préstamos concertados, menos las amortizaciones y cancelaciones del período.
+7
+
+Informe Monetario | Agosto de 2016 | BCRA | 7
+
+Respecto a los préstamos con garantía real, los prendarios aceleraron su ritmo de crecimiento mensual, registrando un aumento de 2,6% ($1.090 millones), el mayor
+de este año y superior al de agosto de 2015. En consecuencia, la variación interanual registró un leve aumento
+y se ubicó en el orden del 23%. Por otro lado, analizando la nueva información disponible9 sobre la titularidad
+y el destino de estos préstamos, se verifica que alrededor
+del 70% del saldo corresponde a préstamos otorgados a
+personas físicas y el resto a personas jurídicas. Asimismo, discriminando la información según el destino de
+los fondos se comprueba que la adquisición de automotores representó en junio alrededor del 60% del saldo de
+esta línea, incrementándose dicha participación a más
+del 70% en el caso de las personas físicas (ver Gráfico
+4.3).
+
+Gráfico 4.3
+Prendarios en Pesos al Sector Privado
+(participación por destino en el saldo a Jun-16)
+
+%
+
+100
+
+4
+
+8
+
+16
+
+90
+80
+70
+
+35
+
+60
+
+61
+
+73
+
+Maquinarias
+Automotores
+Otros
+
+50
+40
+30
+49
+20
+31
+
+23
+
+10
+0
+
+Personas Físicas
+
+Personas Jurídicas
+
+Total
+
+Fuente: BCRA
+
+Gráfico 4.4
+Préstamos Hipotecarios a Personas Físicas
+(montos y participación en préstamos pers. físicas)
+
+millones $
+
+%
+
+UVIs
+
+1000
+
+18
+
+Resto
+
+900
+
+15,9
+
+16
+
+UVIS / Pers. Físicas (%; eje der.)
+
+800
+
+14
+
+700
+
+12
+
+600
+10
+500
+8
+400
+6
+
+6,0
+
+300
+
+4
+
+200
+100
+
+2
+
+2,2
+0,3
+
+0
+
+Fuente: BCRA
+
+0
+
+May-16
+
+Gráfico 4.5
+
+miles de
+millones de US$
+
+Jun-16
+
+Jul-16
+
+Ago-16
+
+Préstamos en Moneda Extranjera al Sector Privado
+millones u$s
+
+8,5
+
+Variación de saldos promedios mensuales
+
+1.000
+600
+
+7,5
+
+200
+-200
+
+6,5
+
+Documentos a sola firma
+Tarjetas
+
+-600
+
+5,5
+
+Resto
+
+-1.000
+Ago-15
+
+Nov-15
+
+Feb-16
+
+May-16
+
+Ago-16
+
+4,5
+
+3,5
+
+Fuente: BCRA
+
+9
+
+Los préstamos con destino esencialmente comercial presentaron variaciones acotadas. Las financiaciones instrumentadas mediante documentos mantuvieron su saldo
+estable, mientras que su variación interanual se redujo
+desde 17,7% en julio a 12,2% en agosto. Dentro de esta
+línea se observaron comportamientos diferenciados según el tipo de operación: el descuento de documentos
+registró un aumento que fue compensado por una disminución de los documentos a sola firma. Cabe mencionar
+que esta última línea viene mostrando un fuerte crecimiento en el segmento en dólares, por lo que habría una
+sustitución de financiamiento comercial en pesos por
+préstamos en moneda extranjera, instrumentados mediante documentos a sola firma. Por su parte, los adelantos registraron una disminución de 0,4% ($450 millones), en línea con lo ocurrido otros años. Así, la tasa de
+crecimiento interanual se ubicó en 24,2%, incrementándose casi 1 p.p. respecto al mes previo.
+
+Saldo diario
+Saldo promedio mensual
+
+2,5
+30-Ago-12
+
+Por su parte, los préstamos con garantía hipotecaria
+mantuvieron su saldo estable a lo largo del mes, acumulando un crecimiento cercano a 10% en términos interanuales. Cabe mencionar que continuaron otorgándose
+préstamos hipotecarios denominamos en Unidades de
+Vivienda (UVIs). En agosto dichos préstamos totalizaron alrededor de $140 millones, lo que representó el
+16% del total de préstamos hipotecarios otorgados a personas físicas (ver Gráfico 4.4). Así, desde el lanzamiento de este instrumento en abril y hasta fines de agosto se
+otorgaron $190 millones aproximadamente, aunque adicionalmente habría sumas aprobadas pero aún no efectivizadas.
+
+30-Ago-13
+
+30-Ago-14
+
+30-Ago-15
+
+30-Ago
+
+Por otra parte, cabe mencionar que se sumó un nuevo
+destino en el marco de la Línea de Financiamiento para
+la Producción y la Inclusión Financiera (LFPIF).Se in-
+
+http://www.bcra.gob.ar/Institucional/DescargaPDF/DownloadPDF.aspx?Id=20
+
+Informe Monetario | Agosto de 2016 | BCRA | 8
+
+corporó la posibilidad de imputar al cupo las financiaciones para capital de trabajo que se destinen a la actividad ganadera, tambera (lechería) u otras actividades
+productivas desarrolladas en economías regionales que
+cuenten con cobertura (Comunicación “A” 6032).
+
+Gráfico 4.6
+Préstamos en Moneda Extranjera al Sector Privado
+
+miles de
+millones u$s
+
+miles de
+millones u$s
+
+(saldo a fin de mes por tipo de destinatario)
+
+8,2
+
+4,2
+Personas Físicas
+3,7
+
+7,2
+
+PyMEs
+Otras Personas Jurídicas (eje derecho)
+
+3,2
+
+6,2
+
+2,7
+
+5,2
+
+2,2
+
+4,2
+
+1,7
+
+3,2
+
+1,2
+
+2,2
+
+0,7
+
+1,2
+
+0,2
+Ago-07
+
+0,2
+Ago-08
+
+Ago-09
+
+Ago-10
+
+Ago-11
+
+Ago-12
+
+Ago-13
+
+Ago-14
+
+Ago-15
+
+5. Liquidez
+de las entidades financieras1
+
+Fuente: BCRA
+
+Gráfico 5.1
+Liquidez en Pesos de las Entidades Financieras
+% de los
+depósitos
+
+CCBCRA
+
+45
+40
+
+38,8
+
+Por último, los préstamos en moneda extranjera al sector
+privado continuaron exhibiendo un gran dinamismo. En
+agosto, el financiamiento en dólares registró un aumento
+de 8,9% (US$590 millones) y en lo que va del año acumula un incremento de 148% (US$4.310 millones). Así,
+el saldo promedio del mes superó los US$7.000 millones. La tendencia creciente que vienen mostrando estos
+préstamos se explica por el comportamiento de los documentos a sola firma, línea fuertemente asociada al
+comercio exterior (ver Gráfico 4.5). En la misma dirección y distinguiendo por tipo de destinatario, se advierte
+desde fines de 2015 un fuerte aumento de los préstamos
+en dólares otorgados a empresas (PyMEs y otras personas jurídicas; ver Gráfico 4.6).
+
+38,0
+
+36,9
+
+Efectivo
+
+36,7
+
+36,9
+
+Pases Netos
+
+37,9
+
+38,6
+
+LEBAC y NOBAC
+
+Liquidez Amplia
+42,3
+
+42,0
+
+21,6
+
+21,8
+
+1,4
+
+1,1
+
+4,2
+
+4,2
+
+15,2
+
+15,0
+
+Jul-16
+
+Ago-16
+
+40,2
+37,3
+
+36,8
+
+37,6
+
+35
+30
+25
+20
+15
+
+Durante agosto se revirtió la tendencia registrada en los
+últimos meses, ya que se registró una caída de los depósitos (explicada por el comportamiento los depósitos del
+sector público; ver sección Agregados Monetarios) mientras que los préstamos presentaron un crecimiento moderado. Este comportamiento implicó que el ratio de liquidez amplia en moneda local (suma del efectivo en bancos,
+la cuenta corriente de las entidades en el Banco Central,
+los pases netos con tal entidad y la tenencia de LEBAC,
+como porcentaje de los depósitos en pesos) se redujera levemente a 42% (ver Gráfico 5.1), 0,3 p.p. menor al máximo registrado el mes previo. En este marco, las entidades financieras finalizaron el mes con un excedente en la
+posición de Efectivo Mínimo equivalente a 0,2% de los
+depósitos totales en pesos.
+
+10
+5
+0
+
+Ago-15 Sep-15
+
+Oct-15 Nov-15
+
+* LEBAC y NOBAC a valor efectivo.
+Fuente: BCRA
+
+Dic-15
+
+Ene-16
+
+Feb-16 Mar-16 Abr-16 May-16
+
+Jun-16
+
+Por su parte, en el segmento en moneda extranjera, se
+prolongó el fuerte crecimiento de los préstamos en dólares, que superaron el incremento en el total de depósitos.
+Estos factores contribuyeron a que el ratio de liquidez en
+moneda extranjera (suma del efectivo en bancos, la cuenta
+corriente de las entidades en el Banco Central, los pases
+netos con tal entidad y la tenencia de LEBAC en moneda
+extranjera, como porcentaje de los depósitos en dólares)
+continuara disminuyendo hasta 75,8%, 4,5 p.p. por debajo
+del observado el mes anterior.
+
+Informe Monetario | Agosto de 2016 | BCRA | 9
+
+6. Reservas internacionales y mercado de divisas
+En agosto, las reservas internacionales disminuyeron
+US$1.362 millones, finalizando el período en
+US$31.150 millones (ver Gráfico 6.1). La reducción se
+vio reflejada en una caída de las cuentas corrientes en
+moneda extranjera de las entidades en el BCRA, originada en distintos motivos: cancelación de deuda externa
+de las propias entidades; otorgamiento de créditos locales en dólares (ver sección Préstamos), colocación de
+deuda del Tesoro Nacional en el mercado local, que luego éste utilizó para afrontar sus vencimientos en dólares;
+y también disminución de las tenencias de moneda extranjera de las entidades para abastecer el mercado de
+cambios.
+
+Gráfico 6.1
+Reservas Internacionales del BCRA
+
+miles de
+millones de U$S
+
+60
+
+50
+
+40
+
+miles de
+millones de U$S
+
+30
+
+36
+34
+
+20
+
+32
+
+17-Dic-15
+Unificación
+Cambiaria
+
+30
+28
+
+10
+
+26
+24
+01-Dic
+
+0
+Ene-02
+
+Ene-04
+
+Ene-06
+
+01-Feb
+
+Ene-08
+
+Ene-10
+
+01-Abr
+
+01-Jun
+
+Ene-12
+
+01-Ago
+
+Ene-14
+
+Ene-16
+
+Fuente: BCRA
+
+Por otra parte, cabe mencionar que el Ministerio de Hacienda y Finanzas Públicas emitió una Letra del Tesoro
+Nacional intransferible por US$376 millones, que fue
+suscripta por el BCRA, con el objeto de cancelar el 25%
+del aumento de la cuota de la República Argentina en el
+Fondo Monetario Internacional10. Cabe mencionar que
+esta operación sólo genera un cambio cualitativo en el
+activo del BCRA, dado que Derechos Especiales de Giro (DEG) como producto de dicha colocación quedarán
+depositados en el BCRA por un monto equivalente,
+siendo considerados activos de reserva internacional.
+
+Gráfico 7.1
+11
+
+%
+
+9
+
+Tasa de Interés, de Desempleo,Tasa y Meta de Inflación, y Política
+Monetaria no Convencional
+Asset Purchase Facility (Eje Der)
+Inglaterra
+
+El tipo de cambio de referencia del peso / dólar estadounidense finalizó agosto en 14,9, registrando una reduc500
+ción de 1% respecto del cierre de julio. Al igual que en
+450
+los meses previos, el Banco Central permitió que el
+400
+mercado estableciera libremente la paridad de las opera350
+ciones de compraventa de moneda extranjera, sólo reali300
+zando operaciones de cambio puntuales con el Tesoro
+250
+Nacional. De esta forma, el régimen cambiario adoptado
+200
+150 brinda flexibilidad a la economía nacional para afrontar
+100 eventuales acontecimientos externos.
+
+£ Miles de
+Millones
+
+Tasa de Desempleo
+Meta de Inflación
+Tasa de Inflación
+Tasa de Política Monetaria
+
+7
+
+5
+
+3
+
+1
+
+50
+-1
+Ene-06
+
+0
+Ene-07
+
+Ene-08
+
+Ene-09
+
+Ene-10
+
+Fuente: BCRA en base a datos de bankofengland.co.uk y ONS.gov.uk
+
+10
+11
+
+Ene-11
+
+Ene-12
+
+Ene-13
+
+Ene-14
+
+Ene-15
+
+Ene-16
+
+Cabe destacar que, mediante la Comunicación “A”
+6037, el BCRA determinó la derogación de las normas
+remanentes que restringían las operaciones en el mercado cambiario (cepo). Asimismo, se sancionó un nuevo
+ordenamiento con el objetivo de simplificar el mercado
+de cambios, eliminar requisitos burocráticos y reducir
+los costos operativos para todos los actores11.
+
+Resolución 262 – E/2016, Ministerio de Hacienda y Finanzas Públicas.
+Ver http://www.bcra.gov.ar/Institucional/DescargaPDF/DownloadPDF.aspx?Id=5
+
+Informe Monetario | Agosto de 2016 | BCRA | 10
+
+7. Principales medidas de política
+de otros bancos centrales
+Durante el mes de agosto hubieron pocas novedades en
+lo que respecta a medidas por parte de otros bancos
+centrales. La más relevante fue la decisión de la
+autoridad monetaria inglesa de recurrir a un nuevo set
+de medidas expansivas tras el referendum en donde el
+Reino Unido decidió salir de la Unión Europea
+(Brexit)12.
+
+Gráfico 7.2
+Dólar por Libra
+2,8
+2,6
+2,4
+2,2
+2,0
+1,8
+1,6
+1,4
+1,2
+1,0
+Ene-71 Ene-75 Ene-79 Ene-83 Ene-87 Ene-91 Ene-95 Ene-99 Ene-03 Ene-07 Ene-11 Ene-15
+Fuente: BCRA en base a Bloomberg
+
+Gráfico 7.3
+%
+
+30
+
+Tasa de Interés, y Tasa y Meta de Inflación, e Indicadores de
+Actividad - Brasil
+
+%
+
+Producción Industrial (Var. i.a.)
+Índice de Actividad Económica del BCB (Var. i.a.)
+Tasa de Interés de Referencia (eje der)
+Tasa de Inflación (eje der)
+Límites Meta de Inflación (eje der)
+
+25
+20
+
+18
+16
+14
+
+15
+
+12
+
+10
+10
+5
+8
+0
+6
+
+-5
+
+4
+
+-10
+
+2
+
+-15
+-20
+
+0
+
+Ene-08 Oct-08
+
+Jul-09
+
+Abr-10 Ene-11 Oct-11
+
+Fuente: BCRA en base a Bloomberg, BCB.gov.br e IBGE.gov.br
+
+Jul-12
+
+Abr-13 Ene-14 Oct-14
+
+Jul-15
+
+En efecto, el Comité de Política Monetaria (CPM) del
+Banco de Inglaterra (BoE) sorprendió al mercado con
+un conjunto de tres medidas expansivas, que fueron
+más allá de lo que analistas privados anticipaban. En
+primer lugar, redujo su tasa de interés de política
+monetaria (la Bank Rate) por primera vez desde febrero
+de 2009, y lo hizo en 0,25 p.p., llevándola a 0,25% (ver
+Gráfico 7.1). Junto a ello, incrementó el monto y
+amplió el alcance de su programa de compra de activos.
+Este programa pasó de £375.000 millones a £445.000
+millones. Además, dentro de su programa de expansión
+cuantitativa, el CPM decidió lanzar un nuevo esquema
+de fondeo -el Term Funding Scheme (TFS)- que tiene
+como objetivo brindar liquidez a las entidades
+financieras a una tasa de interés cercana a la Bank Rate
+de manera de facilitar el traspaso al resto de la
+economía de la reducción en la tasa de interés de
+política monetaria. El staff del Banco estima que
+potencialmente el fondeo mediante el TFS podría llegar
+a los £100.000 millones.
+Las autoridades del BoE tomaron estas decisiones tras
+conocer que los primeros datos de actividad post Brexit
+muestran en julio la mayor caída del Purchasing
+Managers Index (PMI) de los servicios (sector que
+representa el 80% del PIB de la economía inglesa)
+después de la evidenciada durante la crisis, en 200913.
+Las medidas fueron dispuestas a pesar de las
+perspectivas de una mayor inflación debido a la
+depreciación de la libra, tras el Brexit, cercana al 11%
+(ver Gráfico 7.2).
+
+Abr-16
+
+Por último, el 31 de agosto el Comité de Política
+Monetaria (COPOM) del Banco Central de Brasil
+(BCB) decidió mantener por novena reunión
+consecutiva el target para la tasa Selic en 14,25% en un
+contexto recesivo (aunque con una leve mejoría en el
+
+12
+
+Sobre el cierre del Informe, la presidente de la Reserva Federal de EE.UU. (FED) mencionó que se incrementaron las probabilidades de un aumento de la tasa de interés de referencia de la FED, dada la buena performance del mercado de trabajo, junto con
+las buenas perspectivas respecto del nivel de actividad e inflación.
+http://www.federalreserve.gov/newsevents/speech/yellen20160826a.htm
+13
+Los primeros datos del nivel de actividad del sector servicios durante agosto muestran una marcada recuperación.
+
+Informe Monetario | Agosto de 2016 | BCRA | 11
+
+margen) y donde la inflación, de 8,7% en julio,
+continuó marcadamente por encima de la meta (4,5% ±
+2 p.p.), aunque con una tendencia decreciente (ver
+Gráfico 7.3). Las proyecciones de la encuesta Focus
+que realiza el BCB indican que se espera una reducción
+de 0,5 p.p. del target de la Selic antes de fin de año.
+
+Informe Monetario | Agosto de 2016 | BCRA | 12
+
+8. Indicadores Monetarios y Financieros
+Cifras en millones, expresadas en la moneda de origen.
+Promedios mensuales
+Principales variables monetarias y del sistema financiero
+
+Variaciones porcentuales
+Ultimos 12
+
+Ago-16
+
+Jul-16
+
+Dic-15
+
+Ago-15
+
+Mensual
+
+675.460
+
+671.463
+
+622.263
+
+526.990
+
+0,6%
+
+28,2%
+
+Circulación monetaria
+
+489.898
+
+483.581
+
+458.844
+
+409.912
+
+1,3%
+
+19,5%
+
+Billetes y Monedas en poder del público
+
+438.163
+
+432.069
+
+408.595
+
+372.321
+
+1,4%
+
+17,7%
+
+Billetes y Monedas en entidades financieras
+
+51.735
+
+51.512
+
+50.248
+
+37.588
+
+0,4%
+
+37,6%
+
+0,3
+
+0,3
+
+0,4
+
+0,0
+
+-11,2%
+
+-
+
+185.562
+
+187.881
+
+163.418
+
+117.078
+
+-1,2%
+
+58,5%
+
+Pasivos
+
+29.044
+
+35.364
+
+33.067
+
+17.049
+
+-17,9%
+
+70,4%
+
+Activos
+
+0
+
+0
+
+0
+
+0
+
+Base monetaria
+
+Cheques Cancelatorios
+Cuenta corriente en el BCRA
+
+meses
+
+Stock de Pases
+
+Stock de Títulos del BCRA (en valor nominal)
+
+609.012
+
+559.783
+
+325.511
+
+357.910
+
+8,8%
+
+70,2%
+
+277.840
+
+276.026
+
+239.287
+
+267.488
+
+0,7%
+
+3,9%
+
+En pesos
+
+608.269
+
+557.717
+
+305.323
+
+341.041
+
+9,1%
+
+78,4%
+
+En dólares
+
+50
+
+138
+
+1.754
+
+1.822
+
+-63,8%
+
+-97,3%
+
+0
+
+0
+
+0
+
+0
+
+-
+
+-
+
+Reservas internacionales del BCRA (5)
+
+32.141
+
+33.231
+
+24.816
+
+33.721
+
+-3,3%
+
+-4,7%
+
+Depósitos del sector privado y del sector público en pesos (1)
+
+En bancos
+
+LEBAC (no incluye cartera para pases)
+
+NOBAC
+
+1.228.955
+
+1.233.379
+
+1.151.700
+
+1.008.609
+
+-0,4%
+
+21,8%
+
+Cuenta corriente (2)
+
+321.592
+
+317.390
+
+374.962
+
+286.117
+
+1,3%
+
+12,4%
+
+Caja de ahorro
+
+261.262
+
+273.910
+
+244.736
+
+211.929
+
+-4,6%
+
+23,3%
+
+Plazo fijo no ajustable por CER
+
+596.771
+
+591.311
+
+487.974
+
+472.649
+
+0,9%
+
+26,3%
+
+Plazo fijo ajustable por CER
+
+93
+
+38
+
+12
+
+10
+
+143,3%
+
+856,1%
+
+Otros depósitos (3)
+
+49.237
+
+50.730
+
+44.015
+
+37.904
+
+-2,9%
+
+29,9%
+
+Depósitos del sector privado
+
+991.837
+
+989.713
+
+887.580
+
+786.829
+
+0,2%
+
+26,1%
+
+Depósitos del sector público
+
+237.118
+
+243.666
+
+264.120
+
+221.780
+
+-2,7%
+
+6,9%
+
+15.679
+
+15.376
+
+10.579
+
+10.376
+
+2,0%
+
+51,1%
+
+856.543
+
+852.799
+
+817.634
+
+701.235
+
+0,4%
+
+22,1%
+22,0%
+
+Depósitos del sector privado y del sector público en dólares
+
+(1)
+
+Préstamos al sector privado y al sector público en pesos (1)
+
+793.310
+
+788.494
+
+755.425
+
+650.202
+
+0,6%
+
+Adelantos
+
+102.913
+
+103.360
+
+94.068
+
+82.853
+
+-0,4%
+
+24,2%
+
+Documentos
+
+177.146
+
+177.139
+
+191.751
+
+157.910
+
+0,0%
+
+12,2%
+
+Hipotecarios
+
+55.383
+
+55.309
+
+54.270
+
+50.520
+
+0,1%
+
+9,6%
+
+Prendarios
+
+43.885
+
+42.793
+
+39.996
+
+35.643
+
+2,6%
+
+23,1%
+
+Personales
+
+187.349
+
+181.862
+
+160.768
+
+141.397
+
+3,0%
+
+32,5%
+
+Tarjetas de crédito
+
+191.546
+
+190.977
+
+174.758
+
+137.030
+
+0,3%
+
+39,8%
+
+Otros
+
+35.087
+
+37.055
+
+39.815
+
+44.848
+
+-5,3%
+
+-21,8%
+
+63.234
+
+64.305
+
+62.209
+
+51.033
+
+-1,7%
+
+23,9%
+
+7.287
+
+6.697
+
+2.933
+
+4.282
+
+8,8%
+
+70,2%
+
+15,4%
+
+Préstamos al sector privado
+
+Préstamos al sector público
+Préstamos al sector privado y al sector público en dólares (1)
+Agregados monetarios totales (1)
+M1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos)
+
+759.755
+
+749.459
+
+783.558
+
+658.441
+
+1,4%
+
+M2 (M1 + caja de ahorro en pesos)
+
+1.021.017
+
+1.023.369
+
+1.028.293
+
+870.370
+
+-0,2%
+
+17,3%
+
+1.667.118
+
+1.665.448
+
+1.560.295
+
+1.380.933
+
+0,1%
+
+20,7%
+
+1.903.066
+
+1.898.161
+
+1.686.624
+
+1.481.684
+
+0,3%
+
+28,4%
+
+652.265
+
+640.908
+
+622.055
+
+554.758
+
+1,8%
+
+17,6%
+
+895.116
+
+897.943
+
+849.167
+
+749.729
+
+-0,3%
+
+19,4%
+
+1.430.000
+
+1.421.782
+
+1.296.176
+
+1.159.153
+
+0,6%
+
+23,4%
+
+1.619.465
+
+1.607.271
+
+1.408.002
+
+1.239.808
+
+0,8%
+
+30,6%
+
+M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+en pesos)
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+Agregados monetarios privados
+M1 ((Billetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte. priv. en
+pesos)
+M2 (M1 + caja de ahorro privada en pesos)
+M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+priv. en pesos)
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+Informe Monetario | Agosto de 2016 | BCRA | 13
+
+Variaciones promedio
+Factores de variación
+
+Mensual
+
+Trimestral
+
+Nominal
+
+Contribución
+
+(4)
+
+Acumulado 2016
+
+Ultimos 12 meses
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+
+Nominal
+
+Contribución (4)
+28,2%
+
+Base monetaria
+
+3.997
+
+0,6%
+
+91.287
+
+15,6%
+
+53.197
+
+7,9%
+
+148.470
+
+Compra de divisas al sector privado y otros
+
+3.929
+
+0,6%
+
+25.479
+
+4,4%
+
+35.146
+
+5,2%
+
+-46.203
+
+-8,8%
+
+Compra de divisas al Tesoro Nacional
+
+20.763
+
+3,1%
+
+77.651
+
+13,3%
+
+88.861
+
+13,2%
+
+106.235
+
+20,2%
+
+Adelantos Transitorios y Transferencia de Utilidades
+
+18.145
+
+2,7%
+
+50.097
+
+8,6%
+
+107.113
+
+16,0%
+
+190.366
+
+36,1%
+
+Otras operaciones de sector público
+
+-9.453
+
+-1,4%
+
+-13.033
+
+-2,2%
+
+-14.724
+
+-2,2%
+
+-13.547
+
+-2,6%
+
+Esterilización (Pases y Títulos)
+
+-30.192
+
+-4,5%
+
+-52.848
+
+-9,0%
+
+-201.781
+
+-30,1%
+
+-162.950
+
+-30,9%
+
+Otros
+
+804
+
+0,1%
+
+3.941
+
+0,7%
+
+38.583
+
+5,7%
+
+74.569
+
+14,1%
+
+Reservas Internacionales del BCRA
+
+-1.090
+
+-3,3%
+
+560
+
+1,8%
+
+7.326
+
+22,0%
+
+-1.579
+
+-4,7%
+-17,9%
+
+Intervención en el mercado cambiario
+
+271
+
+0,8%
+
+1.842
+
+5,8%
+
+2.558
+
+7,7%
+
+-6.042
+
+Pago a organismos internacionales
+
+-162
+
+-0,5%
+
+-379
+
+-1,2%
+
+-1.312
+
+-3,9%
+
+-2.055
+
+-6,1%
+
+Otras operaciones del sector público
+
+744
+
+2,2%
+
+1.442
+
+4,6%
+
+4.306
+
+13,0%
+
+7.765
+
+23,0%
+
+Efectivo mínimo
+
+-312
+
+-0,9%
+
+1.158
+
+3,7%
+
+1.196
+
+3,6%
+
+3.243
+
+9,6%
+
+Resto (incl. valuación tipo de cambio)
+
+-1.632
+
+-4,9%
+
+-3.503
+
+-11,1%
+
+577
+
+1,7%
+
+-4.491
+
+-13,3%
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. Cifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de BODEN contabilizado.
+4 El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+5 Cifras provisorias sujetas a cambio de valuación
+Fuentes: Contabilidad del Banco Central de la República Argentina y Régimen Informativo SISCEN.
+
+Requerimiento e Integración de Efectivo Mínimo
+Ago-16
+
+Jul-16
+
+Jun-16
+
+(1)
+
+Moneda Nacional
+Exigencia
+Integración
+Posición (2)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizado para el cálculo de la exigencia (3)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+más de 180 días
+Moneda Extranjera
+Exigencia
+Integración (incluye defecto de aplicación de recursos)
+Posición (2)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizada para el cálculo de la exigencia (3)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+180 a 365 días
+más de 365 días
+(1)
+
+Datos estimados de Exigencia, Integración y Posición.
+
+(2)
+
+Posición= Exigencia - Integración
+
+(3)
+
+Excluye depósitos a plazo fijo judiciales.
+
+14,8
+15,0
+0,2
+
+% de depósitos totales en pesos
+14,8
+12,8
+15,1
+13,2
+0,3
+
+0,3
+
+%
+66,9
+21,4
+5,9
+3,9
+1,9
+
+66,2
+21,8
+6,1
+3,5
+2,4
+
+67,1
+21,6
+5,9
+3,3
+2,2
+
+% de depósitos totales en moneda extranjera
+25,2
+68,7
+
+24,1
+72,3
+
+22,2
+74,0
+
+43,5
+
+48,2
+
+51,7
+
+%
+53,9
+20,7
+11,5
+10,5
+3,3
+0,1
+
+55,7
+20,4
+10,4
+9,7
+3,7
+0,1
+
+53,7
+22,6
+10,0
+9,8
+3,8
+0,1
+
+Fuente: BCRA
+
+Informe Monetario | Agosto de 2016 | BCRA | 14
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés Pasivas
+
+Ago-16
+
+Jul-16
+
+Tasa
+
+28,36
+
+29,05
+
+Monto operado
+
+4.267
+
+4.108
+
+30-44 días
+
+23,32
+
+24,66
+
+60 días o más
+
+23,60
+
+25,14
+
+BADLAR Total (más de $1 millón, 30-35 días)
+
+24,08
+
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+Jun-16
+
+Dic-15
+
+Ago-15
+
+31,53
+
+25,89
+
+22,76
+
+3.156
+
+2.798
+
+3.415
+
+27,00
+
+26,50
+
+20,70
+
+27,72
+
+28,47
+
+23,94
+
+25,37
+
+27,64
+
+25,27
+
+18,00
+
+24,84
+
+26,02
+
+28,95
+
+27,54
+
+20,95
+
+30-44 días
+
+0,61
+
+0,67
+
+0,68
+
+2,10
+
+1,70
+
+60 días o más
+
+1,09
+
+1,19
+
+1,21
+
+3,21
+
+2,48
+
+BADLAR Total (más de US$1 millón, 30-35 días)
+
+0,55
+
+0,62
+
+0,61
+
+1,70
+
+1,42
+
+BADLAR Bancos privados (más de US$1 millón, 30-35 días)
+
+1,11
+
+1,06
+
+0,83
+
+2,57
+
+2,25
+
+Ago-16
+
+Jul-16
+
+Jun-16
+
+Dic-15
+
+Ago-15
+
+Tasa de interés bruta a 30 días
+
+27,77
+
+27,43
+
+30,83
+
+30,90
+
+23,63
+
+Monto operado (total de plazos)
+
+660
+
+619
+
+679
+
+956
+
+616
+
+30,50
+
+Call en pesos (a 15 días)
+
+Plazo Fijo
+En pesos
+
+En dólares
+
+Tasas de Interés Activas
+Cauciones en pesos
+
+Préstamos al sector privado en pesos (1)
+Adelantos en cuenta corriente
+
+35,15
+
+35,90
+
+38,61
+
+34,50
+
+Documentos a sóla firma
+
+29,87
+
+31,47
+
+32,06
+
+30,61
+
+26,14
+
+Hipotecarios
+
+24,32
+
+24,59
+
+27,51
+
+22,86
+
+21,64
+
+Prendarios
+
+24,08
+
+24,83
+
+25,88
+
+26,00
+
+24,54
+
+Personales
+
+42,47
+
+42,50
+
+42,29
+
+39,00
+
+36,55
+
+Tarjetas de crédito
+
+s/d
+
+45,79
+
+44,38
+
+40,12
+
+39,39
+
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones
+
+30,14
+
+30,75
+
+34,37
+
+30,33
+
+25,17
+
+Tasas de Interés Internacionales
+
+Ago-16
+
+Jul-16
+
+Jun-16
+
+Dic-15
+
+Ago-15
+
+1 mes
+
+0,51
+
+0,48
+
+0,45
+
+0,36
+
+0,20
+
+6 meses
+
+1,20
+
+1,00
+
+0,94
+
+0,77
+
+0,52
+
+2 años
+
+0,74
+
+0,67
+
+0,73
+
+0,97
+
+0,68
+
+10 años
+
+1,56
+
+1,50
+
+1,64
+
+2,35
+
+2,16
+
+FED Funds Rate
+
+0,50
+
+0,50
+
+0,50
+
+0,39
+
+0,25
+
+SELIC (a 1 año)
+
+14,25
+
+14,25
+
+14,25
+
+14,25
+
+14,25
+
+LIBOR
+
+US Treasury Bond
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden al
+requerimiento informativo diario SISCEN 18.
+
+Informe Monetario | Agosto de 2016 | BCRA | 15
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés de Referencia
+
+Ago-16
+
+Jul-16
+
+Jun-16
+
+Dic-15
+
+Ago-15
+
+Pasivos 1 día
+
+25,20
+
+26,08
+
+28,43
+
+20,81
+
+18,00
+
+Pasivos 7 días
+
+26,20
+
+27,08
+
+29,43
+
+22,81
+
+20,00
+
+Activos 7 días
+
+35,20
+
+36,08
+
+38,43
+
+27,00
+
+24,00
+
+1 día
+
+25,94
+
+26,54
+
+29,29
+
+22,65
+
+20,07
+
+7 días
+
+26,84
+
+27,00
+
+28,96
+
+22,78
+
+20,09
+
+Monto operado de pases rueda REPO (promedio diario)
+
+28.582
+
+34.701
+
+34.268
+
+22.708
+
+15.495
+
+Tasas de LEBAC en pesos (1)
+1 mes
+
+s/o
+
+Tasas de pases BCRA
+
+Tasas de pases total rueda REPO
+
+29,20
+
+30,2
+
+31,9
+
+35,7
+
+2 meses
+
+28,33
+
+29,4
+
+30,9
+
+34,7
+
+s/o
+
+3 meses
+
+27,71
+
+28,64
+
+29,78
+
+32,31
+
+25,93
+
+Tasas de LEBAC en dólares (1) (2)
+1 mes
+
+s/o
+
+s/o
+
+s/o
+
+3,22
+
+3,25
+
+3 meses
+
+s/o
+
+s/o
+
+s/o
+
+3,69
+
+3,90
+
+6 meses
+
+s/o
+
+s/o
+
+s/o
+
+3,75
+
+4,00
+
+12 meses
+
+s/o
+
+s/o
+
+s/o
+
+3,96
+
+4,20
+
+13.618
+
+11.282
+
+13202
+
+2813
+
+3418
+
+Ago-16
+
+Jul-16
+
+Jun-16
+
+Dic-15
+
+Ago-15
+
+Mayorista
+
+14,84
+
+14,90
+
+14,18
+
+11,39
+
+9,24
+
+Minorista
+
+14,88
+
+14,97
+
+14,23
+
+11,51
+
+9,26
+
+NDF 1 mes
+
+15,21
+
+15,15
+
+14,31
+
+13,48
+
+9,36
+
+ROFEX 1 mes
+
+15,18
+
+15,27
+
+14,51
+
+12,80
+
+9,38
+
+6.265
+
+6.124
+
+6.662
+
+3.856
+
+3.851
+
+Real (Pesos x Real)
+
+4,62
+
+4,56
+
+4,16
+
+2,93
+
+2,63
+
+Euro (Pesos x Euro)
+
+16,63
+
+16,54
+
+15,94
+
+12,43
+
+10,30
+
+Ago-16
+
+Jul-16
+
+Jun-16
+
+Dic-15
+
+Ago-15
+
+Indice
+
+15.532
+
+15.434
+
+13.497
+
+12.849
+
+10.980
+
+Monto operado (millones de pesos)
+
+240
+
+340
+
+304
+
+204
+
+167
+
+DISCOUNT (US$ - Leg. NY)
+
+115,1
+
+114,0
+
+111,1
+
+140,5
+
+141,3
+
+BONAR X (US$)
+
+102,6
+
+102,9
+
+102,5
+
+130,5
+
+139,9
+
+DISCOUNT ($)
+
+116,8
+
+118,8
+
+112,2
+
+120,6
+
+78,3
+
+Monto operado de LEBAC y NOBAC en el mercado secundario (promedio diario)
+Mercado Cambiario
+Dólar Spot
+
+Dólar Futuro
+
+Monto operado (total de plazos, millones de pesos)
+
+Mercado de Capitales
+MERVAL
+
+Bonos del Gobierno (en paridad)
+
+Riesgo País (puntos básicos)
+Spread BONAR X vs. US Treasury Bond
+
+268
+
+312
+
+364
+
+639
+
+904
+
+EMBI+ Argentina (3)
+
+490
+
+511
+
+521
+
+476
+
+591
+
+EMBI+ Latinoamérica
+
+480
+
+497
+
+541
+
+576
+
+574
+
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+(2) A partir del 22/12/2015 las Letras en dólares liquidables en la misma moneda se dividen en segmento Interno para los plazos de 1 y 3 meses, y
+segmento Externo para los plazos de 6 y 12 meses.
+(3) El 27-abr-16 la prima de riesgo del EMBI subió más de 100 p.b. debido a factores técnicos (corrección de precios
+del efecto de cupones que no pudieron ser cobrados desde mediados de 2014).
+
+Informe Monetario | Agosto de 2016 | BCRA | 16
+
+9. Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35 días de plazo
+BCBA: Bolsa de Comercio de Buenos Aires.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en el BCRA.
+BOVESPA: Índice accionario de la Bolsa de Valores de San Pablo (Brasil).
+CAFCI: Cámara Argentina de Fondos Comunes de Inversión.
+CDS: Credit Default Swaps.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEGs: Derechos Especiales de Giro.
+EE.UU.: Estados Unidos de América.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+EMBI: Emerging Markets Bonds Index.
+FCI: Fondo Común de Inversión.
+FF: Fideicomiso Financiero.
+GBA: Gran Buenos Aires.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IGBVL: Índice General de la Bolsa de Valores de Lima.
+IGPA: Índice General de Precios de Acciones.
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+LFPIP: Línea de Financiamiento para la Producción y la Inclusión Financiera
+LIBOR: London Interbank Offered Rate.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos y los depósitos a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios en pesos y
+el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques cancelatorios y el
+total de depósitos en pesos y en moneda extranjera del sector público y privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+MULC: Mercado Único y Libre de Cambios.
+MSCI: Morgan Stanley Capital Investment.
+NDF: Non deliverable forward.
+NOBAC: Notas del Banco Central.
+OCT: Operaciones Concertadas a Término.
+ON: Obligación Negociable.
+PFPB: Programa de Financiamiento Productivo del Bicentenario.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+S&P: Standard and Poors.
+TIR: Tasa Interna de Retorno.
+TNA: Tasa Nominal Anual.
+VCP: Valor de deuda de Corto Plazo.
+VN: Valor Nominal.
+VRD: Valor Representativo de Deuda.
+
+Informe Monetario | Agosto de 2016 | BCRA | 17
+
+

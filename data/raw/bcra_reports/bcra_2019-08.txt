@@ -1,0 +1,2110 @@
+Informe Monetario
+Mensual
+Agosto de 2019
+
+Informe Monetario Mensual
+Agosto 2019
+
+1. Síntesis
+
+
+En agosto, el saldo promedio mensual de los depósitos en pesos del sector privado aumentó 1% en términos
+nominales, con un crecimiento de 1,6% de los depósitos a la vista y de 0,5% de los plazos fijos.
+
+
+
+Las personas humanas continuaron renovando su plazo fijo en pesos durante el mes y su saldo promedio se
+mantuvo estable. Las personas jurídicas, fundamentalmente los Fondos Comunes de Inversión, disminuyeron
+sus depósitos a plazos en 9% después del 9 de agosto y lo trasladaron a depósitos a la vista.
+
+
+
+El promedio bimestral (julio-agosto) de la base monetaria alcanzó a $1.347,1 mil millones. Tras las ventas de
+dólares que realizó el BCRA en el mes, la meta original de BM ($1.343,2 mil millones) se ajustó a $1.328 mil
+millones. Así, el saldo promedio bimestral de la BM se ubicó en 0,3% por encima de la meta original y 1,4% por
+encima de la meta ajustada.
+
+
+
+La tasa de interés de las colocaciones de LELIQ se incrementó con el aumento de la volatilidad financiera.
+Completó un incremento mensual de 22,9 p.p. hasta alcanzar 83,3% anual a fines de agosto. Las tasas de
+interés pagadas por los depósitos a plazo acompañaron esta suba. Por ejemplo, la TM 20 de bancos privados
+finalizó el mes en 61,9%, 10,3 p.p. por encima de su nivel al término de julio.
+
+
+
+El saldo promedio mensual de los depósitos en dólares del sector privado en agosto disminuyó en 3,2%.
+
+
+
+El comportamiento de los depósitos en dólares fue heterogéneo a lo largo del mes, los depósitos en dólares
+del sector privado crecieron hasta el 9 de agosto y comenzaron a reducirse a partir del 12 de agosto. Al término
+del mes se ubicaron en US$26.600 millones, 17% por debajo del nivel que presentaban a fines de julio.
+
+
+
+En agosto, el saldo nominal y ajustado por estacionalidad de los préstamos en pesos al sector privado creció
+1,6%, impulsado por las financiaciones con tarjetas y los adelantos. El saldo de los préstamos en dólares al
+sector privado finalizó el mes en U$S15.430 millones, registrando una disminución de U$S824 millones respecto al 31 de julio.
+
+El cierre estadístico de este informe fue el 5 de septiembre de 2019.
+Todas las cifras son provisorias y están sujetas a revisión.
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA
+
+Informe Monetario | Agosto de 2019 | BCRA | 1
+
+2. Agregados monetarios
+En agosto, el saldo promedio de los depósitos en pesos del sector privado aumentó 1% en términos
+nominales, con un incremento de 1,6% los depósitos a la vista y 0,5% ($6.700 millones) de las colocaciones a plazo.
+Gráfico 2.1
+
+El comportamiento de las colocaciones en pesos
+del sector privado no fue homogeneo entre tipos
+saldo diario estimado
+miles de
+millones de $
+de depositantes. Las personas humanas conti800
+nuaron renovando la totalidad de sus vencimien750
+tos y el saldo de sus colocaciones a plazo se
+700
+mantuvo relativamente estable (Ver Gráfico 2.1).
+En cambio, las personas jurídicas, principalmente
+650
+los Fondos Comunes de Inversión (FCI), reduje600
+ron 9% sus saldos de depósitos a plazo después
+550
+del 9 de agosto y los trasladaron hacia depósitos
+a la vista, que crecieron 4,4% en términos nomi500
+1/1/19 1/2/19 1/3/19 1/4/19 1/5/19 1/6/19 1/7/19 1/8/19
+nales y desestacionalizados (una caída de 0,5%
+Fuente BCRA.
+en términos reales y desestacionalizados).1 2Una
+forma de apreciar esta transferencia de fondos entre colocaciones a la vista y plazo de las personas
+jurídicas es mediante la trayectoria de las colocaciones de $20 millones y más; tramo de monto
+donde se concentran sus depósitos (Gráfico 2.2). Cabe señalar que la disminución de los plazos
+Plazo fijo en pesos de personas humanas
+
+9-Ago
+
+Gráfico 2.2
+miles de mill. $
+
+Gráfico 2.3
+Depósitos de más de $20 millones
+en pesos del sector privado
+
+miles de mill. $
+
+miles de mill. $
+450
+
+600
+
+800 400
+
+500
+
+700 350
+
+400
+
+600
+
+300
+
+500
+
+200
+
+400
+
+Patrimonio de FCI de renta fija en pesos
+9-Ago
+
+300
+250
+200
+
+A plazo
+
+A la vista
+
+Total (eje der)
+
+100
+0
+2/1/19 2/2/19 2/3/19 2/4/19 2/5/19 2/6/19 2/7/19 2/8/19
+Fuente: BCRA
+
+150
+
+300 100
+200
+
+50
+2/1/19 2/2/19 2/3/19 2/4/19 2/5/19 2/6/19 2/7/19 2/8/19
+Fuente: BCRA
+
+fijos fue mucho más moderada que los rescates de FCI de renta fija, debido a que estos inversores
+destinan la mayor parte de su cartera a títulos de deuda pública de corto plazo y una porción menor
+a depósitos (ver Gráfico 2.3.).
+
+1
+
+Las variaciones reales se calculan considerando la mediana de expectativa de variación del IPC núcleo del Relevamiento de Expectativas de mercado.
+2
+La variación de los depósitos a plazo de personas jurídicas es una estimación en base a los montos operados.
+
+Informe Monetario | Agosto de 2019 | BCRA | 2
+
+Por su parte, el circulante en poder del público se redujo 3,5% en términos reales y desestacionalizados, al crecer 1,2% nominal desestacionalizados. En definitiva, respecto a julio, tanto el M2 privado como el M3 privado disminuyeron en términos reales y desestacionalizados, 1,6% y 2,8%, respectivamente.
+En este entorno, las entidades financieras adoptaron una actitud precautoria y mantuvieron sus saldos de cuentas corrientes en pesos en el BCRA por encima de lo exigido por el régimen de Efectivo
+Mínimo. Así, finalizaron el período bimestral de medición de encajes en pesos con un excedente
+equivalente a 0,5% de los depósitos en pesos, notablemente más alto del que se observa habitualmente, en torno a 0,2% de los depósitos (ver Gráfico 2.3).
+Gráfico 2.3
+% de los dep.
+
+Posición de efectivo mínimo en pesos
+(Promedio Dic12-Jun19)
+
+0,6
+
+Gráfico 2.4
+
+Base Monetaria
+
+miles de
+millones de $
+
+Julio
+
+1.550
+
+Agosto
+
+1.500
+
+0,48
+
+0,5
+
+1.450
+1.400
+
+0,3
+
+0,23
+
+1.343
+
+1.300
+
+0,17
+
+0,2
+
+1.347
+
+1.350
+
+0,25
+
+1.328
+
+1.250
+1.200
+
+Saldo diario
+
+Promedio Acumulado
+
+1.150
+
+25-ago
+
+20-ago
+
+15-ago
+
+10-ago
+
+31-jul
+
+5-ago
+
+1.100
+
+21-jul
+
+Bimestral Jul-Ago
+2019
+
+16-jul
+
+Posiciones
+trimestrales
+
+11-jul
+
+Fuente: BCRA
+
+Posiciones
+mensuales sin
+trimestrales
+
+6-jul
+
+Posiciones
+mensuales
+
+1-jul
+
+0,0
+
+26-jul
+
+0,1
+
+30-ago
+
+0,4
+
+Fuente: BCRA. Meta corregida por compras del BCRA
+
+El saldo promedio mensual de la Base Monetaria (BM) se ubicó en $1.312,7 mil millones y el promedio bimestral (julio – agosto) alcanzó a $1.347,1 mil millones. Tras las ventas de dólares que realizó
+el BCRA en el mes, la meta original de BM ($1.343,2 mil millones) se ajustó a $1.328 mil millones.
+Así, el saldo promedio bimestral de la base monetaria se ubicó 0,3% por encima de la meta original
+y 1,4% por encima de la meta ajustada (ver Gráfico 2.4).3 Cabe mencionar que, al haber aumentado
+sus encajes voluntarios de forma precautoria, las condiciones monetarias se volvieron más estrictas, ya que el dinero se mantuvo inmovilizado en los bancos. Se trata de un aumento transitorio de
+la demanda de BM, no una expansión por mayor oferta.
+El comportamiento de los depósitos en dólares fue heterogéneo a lo largo del mes, los depósitos en
+dólares del sector privado crecieron hasta el 9 de agosto y comenzaron a reducirse a partir del 12
+de agosto. El saldo de los depósitos en dólares del sector privado disminuyó 3,2% en promedio
+mensual y al término del mes se ubicó en US$26.600 millones, 17% por debajo del nivel que presentaba a fines de julio
+
+3. Liquidez de las entidades financieras
+En agosto, la liquidez en dólares de las entidades financieras fue equivalente a 54,8% de los depósitos en moneda extranjera y estuvo compuesta por depósitos en cuentas corrientes en el BCRA
+equivalentes al 42,9% de los depósitos y por un saldo de efectivo que alcanzó a 12% de los depósitos
+3
+
+Ver http://www.bcra.gob.ar/Pdfs/PublicacionesEstadisticas/Informe-seguimiento-meta-20190831.pdf
+
+Informe Monetario | Agosto de 2019 | BCRA | 3
+
+(ver Gráfico 3.1). Tras la salida de depósitos, al término de agosto la liquidez amplia continuó ubicándose en niveles similares en relación al saldo de colocaciones en dólares, con un leve aumento
+de la participación del efectivo, para garantizar la provisión en las distintas sucursales bancarias.
+Gráfico 3.1
+
+Gráfico 3.2
+Liquidez en Dólares de las Entidades Financieras
+
+% de los
+depósitos
+
+Efectivo en Bancos USD
+
+60
+
+CC BCRA USD
+56,0
+
+54,8
+
+Liquidez en Pesos de las Entidades Financieras
+
+Liquidez USD
+
+54,8
+
+55,3
+
+57,3
+
+56,8
+
+% de los
+depósitos
+55,1
+
+54,8
+
+70
+
+Lebac
+Leliq - Exigencia Encajes
+Efectivo en Bancos $
+
+60
+
+50
+
+Pases Netos
+CC BCRA $
+NOCOM
+57,4
+4,3
+
+50
+
+40
+43,7
+
+30
+
+43,5
+
+44,6
+
+45,2
+
+47,7
+
+46,6
+
+44,7
+
+42,9
+
+4,3
+
+40
+
+18,5
+
+30
+11,4
+
+20
+
+20
+
+10
+
+10
+12,3
+
+11,3
+
+10,2
+
+10,1
+
+9,7
+
+10,3
+
+10,4
+
+12,0
+
+0
+ago-18 sep-18 oct-18 nov-18 dic-18 ene-19 feb-19 mar-19 abr-19 may-19 jun-19 jul-19 ago-19
+Fuente: BCRA
+
+18,3
+
+59,9
+3,9
+4,4
+
+19,3
+
+9,7
+
+22,4
+
+61,6
+3,9
+4,5
+
+18,3
+
+9,3
+
+25,5
+
+63,5
+
+Leliq - Resto
+Bono 2020
+Liquidez
+63,0
+
+63,1
+
+4,0
+
+3,7
+
+4,6
+
+4,5
+
+3,6
+4,2
+
+18,4
+
+18,3
+
+16,9
+
+9,5
+
+8,6
+
+27,0
+
+27,7
+
+9,4
+
+28,7
+
+64,6
+
+63,7
+
+3,7
+4,2
+
+3,5
+4,2
+
+16,0
+
+13,3
+
+11,2
+
+29,5
+
+10,4
+
+30,6
+
+0
+ago-18 sep-18 oct-18 nov-18 dic-18 ene-19 feb-19 mar-19 abr-19 may-19 jun-19 jul-19 ago-19
+* LEBAC a valor efectivo.
+Fuente: BCRA
+
+En el segmento en pesos la liquidez amplia también se mantuvo en valores elevados, que incluye
+los saldos en cuentas corriente en el BCRA, las tenencias de efectivo de las entidades financieras y
+las LELIQ y pases, se ubicó en 63,7% de los depósitos en pesos.
+
+3. Tasas de interés pasivas
+En el esquema monetario vigente, la tasa de interés de las LELIQ se determina endógenamente en
+las licitaciones diarias. A partir de mediados de agosto, en el marco de un aumento en la volatilidad
+financiera, la tasa de referencia se incrementó 22,9 p.p. hasta alcanzar 83,3% anual a fines de mes.
+Gráfico 3.1
+Tasas pasivas y de política monetaria
+
+TNA; %
+
+PF de Personas Físicas hasta $100 mil (hasta 35 días)
+
+84
+
+Tasa de política monetaria
+
+78
+
+TM20 Bcos. Priv
+
+72
+
+BADLAR Bcos. Privados
+
+66
+60
+
+Las tasas de interés pagadas por los depósitos
+a plazo también aumentaron. Por ejemplo, la TM
+20 de bancos privados finalizó el mes en 61,9%,
+10,3 p.p. por encima de su nivel al término de julio, mientras que la tasa pagada por los depósitos hasta $100 mil y hasta 35 días aumentó 7,8
+p.p., hasta 54% (ver Gráfico 3.1).
+
+54
+48
+42
+36
+30
+24
+18
+01-sep-18
+Fuente: BCRA
+
+31-oct-18
+
+30-dic-18
+
+28-feb-19
+
+29-abr-19
+
+28-jun-19
+
+27-ago-19
+
+En el segmento de tasas de interés pagadas por
+los depósitos a plazo ajustables por UVA la correspondiente a las colocaciones de 90 días promedió 7,8%, 0,9 p.p. por encima del promedio del
+mes previo, Por su parte, la tasa pagada por depósitos en torno a 180 días promedió 8,9%, mostrando un incremento de 2 p.p. respecto a julio.
+
+Informe Monetario | Agosto de 2019 | BCRA | 4
+
+4. Préstamos al sector privado y tasas de interés activas
+En agosto, el saldo nominal y ajustado por estacionalidad de los préstamos en pesos al sector privado creció 1,6%, impulsado por las financiaciones con tarjetas y los adelantos (ver
+Gráfico 4.1).
+
+Gráfico 4.1
+%
+
+Préstamos en Pesos al Sec. Priv. - Sin Estacionalidad
+Variación del saldo promedio mensual
+%
+
+6
+
+60
+
+5
+
+50
+
+4
+
+40
+
+3
+
+30
+
+El financiamiento otorgado mediante adelan2
+20
+tos continuó creciendo, con un incremento en
+1
+10
+agosto de 3,7% en términos nominales y sin
+0
+0
+-10
+estacionalidad, mientras que los documentos -1
+-2
+-20
+Var. Mensual
+Var. i.a. (eje der.)
+presentaron una disminución mensual de 0,5%.
+-3
+-30
+Las tasas de interés cobradas en estas líneas
+ago-16
+feb-17
+ago-17
+feb-18
+ago-18
+feb-19
+ago-19
+Fuente: BCRA
+aumentaron respecto a los niveles de julio. La
+cobrada por los documentos a sola firma promedió 70% mostrando un aumento promedio mensual
+de 11,9 p.p., mientras que la tasa de descuento de documentos se ubicó en 62,6%, 7,4 p.p. por encima de julio. En tanto, la tasa del total de adelantos en cuentas promedió 73,2%, mostrando un
+aumento promedio mensual de 4,9 p.p.
+Tasas de interés Activas
+
+TNA; %
+90
+
+Documentos Descontados
+
+Préstamos Personales
+
+Documentos a Sola Firma
+
+80
+
+70
+
+60
+
+50
+
+40
+
+30
+01-oct-18
+
+01-dic-18
+
+01-feb-19
+
+01-abr-19
+
+01-jun-19
+
+01-ago-19
+
+Entre las líneas destinadas al consumo, las
+financiaciones con tarjetas de crédito crecieron 5,6% en el mes (nominal y ajustado
+por estacionalidad), favorecidas por el aumento de la segunda quincena de julio, que
+dejó un “arrastre estadístico” positivo. Así,
+en los últimos 12 meses acumularon un crecimiento de 22%. Por su parte, los préstamos personales retrocedieron 1% en
+agosto. La tasa de interés de los préstamos
+de esta línea promedió 68,9%, mostrando
+un aumento de 3 p.p..
+
+Fuente: BCRA
+
+Respecto a los préstamos con garantía real, los prendarios exhibieron en agosto una disminución
+de 0,7% en términos nominales y sin estacionalidad, variación similar a la de julio. La tasa de prendarios ajustables por UVA se mantuvo estable y promedio 15,4% en agosto. Por su parte, los préstamos hipotecarios mantuvieron su ritmo de expansión mensual en 0,5% mensual (en términos nominales y ajustados por estacionalidad). La tasa de interés de los créditos hipotecarios ajustables
+por UVA promedió 6,4%.
+En términos reales y ajustados por estacionalidad, los préstamos en pesos al sector privado continuaron mostrando una tendencia descendente, registrando una caída de 3,2% mensual.
+
+Informe Monetario | Agosto de 2019 | BCRA | 5
+
+5. Reservas internacionales y mercado de divisas
+Gráfico 5.2
+
+Gráfico 5.1
+
+17-dic-15=100
+170
+
+Reservas Internacionales
+
+miles de
+millones de u$s
+
+datos diarios
+
+90
+
+160
+
+80
+
+150
+
+70
+
+130
+
+50
+
+120
+
+40
+
+110
+
+30
+
+100
+
+20
+
+90
+
+10
+
+80
+
+F
+
+147,8
+
+140
+
+60
+
+0
+ene-03
+
+Índice de Tipo de Cambio Real Multilateral
+
+ene-05
+
+ene-07
+
+ene-09
+
+ene-11
+
+ene-13
+
+ene-15
+
+ene-17
+
+ene-19
+
+Promedio
+jun-16 / mar-18:
+89,8
+
+70
+ago-07 dic-08 abr-10 ago-11 dic-12 abr-14 ago-15 dic-16 abr-18 ago-19
+Fuente: BCRA en base a datos de INDEC, DPECSL, DEGCBA y Datastream
+
+El saldo de reservas internacionales finalizó agosto en US$54.100 millones, lo que implicó una caída
+de US$13.799 millones respecto al cierre del mes previo (ver Gráfico 5.1). Dicha caída estuvo explicada fundamentalmente por los pagos de deuda del Tesoro Nacional, la disminución de las cuentas
+corrientes en dólares de las entidades financieras en el BCRA (asociada a la merma de los depósitos), y las ventas de dólares por parte del Banco Central.
+Durante agosto el tipo de cambio nominal peso/dólar estadounidense se ubicó por encima de la
+zona de referencia cambiaria. A partir del lunes posterior a las elecciones primarias, el tipo de cambio nominal registró una tendencia alcista, culminando el mes en 58,08, un 35% por encima del cierre
+del mes de julio.
+A su vez, el tipo de cambio real multilateral, también aumentó. De esta manera, concluyó agosto en
+un valor de 147,8, superando el máximo valor registrado en 2018 (ver Gráfico 5.2).
+
+Informe Monetario | Agosto de 2019 | BCRA | 6
+
+5. Indicadores Monetarios y Financieros
+Cifras en millones, expresadas en la moneda de origen.
+Promedios mensuales
+
+Variaciones porcentuales promedio
+
+Principales variables monetarias y del sistema financiero
+ago-19
+
+jul-19
+
+dic-18
+
+ago-18
+
+Mensual
+
+Ultimos 12
+meses
+
+1.312.668
+907.635
+801.533
+106.101
+0,3
+405.033
+
+1.381.539
+906.458
+797.903
+108.556
+0,3
+475.081
+
+1.336.800
+794.347
+688.437
+105.910
+0,3
+542.453
+
+1.197.097
+764.115
+671.875
+92.239
+0,3
+432.983
+
+-5,0%
+0,1%
+0,5%
+-2,3%
+0,0%
+-14,7%
+
+9,7%
+18,8%
+19,3%
+15,0%
+0,0%
+-6,5%
+
+Stock de Pases del BCRA
+Pasivos
+Activos
+
+50.544
+0
+
+3.208
+0
+
+9.270
+0
+
+6.609
+0
+
+1475,4%
+
+664,8%
+
+Stock de LELIQ (en valor nominal)
+
+1.251.078
+
+1.207.354
+
+709.981
+
+203.577
+
+3,6%
+
+514,5%
+
+Stock de LEBAC (en valor nominal)
+
+0
+
+0
+
+40.269
+
+788.093
+
+-
+
+-100,0%
+
+0
+0
+0
+
+0
+0
+0
+
+40.269
+1.828
+0
+
+788.093
+256.323
+0
+
+-
+
+-100,0%
+-100,0%
+-
+
+62.325
+
+66.133
+
+56.978
+
+55.910
+
+-5,8%
+
+11,5%
+
+3.021.194
+
+2.941.069
+
+2.675.813
+
+2.357.627
+
+2,7%
+
+28,1%
+
+2.378.049
+
+2.354.088
+
+1.951.003
+
+1.608.327
+
+1,0%
+
+47,9%
+
+460.934
+580.343
+1.248.453
+16.897
+71.423
+
+434.144
+590.715
+1.238.285
+20.397
+70.547
+
+374.993
+542.882
+945.837
+27.098
+60.193
+
+325.215
+466.948
+749.101
+12.133
+54.931
+
+6,2%
+-1,8%
+0,8%
+-17,2%
+1,2%
+
+41,7%
+24,3%
+66,7%
+39,3%
+30,0%
+
+Base monetaria
+Circulación monetaria
+Billetes y Monedas en poder del público
+Billetes y Monedas en entidades financieras
+Cheques Cancelatorios
+Cuenta corriente en el BCRA
+
+En pesos
+En bancos
+
+En dólares
+Reservas internacionales del BCRA
+Depósitos del sector privado y del sector público en pesos
+Depósitos del sector privado
+
+(1)
+
+(2)
+
+Cuenta corriente
+Caja de ahorro
+Plazo fijo no ajustable por CER / UVA
+Plazo fijo ajustable por CER / UVA
+Otros depósitos
+
+(3)
+
+Depósitos del sector público
+Depósitos del sector privado y del sector público en dólares
+Préstamos al sector privado y al sector público en pesos
+
+(1)
+
+(1)
+
+Préstamos al sector privado
+Adelantos
+Documentos
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+Otros
+Préstamos al sector público
+Préstamos al sector privado y al sector público en dólares
+Agregados monetarios totales
+
+(1)
+
+643.145
+
+586.981
+
+724.811
+
+749.300
+
+9,6%
+
+-14,2%
+
+33.356
+
+34.376
+
+32.710
+
+31.635
+
+-3,0%
+
+5,4%
+
+1.579.951
+
+1.550.633
+
+1.567.577
+
+1.573.867
+
+1,9%
+
+0,4%
+
+1.554.921
+165.951
+221.796
+212.346
+85.754
+411.780
+407.363
+49.931
+
+1.525.563
+158.716
+220.007
+212.356
+86.305
+415.593
+385.639
+46.946
+
+1.540.398
+154.274
+249.505
+210.499
+97.306
+420.882
+360.161
+47.770
+
+1.546.757
+171.629
+277.681
+202.077
+100.385
+415.600
+328.017
+51.368
+
+1,9%
+4,6%
+0,8%
+0,0%
+-0,6%
+-0,9%
+5,6%
+6,4%
+
+0,5%
+-3,3%
+-20,1%
+5,1%
+-14,6%
+-0,9%
+24,2%
+-2,8%
+
+25.030
+
+25.070
+
+27.178
+
+27.110
+
+-0,2%
+
+-7,7%
+
+16.054
+
+16.104
+
+15.541
+
+16.442
+
+-0,3%
+
+-2,4%
+
+18,4%
+
+(1)
+
+M1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos)
+
+1.475.802
+
+1.430.923
+
+1.291.860
+
+1.246.598
+
+3,1%
+
+M2 (M1 + caja de ahorro en pesos)
+
+2.092.530
+
+2.060.401
+
+1.862.573
+
+1.759.704
+
+1,6%
+
+18,9%
+
+M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales en pesos)
+
+3.822.727
+
+3.738.972
+
+3.364.250
+
+3.029.502
+
+2,2%
+
+26,2%
+
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+5.567.441
+
+5.200.834
+
+4.606.250
+
+3.977.919
+
+7,0%
+
+40,0%
+
+Agregados monetarios privados
+M1 ((Billetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte. priv. en pesos)
+
+1.262.467
+
+1.232.047
+
+1.063.430
+
+997.090
+
+2,5%
+
+26,6%
+
+M2 (M1 + caja de ahorro privada en pesos)
+
+1.842.810
+
+1.822.761
+
+1.606.312
+
+1.464.038
+
+1,1%
+
+25,9%
+
+3.179.583
+
+3.151.991
+
+2.639.440
+
+2.280.203
+
+0,9%
+
+39,4%
+
+4.782.682
+
+4.497.665
+
+3.721.707
+
+3.119.341
+
+6,3%
+
+53,3%
+
+M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales priv. en
+pesos)
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+Informe Monetario | Agosto de 2019 | BCRA | 7
+
+Variaciones promedio
+Factores de variación
+
+Mensual
+
+Trimestral
+
+Nominal
+
+Contribución
+
+Base monetaria
+Compra de divisas al sector privado y otros
+Compra de divisas al Tesoro Nacional
+Adelantos Transitorios y Transferencia de Utilidades
+Otras operaciones de sector público
+Esterilización (Pases, LEBAC y LELIQ)
+Otros
+
+-68.871
+-30.544
+-48.613
+49.161
+403
+-24.089
+-15.190
+
+Reservas Internacionales del BCRA
+Intervención en el mercado cambiario
+Pago a organismos internacionales
+Otras operaciones del sector público
+Efectivo mínimo
+Resto (incl. valuación tipo de cambio)
+
+-3.808
+-538
+2.176
+-3.965
+-1.048
+-433
+
+(4)
+
+YTD 2019
+
+Nominal
+
+Contribución
+
+-5,0%
+-2,2%
+-3,5%
+3,6%
+0,0%
+-1,7%
+-1,1%
+
+-29.971
+-30.544
+-62.649
+123.914
+10.561
+-72.755
+1.501
+
+-5,8%
+-0,8%
+3,3%
+-6,0%
+-1,6%
+-0,7%
+
+-5.376
+-538
+5.091
+-8.003
+-2.389
+462
+
+(4)
+
+Ultimos 12 meses
+
+Nominal
+
+Contribución
+
+-2,2%
+-2,3%
+-4,7%
+9,2%
+0,8%
+-5,4%
+0,1%
+
+-24.133
+6.004
+-24.589
+126.654
+-7.896
+-123.979
+-327
+
+-7,9%
+-0,8%
+7,5%
+-11,8%
+-3,5%
+0,7%
+
+5.347
+440
+20.277
+-21.908
+478
+6.059
+
+(4)
+
+Nominal
+
+Contribución
+
+-1,8%
+0,4%
+-1,8%
+9,5%
+-0,6%
+-9,3%
+0,0%
+
+115.570
+-132.416
+-120.713
+100.174
+17.635
+239.639
+11.252
+
+9,7%
+-11,1%
+-10,1%
+8,4%
+1,5%
+20,0%
+0,9%
+
+9,4%
+0,8%
+35,6%
+-38,5%
+0,8%
+10,6%
+
+6.415
+-3.387
+28.245
+-29.100
+255
+10.401
+
+11,5%
+-6,1%
+50,5%
+-52,0%
+0,5%
+18,6%
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. Cifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de BODEN contabilizado.
+4 El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+Fuentes: Contabilidad del Banco Central de la República Argentina y Régimen Informativo SISCEN.
+
+Requerimiento e Integración de Efectivo Mínimo
+
+Moneda Nacional
+Exigencia
+Integración en cuentas corrientes
+Integración Leliq
+Integración BOTE
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizado para el cálculo de la exigencia (1)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+más de 180 días
+Moneda Extranjera
+Exigencia
+Integración (incluye defecto de aplicación de recursos)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizada para el cálculo de la exigencia (1)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+180 a 365 días
+más de 365 días
+
+ago-19
+jul-19
+jun-19
+Integración bimestral Jul-Ago
+% de depósitos totales en pesos
+28,0
+31,3
+14,6
+16,9
+26,8
+25,2
+4,2
+4,2
+%
+70,0
+20,4
+5,3
+3,5
+0,8
+
+71,6
+19,4
+4,4
+3,6
+0,9
+
+% de depósitos totales en moneda extranjera
+24,0
+41,4
+
+24,0
+44,2
+
+60,0
+20,6
+9,6
+8,0
+1,7
+0,1
+
+60,0
+20,6
+9,6
+8,0
+1,7
+0,1
+
+24,1
+45,9
+
+%
+61,2
+19,7
+9,5
+7,9
+1,6
+0,1
+
+(1) Excluye depósitos a plazo fijo judiciales.
+** Los datos correspondientes a Agosto son estimados para exigencia y plazo residual.
+Fuente: BCRA
+
+Informe Monetario | Agosto de 2019 | BCRA | 8
+
+(4)
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés Pasivas
+
+ago-19
+
+jul-19
+
+jun-19
+
+dic-18
+
+ago-18
+
+Call en pesos (a 15 días)
+Tasa
+Monto operado
+
+66,40
+6.802
+
+58,42
+5.277
+
+66,53
+7.296
+
+58,68
+9.817
+
+45,52
+7.251
+
+Plazo Fijo
+En pesos
+30-44 días
+60 días o más
+BADLAR Total (más de $1 millón, 30-35 días)
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+52,94
+53,55
+54,52
+55,17
+
+47,29
+48,35
+48,79
+48,52
+
+49,78
+50,77
+51,66
+51,05
+
+46,12
+46,59
+48,29
+48,57
+
+32,47
+32,63
+32,55
+35,15
+
+En dólares
+30-44 días
+
+1,37
+
+1,27
+
+1,23
+
+1,40
+
+0,99
+
+60 días o más
+
+1,77
+
+1,79
+
+1,78
+
+1,72
+
+1,21
+
+BADLAR Total (más de US$1 millón, 30-35 días)
+BADLAR Bancos privados (más de US$1 millón, 30-35 días)
+
+1,51
+1,74
+
+1,32
+1,32
+
+1,27
+1,38
+
+1,82
+1,68
+
+1,20
+1,50
+
+Tasas de Interés Activas
+
+ago-19
+
+jul-19
+
+jun-19
+
+dic-18
+
+ago-18
+
+64,69
+11.555
+
+47,13
+11.853
+
+53,94
+5.792
+
+44,04
+2.465
+
+41,29
+1.689
+
+75,04
+68,55
+47,60
+26,96
+68,45
+s/d
+
+68,33
+58,17
+52,96
+23,38
+65,83
+71,64
+
+72,46
+60,20
+45,50
+23,23
+67,04
+67,35
+
+70,78
+64,56
+47,52
+24,98
+63,89
+61,11
+
+51,78
+41,56
+33,95
+21,31
+48,65
+39,39
+
+76,21
+
+62,52
+
+70,20
+
+65,06
+
+49,87
+
+ago-19
+
+jul-19
+
+jun-19
+
+dic-18
+
+ago-18
+
+LIBOR
+1 mes
+6 meses
+
+2,17
+2,06
+
+2,30
+2,20
+
+2,40
+2,31
+
+2,45
+2,89
+
+2,07
+2,52
+
+US Treasury Bond
+2 años
+10 años
+
+1,58
+1,63
+
+1,82
+2,05
+
+1,82
+2,07
+
+2,70
+2,85
+
+2,64
+2,89
+
+FED Funds Rate
+
+2,25
+
+2,49
+
+2,50
+
+2,33
+
+2,00
+
+SELIC (a 1 año)
+
+6,00
+
+6,48
+
+6,50
+
+6,50
+
+6,50
+
+Cauciones en pesos
+Tasa de interés bruta a 30 días
+Monto operado (total de plazos)
+Préstamos al sector privado en pesos
+Adelantos en cuenta corriente
+Documentos a sóla firma
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+
+(1)
+
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones
+Tasas de Interés Internacionales
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden al requerimiento informativo
+diario SISCEN 18.
+
+Informe Monetario | Agosto de 2019 | BCRA | 9
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés de Referencia
+
+ago-19
+
+jul-19
+
+jun-19
+
+dic-18
+
+ago-18
+
+59,54
+
+46,20
+
+36,36
+
+Tasas de pases BCRA
+57,66
+
+53,05
+
+Tasas de pases entre terceros rueda REPO
+1 día
+
+Pasivos 1 día
+
+66,59
+
+56,09
+
+62,28
+
+55,85
+
+44,03
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+
+7.521
+
+8.504
+
+16.116
+
+8.728
+
+6.908
+
+Tasa LELIQ
+
+69,00
+
+59,62
+
+66,78
+
+59,36
+
+43,86
+
+Tasas de LEBAC en pesos
+1 mes
+
+(1)
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+45,0
+
+2 meses
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+45,00
+
+3 meses
+
+s/o
+
+s/o
+
+s/o
+
+s/o
+
+42,75
+
+0
+
+0
+
+0
+
+469
+
+20861
+
+ago-19
+
+jul-19
+
+jun-19
+
+dic-18
+
+ago-18
+
+Mayorista
+
+52,55
+
+42,58
+
+43,74
+
+37,83
+
+30,20
+
+Minorista
+
+52,71
+
+42,62
+
+43,83
+
+37,87
+
+30,31
+
+Dólar Futuro
+NDF 1 mes
+ROFEX 1 mes
+Monto operado (total de plazos, millones de pesos)
+
+56,81
+57,04
+59.150
+
+44,54
+44,73
+58.421
+
+45,75
+47,02
+75.816
+
+39,56
+41,01
+39.431
+
+17,40
+31,19
+27.111
+
+Real (Pesos x Real)
+
+13,05
+
+11,28
+
+11,33
+
+9,75
+
+7,66
+
+Euro (Pesos x Euro)
+
+58,50
+
+47,74
+
+49,43
+
+43,04
+
+34,85
+
+ago-19
+
+jul-19
+
+jun-19
+
+dic-18
+
+ago-18
+
+MERVAL
+Indice
+Monto operado (millones de pesos)
+
+32.138
+1537
+
+41.355
+1090
+
+38.672
+1476
+
+30.540
+578
+
+26.995
+928
+
+Bonos del Gobierno (en paridad)
+DISCOUNT (US$ - Leg. NY)
+BONAR 24 (US$)
+DISCOUNT ($)
+
+62,6
+61,6
+51,0
+
+86,0
+87,7
+70,5
+
+80,7
+84,9
+63,8
+
+81,7
+92,3
+80,8
+
+88,9
+98,7
+80,1
+
+Riesgo País (puntos básicos)
+Spread BONAR 24 vs. US Treasury Bond
+EMBI+ Argentina
+EMBI+ Latinoamérica
+
+3.663
+1.554
+613
+
+1.275
+790
+557
+
+1.401
+888
+562
+
+950
+766
+586
+
+656
+669
+546
+
+Monto operado de LEBAC en el mercado secundario (promedio diario)
+Mercado Cambiario
+Dólar Spot
+
+Mercado de Capitales
+
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+
+Informe Monetario | Agosto de 2019 | BCRA | 10
+
+6. Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35
+días de plazo.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en
+el BCRA.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEG: Derechos Especiales de Giro.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+FCI: Fondo Común de Inversión.
+FF: Fideicomiso Financiero.
+GBA: Gran Buenos Aires.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+LELIQ: Letras de Liquidez del BCRA.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos
+y los depósitos a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios
+en pesos y el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques cancelatorios y el total de depósitos en pesos y en moneda extranjera del sector público y privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+NDF: Non deliverable forward.
+NOCOM: Notas de Compensación de efectivo.
+ON: Obligación Negociable.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+TIR: Tasa Interna de Retorno.
+TM20: Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35
+días de plazo.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo
+VN: Valor Nominal.
+
+Informe Monetario | Agosto de 2019 | BCRA | 11
+
+

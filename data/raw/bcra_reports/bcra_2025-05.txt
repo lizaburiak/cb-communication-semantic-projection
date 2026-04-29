@@ -1,0 +1,2898 @@
+Informe Monetario
+Mensual
+Mayo de 2025
+
+Contenidos
+Pág. 2 | 1. Resumen ejecutivo
+Pág. 3 | 2. Evolución de la cantidad real de dinero
+Pág. 4 | 3. Creación de dinero
+Pág. 6 | 4. Moneda extranjera
+Pág. 7 | 5. Resumen normativo
+Pág. 8 | 6. Indicadores monetarios y financieros
+Pág. 14 | Glosario
+
+El cierre estadístico de este informe fue el 6 de junio de 2025. Todas las cifras son provisorias y están sujetas a revisión.
+Las consultas y/o los comentarios deben dirigirse a: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA.
+
+1. Resumen ejecutivo
+Base Monetaria
+
+M2 Priv. Transaccional
+
+Plazo Fijo S. Priv.
+
+M3 Total
+
+M3 Privado
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+var. mens. real s.e.
+
+-0,5%
+
+-2,4%
+
+-1,7%
+
+1,7%
+
+-1,1%
+Préstamos al S. Priv.
+
+Préstamos al sector privado
+Ratio a PIB
+
+var. mens. real s.e.
+
+%
+16
+
+2,7%
+
+14
+
+Tasa de Política Monetaria
+nominal anual
+
+12
+
+10,6
+
+10
+8,6
+
+8
+Pesos + Dólares
+
+4
+
+Pesos
+
+Fuente: BCRA.
+
+TCN $/USD
+Referencia - fin de mes
+
+6
+
+2
+may-05
+
+29,0%
+1.195,33
+Reservas Internacionales
+millones de USD; fin de mes
+
+may-09
+
+may-13
+
+may-17
+
+may-21
+
+may-25
+
+36.919
+
+En mayo, los medios de pago alcanzaron un saldo promedio mensual de $48,2 billones, lo que implicó una contracción de 2,4% s.e. a precios constantes. Por su parte, los depósitos a plazo fijo presentaron una caída, con un comportamiento diferencial por tipo de depositante, siendo las Prestadoras de Servicios Financieros las que explicaron la contracción del mes. En tanto, el resto de las personas jurídicas y las personas humanas recompusieron sus tenencias desde mediados de abril. En
+consecuencia, el M3 privado registró un aumento promedio mensual de $2,3 billones, lo que implicó
+una contracción de 1,1% en términos reales y sin estacionalidad.
+Respecto a la variación primaria de dinero, la Base Monetaria presentó una contracción promedio
+mensual a precios constantes y sin estacionalidad (-0,5%).
+Los préstamos al sector privado en pesos continuaron creciendo ($3,7 billones), si bien moderaron
+su ritmo de expansión mensual. El crecimiento fue generalizado entre las distintas líneas de crédito,
+con la sola excepción de los documentos, que cayeron luego de 12 meses de crecimiento ininterrumpido. En términos del PIB, el crédito en pesos habría alcanzado 8,6%, con un incremento de 4,3 p.p.
+frente al mínimo registrado a inicios de 2024. Se trata del mayor nivel desde comienzos de 2021,
+luego de la intensificación de la desintermediación crediticia ocurrida en el contexto de fuerte aceleración inflacionaria verificado a la salida de la pandemia. El proceso de intermediación financiera
+también se intensificó en el segmento en moneda extranjera. Así, considerando el total de préstamos
+al sector privado el ratio a PIB asciende a 10,6%.
+
+Informe Monetario Mensual | Mayo de 2025 | BCRA | 2
+
+2. Evolución de la cantidad real de dinero
+En mayo los medios de pago, medidos a través del M2 privado transaccional, alcanzaron un saldo promedio mensual de $48,2 billones, lo que implicó una contracción de 2,4% s.e. a precios constantes (ver Gráfico 2.1). A nivel de sus componentes, el circulante en poder del público cayó 3,4% mensual a precios constantes y ajustado por estacionalidad, mientras que los depósitos a la vista transaccionales se contrajeron por segundo mes consecutivo (-1,7% s.e.).
+En el segmento remunerado, las colocaciones a plazo fijo exhibieron una contracción promedio mensual
+de 1,7% s.e. en términos reales. La misma se explicó fundamentalmente por el comportamiento de las
+Prestadoras de Servicios Financieros, cuyos principales actores son los Fondos Comunes de Inversión de
+Money Market. A mediados de abril, estos agentes habían reducido sus tenencias de depósitos a plazo fijo (a
+favor de depósitos a la vista remunerados), lo que dejó un arrastre negativo para mayo. En tanto, las colocaciones de personas humanas y de otras personas jurídicas mostraron un aumento (ver Gráfico 2.2). La
+recomposición de sus tenencias ocurrió en un contexto en el que la tasa de interés pagada por este tipo
+de colocaciones registró un aumento. En el caso de las personas humanas, la tasa de interés pasó de 26,9%
+n.a. en marzo a 31,2% n.a. en mayo.
+En consecuencia, el agregado monetario amplio (M3 privado)1 registró un aumento de $2,3 billones, lo que
+significó una caída mensual de 1,1% en términos reales y ajustado por estacionalidad. Como porcentaje
+del PIB, el M3 privado se habría ubicado en 12,7%, 1,4 p.p. por encima del mínimo registrado en abril de 2024.
+
+Gráfico 2.1 | Contribución al crecimiento mensual del M2
+privado transaccional
+A precios constantes y sin estacionalidad
+
+Gráfico 2.2 | Depósitos de plazo fijos por depositante
+
+billones $
+26
+
+Prestadoras de Servicios Financieros
+Personas Humanas y Jurídicas (excluye PSF)
+
+24
+
+22
+
+20
+
+18
+
+16
+01-mar
+
+Fuente: BCRA.
+
+1
+
+16-mar
+
+31-mar
+
+15-abr
+
+30-abr
+
+15-may
+
+30-may
+
+Nota: los saldos por tenedor son estimados.
+Fuente: BCRA.
+
+El M3 privado incluye el circulante en poder del público y los depósitos en pesos del sector privado no financiero (a la vista, a plazo y otros).
+
+Informe Monetario Mensual | Mayo de 2025 | BCRA | 3
+
+3. Creación de dinero
+3.1. Creación primaria
+La Base Monetaria, a precios constantes y ajustada por estacionalidad, registró en mayo una contracción
+de 0,5% promedio mensual y en términos del PIB se ubicó en 4,3%, ligeramente por encima de los niveles observados desde mediados del año anterior.
+A precios corrientes, registró un aumento entre saldos a fin de mes de $2,2 billones (ver Gráfico 3.1.1 y
+3.1.2). Las operaciones del sector público redundaron en una expansión monetaria. En particular, los vencimientos de deuda pública en pesos que tuvieron lugar durante el mes superaron las colocaciones en las licitaciones
+del Tesoro en el mercado local. Dichos pagos fueron atendidos con fondos de la cuenta en pesos del Tesoro
+Nacional en el Banco Central. También resultaron expansivas la menor tenencia de LEFI por parte de las entidades financieras y la cancelación parcial de BOPREAL de manera anticipada.
+Gráfico 3.1.1 | Base Monetaria y factores de variación
+desde el lado de la oferta
+Var. de saldos a fin de mes
+
+Gráfico 3.1.2 | Base Monetaria
+A precios constantes y sin estacionalidad; var. prom.
+
+billones de $
+3
+2,2
+2
+
+1,6
+
+Expansión
+
+BOPREAL
+1
+
+0,6
+
+0,1
+
+0
+
+-1
+Contracción
+
+-2
+
+-3
+Operaciones
+del BC
+
+Base monetaria
+
+Fuente: BCRA.
+
+Fiscal
+
+Otros
+
+Fuente: BCRA.
+
+3.2. Creación secundaria
+Los préstamos en pesos al sector privado presentaron un crecimiento de $3,7 billones en mayo, lo que significó un aumento promedio mensual de 2,7% s.e. a precios constantes (ver Gráfico 3.2.1). Si bien moderaron
+su ritmo de expansión, acumularon un aumento real del orden del 135% s.e. frente al registro de enero de
+2024, tras 14 meses consecutivos de subas. En términos del PIB, el crédito habría alcanzado 8,6%, con un
+incremento de 4,3 p.p. frente al mínimo registrado a inicios de 2024. En la misma dirección, la intensificación
+de la intermediación financiera se reflejó en el ratio de préstamos a depósitos, que se duplicó desde fines
+de 2023, alcanzando a 80,5% en mayo (ver Gráfico 3.2.2)
+
+Informe Monetario Mensual | Mayo de 2025 | BCRA | 4
+
+Gráfico 3.2.1 | Contribución a la var. mensual
+de los préstamos en pesos al sector privado
+A precios constantes y sin estacionalidad
+
+Gráfico 3.2.2 | Ratio de Préstamos a Depósitos
+Sector privado; Pesos
+%
+
+15 %
+11,4
+10
+
+Documentos
+Adelantos
+Prendarios
+Resto
+
+11,9
+8,3
+6,6
+
+6,7
+
+Personales
+Tarjetas
+Hipotecarios
+Préstamos totales
+
+100
+
+90
+80,5
+
+80
+
+6,3
+
+5,8
+
+5
+
+5,5
+
+6,4
+5,1
+
+4,7
+
+4,6
+2,7
+
+70
+
+60
+
+0
+50
+
+-5
+may-24
+
+Fuente: BCRA.
+
+ago-24
+
+nov-24
+
+feb-25
+
+may-25
+
+40
+dic-15
+
+dic-16
+
+dic-17
+
+dic-18
+
+dic-19
+
+dic-20
+
+dic-21
+
+dic-22
+
+dic-23
+
+dic-24
+
+Fuente: BCRA.
+
+El crecimiento de los préstamos fue generalizado en las distintas líneas de crédito, con la sola excepción de
+los préstamos instrumentados mediante documentos, que cayeron en mayo luego de un año entero de crecimiento ininterrumpido (ver Gráfico 3.2.3). En efecto, la caída de los créditos instrumentados a través de documentos fue de 1,8% mensual s.e. a precios constantes y estuvo explicada por la disminución conjunta de los
+documentos a sola firma (-1,4% real s.e.) y de los documentos descontados (-3,8% real s.e.). Por su parte, los
+adelantos crecieron 3,7% mensual s.e. real, con un aumento interanual de 47,9% en términos reales. En conjunto,
+los préstamos comerciales se mantuvieron prácticamente sin cambios respecto a abril en términos reales y sin
+estacionalidad, aunque se ubican 88,0% por encima del nivel de un año atrás medidos a precios constantes.
+Respecto del crédito con garantía real, los préstamos hipotecarios crecieron a tasas de dos dígitos por décimo mes consecutivo. En efecto, el crédito para la compra de viviendas se expandió en el mes 13,9% s.e. y
+exhibió un aumento interanual de 269,6% en términos reales. Como viene ocurriendo, la expansión fue nuevamente impulsada por los créditos hipotecarios ajustables por UVA, cuyo otorgamiento continuó mostrando un
+buen ritmo en mayo (ver Gráfico 3.2.4). Los préstamos prendarios, por su parte, registraron un incremento
+mensual de 5,8% s.e. a precios constantes y ya se ubican 167,1% por encima del nivel de un año atrás en
+términos reales. En conjunto, los préstamos con garantía real presentaron un aumento de 8,9% real s.e. en
+mayo, a igual ritmo que el registrado durante abril.
+Por su parte, los préstamos al consumo continuaron creciendo y exhibieron en mayo un incremento mensual
+de 3,6% s.e. mensual a precios constantes. El crecimiento de los créditos personales fue de 4,4% s.e. y el de
+las financiaciones en tarjetas de crédito de 3,0% s.e. a precios constantes. En los últimos 12 meses dichas
+líneas acumularon un aumento de 236,0% y 75,8%, respectivamente.
+
+Informe Monetario Mensual | Mayo de 2025 | BCRA | 5
+
+Gráfico 3.2.3 | Documentos en pesos al sector privado
+A precios constantes y sin estacionalidad
+
+Gráfico 3.2.4 | Préstamos Hipotecarios
+Monto promedio diario a precios constantes
+
+%
+20
+
+Adelantos
+
+15
+
+Documentos
+
+10
+
+5
+
+0
+
+-5
+may-24
+
+ago-24
+
+nov-24
+
+feb-25
+
+may-25
+
+Fuente: BCRA.
+
+Fuente: BCRA.
+
+4. Moneda extranjera
+En cuanto a los principales activos en moneda extranjera de las entidades financieras, los depósitos del sector
+privado en dólares se mantuvieron sin grandes cambios en aproximadamente USD30.400 millones, con un
+crecimiento diferencial por tipo de depósito. En este sentido, se verificó un traspaso de depósitos en cajas de
+ahorro a depósitos a plazo fijo, de la mano de un aumento en la tasa de interés pagada por estas colocaciones
+(ver Gráfico 4.1). Por su parte, los préstamos al sector privado continuaron creciendo e incrementaron su saldo
+respecto a fines de abril en USD1.192 millones, cerrando el mes en USD15.732 millones. El aumento se concentró en los documentos a sola firma.
+Las Reservas Internacionales del BCRA finalizaron mayo con un saldo de USD36.919 millones, lo que implicó
+una caída de USD2.000 millones respecto a fines de abril. Esta dinámica se explicó fundamentalmente por
+una caída a fin de mes en los depósitos en cuenta corriente en el BCRA de las entidades financieras, que se
+revirtió el primer día hábil de junio.
+Por último, el tipo de cambio mayorista fluctuó, sin intervención del BCRA, entre 1.113,6 $/USD y 1.203,8 $/USD,
+para cerrar el mes en un nivel de 1.195 $/USD, con un aumento de 2% respecto al cierre de abril (ver Gráfico 4.2).
+
+Millares
+
+Gráfico 4.1 | Depósitos a plazo fijo en dólares
+5,5
+
+miles de
+millones USD
+
+Gráfico 4.2 | Tipo de cambio y bandas
+TNA; %
+2,0
+
+Saldo PF USD s. priv.
+1,6
+5,1
+
+Tasa total excl. PSF (prom. móvil 7d, eje der.)
+
+5,0
+
+1,5
+
+1.204
+
+1,1
+
+4,5
+
+1,0
+
+1.195
+21-Abr
+4,1
+
+4,0
+
+3,5
+ene-25
+
+Fuente: BCRA.
+
+mar-25
+
+mar-25
+
+abr-25
+
+0,5
+
+0,0
+may-25
+
+Fuente: BCRA.
+
+Informe Monetario Mensual | Mayo de 2025 | BCRA | 6
+
+5. Resumen normativo
+Fecha de
+emisión
+
+18-may-25
+
+Norma
+
+Descripción
+
+Com. “A” 8244
+
+Se estableció una condición adicional para acceder al MLC para pagos de títulos de
+deuda suscriptos en el exterior o endeudamiento financiero con el exterior (punto
+3.5 del T.O de Exterior y Cambios). Aplica a emisiones a partir del 16/05/2025 y establece que el pago tiene que tener lugar como mínimo a partir de los 18 meses de
+la fecha de emisión.
+Se estableció una condición adicional para acceder al MLC para cancelación de vencimientos de capital de títulos de deuda (punto 3.6 del T.O de Exterior y Cambios)
+emitidos por entidades financieras locales. Aplica a emisiones a partir del
+26/05/2025 y establece que el pago tiene que tener lugar como mínimo a partir de
+los 12 meses de la fecha de emisión.
+
+22-may-25
+
+30-may-25
+
+Com. “A” 8245
+
+Com. “A” 8246
+
+Adicionalmente, se considerará cumplimentado el requisito de liquidación previa de
+divisas del inciso i) del punto 3 de la Com."A" 8230 cuando se haya aplicado moneda
+extranjera en forma directa y en suscripción primaria de títulos de deuda del Tesoro
+Nacional, a partir del 23/05/2025 y el requisito de repatriación recién a partir de los
+180 días de la liquidación de fondos del inciso iii) del punto 3 de la misma comunicación cuando el título de deuda del Tesoro suscripto tenga una vida no menor a los
+180 días.
+
+Se dejó sin efecto la retribución mínima de UVA + 1% para depósitos con opción de
+cancelación anticipada en pesos ajustados por UVA establecida por la Com."A" 6871.
+Asimismo, se redujo de 180 a 90 días el plazo mínimo para este tipo de depósitos de
+personas humanas. En ambos casos, aplica para aquellos depósitos constituidos a
+partir del 02/06/2025.
+
+Informe Monetario Mensual | Mayo de 2025 | BCRA | 7
+
+6. Indicadores monetarios y financieros
+Promedios mensuales
+
+Variaciones porcentuales promedio de may-25
+
+Principales variables monetarias vinculadas al BCRA
+
+mensual
+may-25
+
+Base monetaria
+
+abr-25
+
+mar-25
+
+dic-24
+
+% del PIB
+
+acumulado en 2025
+
+interanual
+
+may-24
+Nominal s.o.
+
+Real s.e.
+
+Nominal s.o.
+
+Real s.e.
+
+Nominal
+
+Real
+
+may-25
+
+dic-24
+
+34.282,2
+
+33.329,7
+
+30.296,1
+
+27.574,6
+
+14.810,9
+
+2,9%
+
+-0,5%
+
+24,3%
+
+13,7%
+
+131,5%
+
+59,4%
+
+4,3%
+
+3,8%
+
+21.567,8
+
+21.611,7
+
+20.802,7
+
+18.136,0
+
+9.511,4
+
+-0,2%
+
+-3,2%
+
+18,9%
+
+10,6%
+
+126,8%
+
+56,2%
+
+2,7%
+
+2,5%
+
+Circulante en poder del público
+
+19.241,3
+
+19.183,1
+
+18.574,4
+
+16.137,0
+
+8.593,4
+
+0,3%
+
+-3,4%
+
+19,2%
+
+9,9%
+
+123,9%
+
+54,2%
+
+2,4%
+
+2,2%
+
+Efectivo en entidades financieras
+
+2.326,6
+
+2.428,6
+
+2.228,3
+
+1.999,0
+
+918,0
+
+-4,2%
+
+-1,9%
+
+16,4%
+
+16,4%
+
+153,4%
+
+74,5%
+
+0,3%
+
+0,3%
+
+12.714,4
+
+11.717,9
+
+9.493,4
+
+9.438,6
+
+5.299,4
+
+8,5%
+
+5,8%
+
+34,7%
+
+17,1%
+
+139,9%
+
+65,2%
+
+1,5%
+
+1,3%
+
+13.731,9
+
+13.278,3
+
+12.623,2
+
+10.562,3
+
+39.109,9
+
+3,4%
+
+0,9%
+
+30,0%
+
+13,0%
+
+-64,9%
+
+-75,8%
+
+1,7%
+
+1,5%
+
+Pases Pasivos
+
+0,0
+
+0,0
+
+0,0
+
+0,0
+
+30.153,8
+
+-
+
+-
+
+-
+
+-
+
+-100,0%
+
+-100,0%
+
+0,0%
+
+0,0%
+
+Pases Activos
+
+0,0
+
+313,1
+
+263,9
+
+139,3
+
+0,0
+
+-100,0%
+
+-100,0%
+
+-100,0%
+
+-100,0%
+
+-
+
+-
+
+0,0%
+
+0,0%
+
+BOPREAL
+
+13.553,7
+
+13.367,1
+
+12.704,9
+
+10.547,6
+
+8.038,7
+
+1,4%
+
+-1,1%
+
+28%
+
+11,7%
+
+-
+
+-
+
+1,6%
+
+1,5%
+
+LEGAR
+
+178,3
+
+224,2
+
+182,2
+
+154,0
+
+134,8
+
+-20,5%
+
+-22,4%
+
+15,8%
+
+0,6%
+
+32,3%
+
+-8,9%
+
+0,0%
+
+0,0%
+
+LEFI en BCRA (valor técnico)
+
+15.433,4
+
+17.742,6
+
+14.212,2
+
+11.108,8
+
+-
+
+-13,0%
+
+-15,1%
+
+38,9%
+
+27,2%
+
+-
+
+-
+
+1,9%
+
+2,5%
+
+Reservas internacionales del BCRA en dólares
+
+38.325,4
+
+32.301,1
+
+27.251,3
+
+31.753,6
+
+28.583,5
+
+18,7%
+
+-
+
+20,7%
+
+-
+
+34,1%
+
+-
+
+5,3%
+
+4,6%
+
+Circulación monetaria
+
+Cuenta corriente en el BCRA
+Pasivos Remunerados Netos del BCRA (VN $)
+
+Mensual
+
+Factores de variación promedio mensual
+
+Trimestral
+
+Acumulado 2025
+
+Interanual
+
+Nominal
+
+Contribución
+
+Nominal
+
+Contribución
+
+Nominal
+
+Contribución
+
+Nominal
+
+Contribución
+
+952,5
+
+2,9%
+
+4.062,8
+
+13,4%
+
+6.707,6
+
+24,3%
+
+19.471,3
+
+131,5%
+
+Sector Externo (incluye compras netas al S. Público)
+
+-291,7
+
+-0,9%
+
+-1.815,4
+
+-6,0%
+
+-1.067,9
+
+-3,9%
+
+-5.815,1
+
+-39,3%
+
+Sector Público
+
+3.774,8
+
+11,3%
+
+3.784,2
+
+12,5%
+
+6.337,1
+
+23,0%
+
+1.961,4
+
+13,2%
+
+Saldo Pasivos remunerados en moneda extranjera
+
+112,4
+
+0,3%
+
+112,4
+
+0,4%
+
+112,4
+
+0,4%
+
+171,1
+
+1,2%
+
+Saldo Pasivos remunerados en pesos
+
+-313,1
+
+-0,9%
+
+-97,7
+
+-0,3%
+
+-139,3
+
+-0,5%
+
+30.153,8
+
+203,6%
+
+Base monetaria
+
+Intereses de Pasivos Remunerados
+LEFI
+
+-4,1
+
+0,0%
+
+-17,3
+
+-0,1%
+
+-38,9
+
+-0,1%
+
+1.343,4
+
+9,1%
+
+-2.707,3
+
+-8,1%
+
+2.229,1
+
+7,4%
+
+2.568,1
+
+9,3%
+
+-8.181,8
+
+-55,2%
+
+Otros
+
+381,6
+
+1,1%
+
+-132,5
+
+-0,4%
+
+-1.063,9
+
+-3,9%
+
+-161,7
+
+-1,1%
+
+Reservas Internacionales del BCRA (en millones)
+
+6.024,3
+
+18,7%
+
+9.589,4
+
+33,4%
+
+6.571,8
+
+20,7%
+
+9.741,9
+
+34,1%
+23,4%
+
+Compra de divisas
+
+-270,6
+
+-0,8%
+
+-1.218,3
+
+-4,2%
+
+1.338,8
+
+4,2%
+
+6.697,0
+
+Organismos internacionales5
+
+5.979,7
+
+18,5%
+
+12.488,3
+
+43,5%
+
+12.196,2
+
+38,4%
+
+10.508,3
+
+36,8%
+
+Otras operaciones del sector público
+
+-10.166,7
+
+-31,5%
+
+-10.670,7
+
+-37,1%
+
+-14.354,5
+
+-45,2%
+
+-19.034,9
+
+-66,6%
+
+Efectivo mínimo
+
+580,6
+
+1,8%
+
+225,6
+
+0,8%
+
+-994,7
+
+-3,1%
+
+4.635,7
+
+16,2%
+
+Tipo de pase
+
+368,1
+
+1,1%
+
+885,9
+
+3,1%
+
+1.374,8
+
+4,3%
+
+1.648,0
+
+5,8%
+
+5.287,8
+
+18,5%
+
+Otros
+9.533,1
+29,5%
+7.878,5
+27,4%
+7.011,3
+22,1%
+Nota: El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+5 No incluye al Banco de Desarrollo de América Latina (CAF) ni al Banco Centroamericano de Integración Económica (BCIE).
+
+Requerimiento e Integración de Efectivo Mínimo
+
+Moneda Nacional
+
+may-25
+
+abr-25
+
+mar-25
+
+% de depósitos totales en pesos
+
+Exigencia neta de deducciones
+
+25,1
+
+25,4
+
+23,7
+
+Integración en cuentas corrientes
+
+11,3
+
+10,9
+
+9,1
+
+Integración BOTE 2027
+
+3,1
+
+3,3
+
+3,4
+
+Integración Resto Títulos Públicos
+
+20,7
+
+20,5
+
+17,9
+
+Moneda Extranjera
+
+% de depósitos totales en moneda extranjera
+
+Exigencia
+
+24,0
+
+24,0
+
+24,0
+
+Integración (incluye defecto de aplicación de recursos)
+
+40,1
+
+39,6
+
+37,4
+
+Posición (1)
+
+16,1
+
+15,6
+
+13,4
+
+(1) Posición = Integración - Exigencia
+
+Informe Monetario Mensual | Mayo de 2025 | BCRA | 8
+
+Promedios mensuales
+Principales variables monetarias y del sistema financiero
+
+Variaciones porcentuales promedio de may-25
+
+may-25
+
+abr-25
+
+mar-25
+
+dic-24
+
+may-24
+
+111.679,6
+
+106.634,2
+
+103.764,0
+
+96.698,0
+
+67.725,3
+
+85.707,2
+
+83.415,8
+
+80.982,1
+
+74.790,9
+
+49.963,7
+
+Depósitos a la vista del sector privado
+
+42.749,7
+
+40.830,7
+
+37.422,2
+
+37.291,9
+
+No Remunerados
+
+29.005,0
+
+28.685,4
+
+28.528,2
+
+Remunerados
+
+13.744,7
+
+12.145,3
+
+Depósitos a plazo fijo y otros del sector privado
+
+42.957,5
+
+Plazo fijo
+
+Mensual
+
+Acumulado en 2025
+
+% del PIB4
+Interanual
+
+may-25
+
+dic-24
+
+13,6%
+
+13,6%
+
+13,3%
+
+18,1%
+
+10,5%
+
+10,2%
+
+64,2%
+
+13,1%
+
+5,3%
+
+4,9%
+
+0,9%
+
+73,3%
+
+19,3%
+
+3,6%
+
+3,6%
+
+38,5%
+
+20,4%
+
+47,8%
+
+1,8%
+
+1,7%
+
+1,4%
+
+-1,6%
+
+14,6%
+
+-0,4%
+
+79,6%
+
+23,7%
+
+5,2%
+
+5,3%
+
+0,8%
+
+-1,7%
+
+14,4%
+
+-0,6%
+
+79,0%
+
+23,3%
+
+5,0%
+
+5,2%
+
+22.260,1
+
+0,6%
+
+-1,9%
+
+15,4%
+
+0,3%
+
+84,5%
+
+27,0%
+
+4,9%
+
+5,0%
+
+839,1
+
+1.010,5
+
+18,1%
+
+15,2%
+
+-28,2%
+
+-37,6%
+
+-40,4%
+
+-58,9%
+
+0,1%
+
+0,1%
+
+143,0
+
+223,7
+
+122,7
+
+48,8%
+
+45,1%
+
+17,1%
+
+1,7%
+
+113,5%
+
+47,1%
+
+0,0%
+
+0,0%
+
+334,3
+
+380,3
+
+615,4
+
+887,9
+
+1,9%
+
+-0,6%
+
+-44,6%
+
+-51,9%
+
+-61,6%
+
+-73,6%
+
+0,0%
+
+0,1%
+
+1.295,2
+
+1.242,7
+
+1.141,9
+
+1.091,5
+
+653,5
+
+4,2%
+
+1,7%
+
+18,7%
+
+3,1%
+
+98,2%
+
+36,5%
+
+0,2%
+
+0,2%
+
+25.972,4
+
+23.218,5
+
+22.781,9
+
+21.907,1
+
+17.761,6
+
+11,9%
+
+9,1%
+
+18,6%
+
+3,0%
+
+46,2%
+
+0,7%
+
+3,1%
+
+3,1%
+
+Nominal s.o.
+
+Real s.e.
+
+Nominal s.o.
+
+Real s.e.
+
+Nominal
+
+Real
+
+4,7%
+
+1,7%
+
+15,5%
+
+4,2%
+
+64,9%
+
+2,7%
+
+-0,4%
+
+14,6%
+
+4,6%
+
+71,5%
+
+26.039,5
+
+4,7%
+
+0,9%
+
+14,6%
+
+10,1%
+
+27.370,9
+
+16.741,5
+
+1,1%
+
+-1,7%
+
+6,0%
+
+8.894,0
+
+9.921,0
+
+9.298,0
+
+13,2%
+
+10,4%
+
+42.585,1
+
+43.559,8
+
+37.499,0
+
+23.924,2
+
+0,9%
+
+41.662,3
+
+41.342,3
+
+42.417,9
+
+36.407,5
+
+23.270,7
+
+41.059,7
+
+40.831,9
+
+41.894,6
+
+35.568,4
+
+602,7
+
+510,4
+
+523,3
+
+Tradicionales
+
+261,9
+
+176,1
+
+Precancelables
+
+340,7
+
+Otros depósitos
+Depósitos del sector público 2
+
+Segmento en moneda doméstica
+Depósitos Totales del sector no financiero en pesos1
+Depósitos del sector privado
+
+No Ajustables por CER/UVA/Tipo de cambio
+Ajustables por CER/UVA
+
+Agregados monetarios
+M2 Total
+
+72.386,6
+
+69.249,3
+
+65.224,9
+
+63.696,6
+
+41.707,0
+
+4,5%
+
+3,0%
+
+13,6%
+
+6,6%
+
+73,6%
+
+19,5%
+
+9,0%
+
+8,7%
+
+M3 Total
+
+131.329,1
+
+126.243,9
+
+122.773,8
+
+113.225,7
+
+76.664,7
+
+4,0%
+
+1,7%
+
+16,0%
+
+4,5%
+
+71,3%
+
+18,0%
+
+16,1%
+
+15,7%
+
+M2 privado
+
+61.991,0
+
+60.013,8
+
+55.996,6
+
+53.428,9
+
+34.632,9
+
+3,3%
+
+-0,6%
+
+16,0%
+
+9,6%
+
+79,0%
+
+23,3%
+
+7,7%
+
+7,2%
+
+M2 privado no remunerado3
+
+48.246,3
+
+47.868,5
+
+47.102,5
+
+43.507,9
+
+25.334,9
+
+0,8%
+
+-2,4%
+
+10,9%
+
+4,3%
+
+90,4%
+
+31,2%
+
+6,0%
+
+5,8%
+
+M3 privado
+
+104.948,5
+
+102.598,9
+
+99.556,4
+
+90.927,9
+
+58.557,1
+
+2,3%
+
+-1,1%
+
+15,4%
+
+1,6%
+
+79,2%
+
+23,4%
+
+12,7%
+
+12,8%
+
+69.720,5
+
+66.052,3
+
+61.410,6
+
+51.412,0
+
+22.415,3
+
+5,6%
+
+2,7%
+
+35,6%
+
+25,8%
+
+211,0%
+
+114,2%
+
+8,6%
+
+7,0%
+
+68.965,7
+
+65.305,4
+
+60.690,6
+
+50.920,7
+
+22.203,3
+
+5,6%
+
+2,7%
+
+35,4%
+
+25,7%
+
+210,6%
+
+113,9%
+
+8,6%
+
+6,9%
+
+Adelantos
+
+7.313,3
+
+6.877,0
+
+6.158,3
+
+4.822,7
+
+3.404,6
+
+6,3%
+
+3,7%
+
+51,6%
+
+33,9%
+
+114,8%
+
+47,9%
+
+0,9%
+
+0,7%
+
+Documentos
+
+17.366,6
+
+17.175,3
+
+16.277,4
+
+15.330,2
+
+5.956,0
+
+1,1%
+
+-1,8%
+
+13,3%
+
+8,0%
+
+191,6%
+
+100,8%
+
+2,2%
+
+2,1%
+
+Hipotecarios
+
+3.164,3
+
+2.787,3
+
+2.435,6
+
+1.660,1
+
+589,6
+
+13,5%
+
+13,9%
+
+90,6%
+
+81,1%
+
+436,7%
+
+269,6%
+
+0,4%
+
+0,2%
+
+Prendarios
+
+4.424,5
+
+4.050,8
+
+3.722,4
+
+3.052,9
+
+1.141,0
+
+9,2%
+
+5,8%
+
+44,9%
+
+39,1%
+
+287,8%
+
+167,1%
+
+0,6%
+
+0,4%
+
+Personales
+
+15.287,7
+
+14.302,3
+
+13.080,1
+
+9.678,5
+
+3.133,6
+
+6,9%
+
+4,4%
+
+58,0%
+
+42,1%
+
+387,9%
+
+236,0%
+
+1,9%
+
+1,4%
+
+Tarjetas de crédito
+
+17.988,1
+
+16.934,9
+
+16.137,0
+
+14.107,6
+
+7.046,1
+
+6,2%
+
+3,0%
+
+27,5%
+
+19,3%
+
+155,3%
+
+75,8%
+
+2,2%
+
+1,9%
+
+Otros
+
+3.421,3
+
+3.177,8
+
+2.879,9
+
+2.268,7
+
+932,3
+
+7,7%
+
+4,1%
+
+50,8%
+
+38,2%
+
+267,0%
+
+152,7%
+
+0,4%
+
+0,3%
+
+754,8
+
+747,0
+
+720,0
+
+491,4
+
+212,0
+
+1,0%
+
+-1,4%
+
+53,6%
+
+33,5%
+
+256,1%
+
+145,2%
+
+0,1%
+
+0,1%
+
+33,1
+
+32,1
+
+32,1
+
+34,0
+
+19,4
+
+3,1%
+
+-
+
+-2,7%
+
+-
+
+70,7%
+
+-
+
+4,6%
+
+4,9%
+
+30,5
+
+29,7
+
+29,8
+
+31,7
+
+17,4
+
+2,9%
+
+-
+
+-3,8%
+
+-
+
+75,1%
+
+-
+
+4,2%
+
+4,6%
+
+a la vista
+
+25,5
+
+25,1
+
+25,3
+
+27,5
+
+14,3
+
+1,7%
+
+-
+
+-7,0%
+
+-
+
+79,2%
+
+-
+
+3,5%
+
+4,0%
+
+a plazo fijo y otros
+
+5,0
+
+4,6
+
+4,5
+
+4,3
+
+3,2
+
+9,3%
+
+-
+
+17,3%
+
+-
+
+56,6%
+
+-
+
+0,7%
+
+0,6%
+
+2,6
+
+2,4
+
+2,3
+
+2,3
+
+1,9
+
+6,1%
+
+-
+
+13,1%
+
+-
+
+31,6%
+
+-
+
+0,4%
+
+0,4%
+
+15,2
+
+14,5
+
+14,3
+
+10,2
+
+6,3
+
+5,4%
+
+-
+
+49,4%
+
+-
+
+140,4%
+
+-
+
+2,1%
+
+1,5%
+
+15,1
+
+14,3
+
+14,1
+
+10,0
+
+6,2
+
+5,5%
+
+-
+
+50,4%
+
+-
+
+144,3%
+
+-
+
+2,1%
+
+1,5%
+
+Documentos
+
+11,4
+
+10,8
+
+10,7
+
+7,5
+
+4,4
+
+5,8%
+
+-
+
+52,3%
+
+-
+
+161,9%
+
+-
+
+1,6%
+
+1,1%
+
+Tarjetas de Crédito
+
+0,6
+
+0,6
+
+0,6
+
+0,5
+
+0,4
+
+5,6%
+
+-
+
+37,3%
+
+-
+
+61,7%
+
+-
+
+0,1%
+
+0,1%
+
+Resto
+
+3,0
+
+2,9
+
+2,8
+
+2,1
+
+1,4
+
+4,6%
+
+-
+
+46,5%
+
+-
+
+112,6%
+
+-
+
+0,4%
+
+0,3%
+
+0,2
+
+0,2
+
+0,2
+
+0,2
+
+0,2
+
+0,3%
+
+-
+
+-4,4%
+
+-
+
+1,8%
+
+-
+
+0,0%
+
+0,0%
+
+Agregados monetarios privados
+
+Préstamos Totales al sector no financiero en pesos
+Préstamos al sector privado no financiero
+
+Préstamos al sector público no financiero
+
+Segmento en moneda extranjera1
+Depósitos del sector no financiero en dólares
+Depósitos del sector privado no financiero en dólares
+
+Depósitos del sector público no financiero en dólares
+Préstamos al sector no financiero en dólares
+Préstamos al sector privado no financiero en dólares
+
+Préstamos al sector público no financiero en dólares
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros.
+2 Neto de la utilización de fondos unificados.
+3 Excluye respecto del M2 privado los depósitos a la vista remunerados.
+4 Se calcula en base a la serie sin estacionalidad del mes y al PIB sin estacionalidad estimado promedio móvil de 3 meses.
+Nota: Las definiciones de los agregados monetarios se pueden encontrar en el Glosario
+
+Informe Monetario Mensual | Mayo de 2025 | BCRA | 9
+
+Tasas en porcentaje nominal anual (salvo especificación en contrario) y montos en miles de millones. Promedios mensuales.
+Tasas de Interés de instrumentos de regulación monetaria
+
+may-25
+
+TEA may-25
+
+abr-25
+
+mar-25
+
+dic-24
+
+may-24
+
+Tasa de Politica Monetaria
+
+29,00
+
+33,63
+
+29,00
+
+29,00
+
+32,48
+
+44,52
+
+Activos 1 día
+
+33,00
+
+39,08
+
+33,00
+
+33,00
+
+36,65
+
+66,77
+
+may-25
+
+TEA may-25
+
+abr-25
+
+mar-25
+
+dic-24
+
+may-24
+
+Tasas de pases entre terceros rueda REPO a 1 día
+
+30,82
+
+36,07
+
+35,56
+
+31,66
+
+35,96
+
+35,82
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+
+163,0
+
+310,6
+
+326,5
+
+194,6
+
+23,4
+
+35,06
+
+31,67
+
+37,16
+
+42,62
+
+157,0
+
+178,1
+
+141,8
+
+74,6
+
+Tasas de pases BCRA
+
+Tasas de Interés del Mercado Interbancario
+
+Call en pesos (a 1 día hábil)
+Tasa
+
+32,03
+
+Monto operado (promedio diario)
+
+153,3
+
+Tasas de Interés Pasivas
+
+37,74
+
+may-25
+
+TEA may-25
+
+abr-25
+
+mar-25
+
+dic-24
+
+may-24
+
+22,18
+
+24,82
+
+24,37
+
+22,98
+
+25,40
+
+32,56
+
+Personas humanas hasta $1 millón (30-35 días)
+
+30,74
+
+35,48
+
+30,48
+
+26,32
+
+29,96
+
+35,39
+
+TM20 Total (más de $20 millones, 30-35 días)
+
+33,22
+
+38,78
+
+34,27
+
+29,67
+
+33,95
+
+36,07
+
+TM20 Bancos Privados (más de $20 millones, 30-35 días)
+
+33,38
+
+38,99
+
+34,50
+
+30,00
+
+33,88
+
+36,25
+
+TAMAR Total ($1000 millones y más, 30-35 días)
+
+34,08
+
+39,95
+
+35,39
+
+30,56
+
+35,28
+
+-
+
+TAMAR Bancos Privados ($1000 millones y más, 30-35 días)
+
+34,05
+
+39,91
+
+35,47
+
+30,69
+
+35,22
+
+-
+
+Tasas de Interés Activas
+
+may-25
+
+TEA may-25
+
+abr-25
+
+mar-25
+
+dic-24
+
+may-24
+
+45,02
+
+56,82
+
+46,33
+
+42,88
+
+48,49
+
+60,81
+
+37,18
+
+44,84
+
+41,74
+
+35,90
+
+39,89
+
+47,72
+
+Documentos a sola firma
+
+40,49
+
+48,93
+
+37,54
+
+32,67
+
+36,00
+
+34,98
+
+Hipotecarios
+
+35,25
+
+41,55
+
+31,85
+
+32,58
+
+32,95
+
+41,92
+
+Prendarios
+
+33,75
+
+39,50
+
+28,92
+
+34,37
+
+37,53
+
+36,66
+
+Personales
+
+72,35
+
+101,94
+
+70,59
+
+68,43
+
+70,38
+
+69,57
+
+Tarjetas de crédito
+
+85,57
+
+128,63
+
+82,31
+
+84,56
+
+84,97
+
+116,36
+
+Depósitos a la Vista
+Remunerados
+Plazo Fijo
+
+Préstamos al sector privado no financiero en pesos
+Adelantos en cuenta corriente
+1 a 7 días —con acuerdo a empresas— más de $10 millones
+
+may-25
+
+TEA may-25
+
+abr-25
+
+mar-25
+
+dic-24
+
+may-24
+
+Depósitos a plazo fijo en dólares (30 a 44 días)
+
+Tasas de interés del segmento en moneda extranjera
+
+2,03
+
+2,05
+
+1,53
+
+1,16
+
+0,42
+
+0,23
+
+Documentos a sola firma en dólares
+
+6,26
+
+6,45
+
+6,26
+
+5,51
+
+4,43
+
+3,79
+
+may-25
+
+Var. Mensual (%)
+
+abr-25
+
+mar-25
+
+dic-24
+
+may-24
+
+1.149,27
+1.147,12
+
+2,21
+2,58
+
+1.124,42
+1.118,29
+
+1.068,71
+1.068,98
+
+1.021,87
+1.021,80
+
+885,99
+898,24
+
+202,82
+1.297,85
+
+4,75
+3,11
+
+193,62
+1.258,66
+
+185,47
+1.152,84
+
+167,47
+1.070,38
+
+172,47
+957,80
+
+ITCNM
+
+7.281,75
+
+3,81
+
+7.014,34
+
+6.647,18
+
+6.185,30
+
+5.748,94
+
+ITCRM
+
+83,40
+
+1,31
+
+82,32
+
+80,49
+
+79,79
+
+93,42
+
+Tipo de Cambio
+TCN peso/ dólar
+Mayorista (Com. "A" 3.500)
+Minorista1
+TCN peso/ real
+TCN peso/ euro
+
+1 El Tipo de Cambio Minorista de Referencia ofrecido en la Ciudad Autónoma de Buenos Aires se calcula considerando los tipos de cambio comprador y vendedor anotados por las entidades
+adheridas, ponderados por su participación en el mercado minorista. (Comunicación "B " 9791)
+
+Informe Monetario Mensual | Marzo de 2025 | BCRA | 10
+
+Glosario
+ANSES: Administración Nacional de Seguridad Social.
+AFIP: Administración Federal de Ingresos Públicos.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35
+días de plazo.
+BCRA: Banco Central de la República Argentina.
+BIS: Banco internacional de pagos, por sus siglas en inglés.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en el BCRA.
+BOPREAL: Bonos para la Reconstrucción de una Argentina Libre.
+CC BCRA: Depósitos en cuenta corriente en el BCRA.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEG: Derechos Especiales de Giro.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+FCI: Fondo Común de Inversión.
+FMI: Fondo Monetario Internacional.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales.
+IPC: Índice de Precios al Consumidor.
+ITCNM: Índice de Tipo de Cambio Nominal Multilateral.
+ITCRM: Índice de Tipo de Cambio Real Multilateral.
+LECAP: Letras del Tesoro Nacional Capitalizables en Pesos
+LFIP: Línea de Financiamiento a la Inversión Productiva.
+M2 Total: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos
+y los depósitos a la vista en pesos del sector público y privado no financiero.
+M2 privado: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en
+pesos y los depósitos a la vista en pesos del sector privado no financiero.
+M2 privado transaccional: Medios de pago, comprende el circulante en poder del público, los cheques
+cancelatorios en pesos y los depósitos a la vista no remunerados en pesos del sector privado no financiero.
+M3 Total: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques
+cancelatorios en pesos y el total de depósitos en pesos del sector público y privado no financiero.
+M3 privado: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques
+cancelatorios en pesos y el total de depósitos en pesos del sector privado no financiero.
+MiPyMEs: Micro, Pequeñas y Medianas Empresas.
+MERVAL: Mercado de Valores de Buenos Aires.
+MM: Money Market.
+MLC: Mercado Libre de Cambios.
+n.a.: nominal annual.
+e.a.: efectiva anual.
+NOCOM: Notas de Compensación de efectivo.
+ON: Obligación Negociable.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+PSP: Proveedor de Servicios de Pago.
+p.p.: Puntos porcentuales.
+ROFEX: Mercado a término de Rosario.
+
+Informe Monetario Mensual | Marzo de 2025 | BCRA | 11
+
+s.e.: sin estacionalidad.
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+SIMPES: Sistema Integral de Monitoreo de Pagos al Exterior de Servicios.
+TCN: Tipo de Cambio Nominal.
+TIR: Tasa Interna de Retorno.
+TM20: Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35
+días de plazo.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo.
+
+Informe Monetario Mensual | Marzo de 2025 | BCRA | 12
+
+

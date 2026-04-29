@@ -1,0 +1,512 @@
+Informe Monetario
+Mensual
+Diciembre 2024
+ Contenidos   
+ 
+Pág. 2  | 1. Resumen ejecutivo  
+Pág. 3  | 2. Demanda  de dinero   
+Pág.  4     | 3. Creación  de dinero  
+Pág. 7  | 4. Moneda extranjera  
+Pág. 10  | 5. Resumen normativo  
+Pág.  11  | 6. Indicadores monetarios y financieros  
+Pág. 1 4   | Glosario  
+   
+   
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+  
+ 
+ 
+El cierre estadístico de este informe fue el 8 de enero  de 202 5. Todas las cifras son provisorias y están sujetas a revisión.  
+  
+Las consultas y/o  los comentarios  deben dirigirse a : analisis.monetario@bcra.gob.ar  
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA.  
+Informe Monetario  Mensual  | Diciembre  de 202 4 | BCRA | 2 1. Resumen ejecutivo  
+  
+ 
+ 
+En diciembre el BCRA dispuso una nueva reducción de 3 puntos porcentuales (p.p.) en la tasa de política 
+monetaria  y de 4 p.p . en la tasa de pases activos, las cuales se ubican desde el 6 de diciembre  en 32%  
+TNA  y 36%  TNA , respectivamente. La baja de las tasas de interés responde a  las condiciones de liqui-
+dez, la notable desaceleración  de la tasa de inflación y de las expectativas de inflación observadas  tanto 
+en el REM como en los niveles implícitos en el mercado secundario de títulos, junto a l afianzamiento 
+de las ancla s fiscal  y cambiaria .  
+ 
+Tal como viene sucediendo en los últimos meses , continuó el proceso de recomposición de la demanda 
+de dinero . El M3 privado registró un aumento de 3,7% mensual a precios constantes y ajustado por 
+estacionalidad , con una  leve desaceleración respecto a noviembre . En cuanto a sus componentes, la 
+expansión se explicó nuevamente por el comportamiento de los depósitos a plazo fijo . 
+ 
+La Base Monetaria presentó un aumento promedio mensual de 2,7% s.e. en términos reales , siendo el 
+principal factor de creación primaria de dinero  la reducción de las tenencias de LEFI por parte de las 
+entidades financieras . Durante el mes se concretó una venta de dólares al Tesoro Nacional para realizar 
+el pago de capital e intereses de bonos en moneda extranjera, cuyo vencimiento opera en 2025 . La 
+compra fue realizada con fondos de la cuenta del Tesoro en pesos en el BCRA, por lo que el efecto 
+monetario de estas operaciones fue neutro. Por su parte, los préstamos  en pesos al sector privado 
+continuaron creci endo en términos reales (5,1% s.e.) , impulsado s en gran medida por el crédito hipote-
+cario y el crédito al consumo.
+var. mens. real s.e. var. mens. real s.e. var. mens. real s.e. var. mens. real s.e. var. mens. real s.e.Base Monetaria M2 Priv. No remunerado Plazo Fijo S. Priv. Plazo Fijo UVA S. Priv. M3 Privado
+2,7% 2,9% 3,3% -15,8% 3,7%
+TCN $/USDTasa de Política Monetaria
+nominal anual
+32,0%var. mens. real s.e.
+5,1%Base monetaria y sus componentes
+En términos del ProductoPréstamos al S. Priv.
+Reservas InternacionalesReferencia - fin de mes
+1.032,50
+millones de USD; fin de mes
+29.612
+2
+Informe Monetario  Mensual  | Diciembre de 2024  | BCRA | 3 2. Demanda de dinero  
+ 
+En diciembre e l agregado monetario amplio, M3 privado1 registró un aumento de 3,7% mensual a precios 
+constantes y ajustado por estacionalidad . Se trata de la novena suba mensual consecutiva, que apuntala 
+el proceso de recuperación de la demanda de dinero desde mínimos históricos , en el contexto de una tasa 
+de inflación en descenso y de niveles de actividad económica en plena recuperación.  Así, como porcentaje 
+del PIB se habría ubicado en 12, 7%, apenas 1,0 p.p. debajo en la comparación interanual  y 0,4 p.p. por encima 
+del mes previo . 
+ 
+A nivel de los componentes de la demanda de dinero, todos ellos contribuyeron positivamente a su creci-
+miento, siendo este impulsado principalmente por los depósitos a plazo fijo (ver Gráfico 2.1) , que se expan-
+dieron a una tasa promedio mensual de 3,3% s.e. a precios constantes  y crecieron  para todos los tipos de 
+depositantes . Las P ersonas Humanas  expandieron sus tenencias a plazo a una tasa mensual de 3,2% s.e., 
+mientras las P restadoras de Servicios Financieros  lo hicieron al 2,5%  s.e. y Otras Personas Jurídicas (empre-
+sas)  al 4,9%  s.e., todo en términos reales . Los plazos fijos ajustables por UVA cayeron 15, 8% s.e. en términos 
+reales debido a la fuerte desaceleración de la inflación. Dentro del segmento no remunerado , los depósitos a la 
+vista  se expandieron 2 ,4% s.e. a precios constantes . Por su parte, los depósitos a la vista remunerados crecie-
+ron levemente  por primera vez en cinco meses , con un incremento en términos reales de 0,2% s.e..  
+ 
+Con todo, el año 2024 vio descender a la demanda de dinero hasta alcanzar mínimos históricos. El M3 privado 
+alcanzó un mínimo de 11,4% del PIB en abril  y comenzó a crecer desde entonces en términos reales . Esta 
+remonetización  de la economía se dio de la mano de las menores tasas de interés nominales , que acompaña-
+ron la disminución de la tasa de interés de referencia . Tales bajas fueron en línea  con el descenso sostenido 
+de la inflación observada  (que  en términos mensuales se encuentra en mínimos desde julio de 2020 ), y de las 
+expectativas de inflación, la mediana reportada por el REM de diciembre la ubica en 2 5,9% i.a. para los próximos 
+12 meses, el nivel más bajo desde julio de 201 8. 
+ 
+Gráfico 2.1 | Contribución a la var. mens. del M3 privado  
+A precios constantes y sin estacionalidad  
+ 
+  Fuente: BCRA . 
+ Gráfico 2.2 | Evolución histórica del M3 privado  
+Como porcentaje del PIB  
+ 
+    Fuente: BCRA . 
+ 
+ 
+ 
+1 El M3 privado incluye el circulante en poder del público y los depósitos en pesos del sector privado no financiero (a la vist a, a plazo y otros).  
+
+Informe Monetario  Mensual  | Diciembre  de 202 4 | BCRA | 4 3. Creación  de dinero  
+ 
+3.1. Creación  primaria  
+ 
+La demanda de dinero se nutrió tanto de factores de expansión primaria como de expansión secundaria. En 
+este sentido, la Base Monetaria (BM) registró en diciembre  un aumento entre saldos a fin de mes de  $5.904,7 
+mil m illones  (ver Gráfico 3.1.1 ).  
+ 
+La reducción de las tenencias de LEFI por parte de las entidades financieras fue el principal factor de expansión 
+monetaria, seguido por la compraventa de divisas al sector privado. En lo que respecta a las operaciones del 
+sector público, cabe mencionar que se efectuó una  venta de dólares al Tesoro Nacional para realizar el pago de 
+capital e intereses de bonos en moneda extranjera, cuyo vencimiento opera en 2025 . La compra fue realizada con 
+fondos de la cuenta del Tesoro en pesos en el BCRA, por lo que el e fecto monetario de estas operaciones fue 
+neutro.  
+ 
+ 
+A partir del 11 de diciembre de 2023, se adoptó un nuevo enfoque de la política monetaria, orientado a 
+alcanzar la estabilidad monetaria y reducir la inflación, atendiendo simultáneamente las dos fuentes prin-
+cipales de emisión monetaria: el financiamiento directo e indirecto del déficit fiscal y el déficit  cuasifiscal 
+del propio BCRA.  Durante una primera etapa, las políticas se orientaron a contener el crecimiento endógeno 
+de los pasivos remunerados, lo cual  se logró mediante tasas de interés reales negativas y cambios en los 
+instrumentos de esterilización monetaria. A partir de mediados de diciembre de 2023 el BCRA decidió dejar 
+de realizar licitaciones de LELIQ, convirtiendo a las operaciones de pases pasiv os en el principal instrumento 
+de absorción monetaria . La tasa de interés de política monetaria pasó a ser la tasa de los pases pasivos a 
+un día, que desde el 13 de diciembre fue establecida en 100% TNA, lo que implicó una baja de 33 puntos 
+porcentuales al  inicio de la nueva gestión. A lo largo de l 2024 el BCRA dispuso la disminución de la tasa de 
+interés de referencia en otras 7 oportunidades, llevándola a un nivel de 32% TNA a fines de 2024.  A su vez, 
+estas políticas generaron incentivos para que los bancos volvieran a actuar como intermediarios financieros.  
+ Gráfico 3.1.1 | Base Monetaria y factores de variación  
+desde el lado de la oferta  
+Var. de saldos a fin de mes  
+*Excluye venta de dólares al Tesoro Nacional.  
+Fuente: BCRA  
+ Gráfico 3.1.2 | Pagos de intereses sobre pasivos  
+remunerados y tasa de política monetaria  
+ 
+ 
+Fuente: BCRA . 
+4,85,9
+0,40,7
+-0,0 -0,0
+-4-202468
+Esterilización
+BCRABase monetaria Sector externo* Fiscal Intereses BCRA Otrosbillones de $
+Expansión
+ContracciónC/V USD
+050100150200250300
+0100200300400500600700800900
+ene-19 dic-19 nov-20 oct-21 sep-22 ago-23 jul-24TEA; % % de la Base 
+Monetaria
+Intereses anualizados
+Tasa de Política Monetaria (eje der.)
+Informe Monetario  Mensual  | Diciembre  de 202 4 | BCRA | 5 Luego de haber reducido la magnitud del desequilibrio monetario, el BCRA puso en marcha la segunda fase 
+para darle una solución definitiva al problema de los pasivos remunerados , mediante  un nuevo esquema 
+operacional de la política monetaria.  El BCRA dispuso en esta nueva etapa cerrar la ventana de pases pasi-
+vos a partir del 22 de julio, con el objetivo de eliminar la emisión endógena generada por estos instrumentos 
+y continuar con el proceso de saneamiento de su balance (ver Gráfico 3.1.2). Con  el fin de absorber los 
+excedentes de liquidez tras el desarme de pases de los bancos, el Tesoro Nacional emitió letras fiscales de 
+liquidez (LEFI) a 1 año de plazo por un monto de $20 billones. Para llevar adelante este cambio, el BCRA 
+canjeó bonos del Tesoro Nacional en su cartera por un stock inicial de $20 billones de LEFI. De esta manera, 
+se saneó la hoja de los pasivos del balance del BCRA al eliminarse la emisión monetaria asociada a las 
+operaciones de esterilización  (ver Gráfico 3.1.3) . Además, el BCRA lanzó e n el mes de julio una propuesta de 
+carácter voluntario para la rescisión de opciones “PUTs” sobre la cartera de títulos del Tesoro de los bancos 
+por un valor máximo de $17,7 billones, cuya aceptación fue del 74,4%. Esta medida, junto con la eliminación 
+de los “BIDs automáticos” sobre títulos del Tesoro, implicó finalizar con otros de los múltiples mecanismos 
+de monetización indirecta del déficit fiscal que habían sido habilitados en los años  previos.  Finalmente , con 
+el objetivo de reforzar el proceso de desaceleración inflacionaria , se fijó un límite máximo para  la BM de 
+$47,7 billones  equivalente al monto existente al 30 de abril . Este valor de la BM se asemeja, en términos 
+reales, a la tota lidad de la base monetaria (BM) con la cual operaba normalmente la economía argentina 
+previo a la imposición de controles de cambio, en agosto 2019.   
+ 
+Es así que, durante diciembre la Base Monetaria registró un aumento promedio mensual de 2,7% a precios 
+constantes y sin estacionalidad, similar al observado desde agosto  (ver Gráfico 3.1. 4).  
+ 
+3.2. Creación  secundaria  
+ 
+En diciembre el stock promedio de préstamos bancarios en pesos al sector privado registr ó un aumento de 
+$3,95 billones, lo que implica  un crecimiento mensual de 5,1% s.e. a precios constantes . De esta manera, a 
+lo largo de 2024 los préstamos al sector privado acumularon una expansión de aproximadamente $35 ,5 
+billones, consistente con un crecimiento real s.e. de 60,5% respecto a diciembre de 2023.  
+ 
+El crédito al sector privado acumula ya  9 meses consecutivos de crecimiento  y un aumento real de 86,4% 
+respecto al mínimo registrado en enero de 2024 . En términos del PIB, el crédito al sector privado habría Gráfico 3.1. 3 | Pasivos Remunerados en Pesos  
+A precios constantes  
+  
+Fuente: BCRA  Gráfico 3.1. 4 | Base Monetaria  
+  A precios constantes y sin estacionalidad  
+ 
+ 
+Fuente: BCRA . 
+    
+    
+010203040506070
+ene-19 dic-19 nov-20 oct-21 sep-22 ago-23 jul-24billones de
+$ de dic -24MillonesLELIQ
+Pases pasivos
+Resto pasivos rem. en pesos
+LEFI en bancos
+Deuda
+BCRA
+Deuda
+TesoroSe dejó de 
+licitar LELIQSe eliminaron
+los pases 
+pasivos
+
+Informe Monetario  Mensual  | Diciembre  de 202 4 | BCRA | 6 finalizado el año en 6, 9% del PIB, con un incremento de 2, 5 puntos porcentuales del PIB desde marzo de 
+2024 y 1, 6 p.p. frente a diciembre de 2023 (ver Gráfico 3.2.2).  
+ 
+ 
+Durante diciembre e l crecimiento de los préstamos se dio prácticamente en todas  las líneas de crédito , con 
+excepción de los adelantos. Al igual que en los últimos meses, los créditos hipotecarios lideraron el creci-
+miento del financiamiento, creciendo a una tasa de 1 6,1% mensual a precios constantes  (ver Gráfico 3.2.1). 
+De esta manera, a lo largo del año los créditos hipotecarios crecieron casi 36% en términos reales, luego de 
+contraerse 52% en 2023.  Los préstamos prendarios, impulsados en gran medida por la recuperación de la s 
+ventas de automóviles y motocicletas, aumentaron 7,7% real s.e. y finalizaron el año con un incremento a pre-
+cios constantes de 5 7,6% respecto a diciembre de 2023. En conjunto, los préstamos con garantía real aumen-
+taron 10,5% mensual s.e. en diciembre en términos reales y 4 9,1% respecto a un año atrás.  
+ 
+Los préstamos comerciales continuaron evolucionando positivamente en diciembre al registrar un au-
+mento de 4,0% real s.e. frente a noviembre y  acumulan 11 meses consecutivos de crecimiento y se en-
+cuentran 5 3,7% por encima de su nivel de un año atrás siempre en términos reales . El avance de los crédi-
+tos comerciales en diciembre estuvo impulsado por los préstamos instrumentados a través de documentos, 
+que crecieron 5,4% mensual s.e. en términos reales y se encuentran 5 7,2% por encima del nivel registrado 
+en di ciembre de 2023. Este crecimiento fue explicado tanto por los documentos descontados como por los 
+documentos a sola firma, con aumentos reales de 6,4% y 4, 8% s.e., respectivamente. Los adelantos en 
+cuenta corriente, por su parte, exhibieron una leve disminución real de 0, 2% s.e. y finalizaron 2024 con un 
+incremento de 4 4,1% respecto al último mes de 2023. Al analizar la evolución del crédito comercial según el 
+tipo de deudor se observa que tanto el crédito destinado a PyMEs como el dirigido a grandes empresas 
+mostraron una expansión en diciembre. En efecto, el crédito desti nado a grandes empresas a precios cons-
+tantes habría crecido 4,8% mensual s.e. en diciembre y a cumuló en 2024 un incremento de aproximada-
+mente 6 2,7% i.a. en el año. Por su parte, los préstamos a PyMEs crecieron 3,3% real s.e. frente a noviembre 
+y cerraron el año con un avance de 4 7,4% i.a..  
+ Gráfico 3.2.1 | Contribución a la var. mensual  
+de los préstamos  en pesos al sector privado  
+A precios constantes y sin estacionalidad  
+ 
+Fuente: BCRA.  Gráfico 3.2.2 | Préstamos al sector privado en términos  
+del P roducto   
+ 
+ 
+      Fuente: BCRA.  
+5,1
+-20-15-10-5051015
+dic-23 mar-24 jun-24 sept-24 dic-24Documentos Personales
+Adelantos Tarjetas
+Prendarios Hipotecarios
+Resto Total (var. mens.)%
+9,7
+4,46,9
+4,1
+2,13,110,1
+4,0
+024681012
+ene-20 oct-20 jul-21 abr-22 ene-23 oct-23 jul-24% del PIBTotal
+Comercial
+Promedio 2010-2019
+Informe Monetario  Mensual  | Diciembre  de 202 4 | BCRA | 7  
+Por último, el crédito al consumo continuó evolucionando favorablemente y aumentó 5,1% mensual a precios 
+constantes, acumulando ya 9 meses consecutivos de crecimiento. De esta manera, a lo largo de 2024 los 
+préstamos al consumo exhibieron un incremento real de 70,2% en comparación con diciembre de 2023. Los 
+préstamos personales aumentaron 8,9% s.e. en términos reales frente a noviembre, con un crecimiento inter-
+anual de 14 4,1%, lo que la convierte en la línea crediticia de mejor desempeño en 2024 (ver Gráfic o 3.2.4). Por 
+su parte, las financiaciones en tarjetas de crédito crecieron  en diciembre 2,5% s.e. a precios constantes y ce-
+rraron el año con un crecimiento real de 40,9% respecto a diciembre de 2023.  
+ 
+4. Moneda extranjera  
+ 
+En el segmento en moneda extranjera, los principales activos y pasivos de las entidades financieras tuvieron un 
+desempeño dispar  durante  el mes de  diciembre . Los depósitos del sector privado alcanzaron a fin de mes  un 
+saldo de USD 31.341 millones, lo que implica un descenso de USD 1.284 millones con respecto a noviembre. Por 
+su parte, los préstamos al sector privado incrementaron su saldo en USD 1.559 millones, cerrando el mes en 
+USD 10.813 millones. Desde el 10 de diciembre del año pasado, los préstamos crecieron 1 99,0%, al tiempo que 
+los depósitos aumentaron 12 1,9%.  
+ 
+En lo que respecta al año  2024 , los depósitos en moneda extranjera crecieron impulsados por la mayor con-
+fianza de los agentes económicos tras el cambio de gestión y, hacia la segunda mitad del año, por el “ Régimen 
+de Regularización de Activos” . El 8 de noviembre concluyó la primera etapa del régimen , la única en la que 
+podía regularizarse dinero en efectivo. Los resultados arrojaron al 9 de noviembre de 2024 un total de bienes 
+declarados por USD23.321 millones , de los cuales,  USD19.023 millones se encontraron en cuentas 
+CERA/ALYCs , con la apertura de 300.967 cuentas . A fin del mes de octubre los depósitos en moneda extran-
+jera llegaron a un máximo en la historia reciente de USD34.611 millones. Con respecto a los préstamos en 
+moneda extranjera, se ve una tendencia alcista en los últimos meses, pero todavía no logra super ar los máxi-
+mos de mayo del 2018.  
+ 
+A lo largo del año, e l BCRA decidió acortar los plazos de acceso al Mercado Libre de Cambios (MLC) para el 
+pago de servicio de deudas en moneda extranjera con el objetivo de normalizar un mercado que estaba ope-
+rando de manera disfuncional por los niveles de endeudamiento comercial acumulados. Así, en diciembre de 
+2023 se facilitó el sistema de pagos de bienes y servicios eliminando las autorizaciones mediante las SIRA y se Gráfico 3.2.3 | Préstamos comerciales por deudor  
+A precios constantes y sin estacionalidad  
+ 
+ 
+Fuente: BCRA.  Gráfico 3.2.4 | Préstamos personales  
+A precios constantes y sin estacionalidad  
+ 
+ 
+  Fuente: BCRA.  
+4.0006.0008.00010.00012.00014.000
+dic-22 abr-23 ago-23 dic-23 abr-24 ago-24 dic-24miles de millones $
+de dic -24MillaresPyMEs
+Resto
+8,9144,1
+-20-100102030
+-100-50050100150
+dic-23 mar-24 jun-24 sept-24 dic-24%
+Var. Mensual (eje derecho)
+Var. i.a.
+Informe Monetario  Mensual  | Diciembre  de 202 4 | BCRA | 8 dejó sin efecto  el requisito del Certificado de la Cuenta Única de Comercio Exterior de la AFIP. En enero  de 2024 , 
+habilit ó el acceso a cerca de 10.000 empresas dentro de la categoría MiPyME con deudas comerciales declara-
+das por hasta USD500.000 para que puedan cancelar, en forma escalonada, la totalidad de sus compromisos 
+con el exterior. En julio flexibilizó los plazos de pa go de importaciones, el aumento del monto exento de liquida-
+ción en el MLC por exportación de servicios, y la eliminación de restricci ones para acceder al dólar MEP y CCL. 
+En octubre se continuó con la flexibilización y los bienes que todavía tenían plazos de pago de hasta 60 días 
+podrán pagarse a los 30 días desde el registro de ingreso aduanero. Por último, en noviembre se decidió que el 
+acceso se podrá realizar dentro de los 60 días corridos previos a la fecha de vencimiento del pago y el monto no 
+podrá superar el 10% diario del que se cancelará al vencimiento.  
+ 
+Para abordar el problema de la acumulación forzada de deuda comercial durante los años previos , con el  
+objetivo de proveer previsibilidad a los pagos asociados con el stock de deuda comercial de importadores  
+acumulada, el BCRA comenzó a ofrecer nuevos instrumentos conformados por tres series de Bonos para la 
+Reconstrucción de una Argentina Libre (BOPREAL) a los importadores de bienes y servicios con deudas co-
+merciales  por operaciones con registro aduanero o servicio efectivamente prestado hasta el 12 de diciembre  de 
+2023 . Se licitaron 3 series, la Serie 1, por VN USD5 mil millones, Serie 2, por VN USD2 mil millones y Serie 3, por 
+VN USD3 mil millones (una totalidad de VN USD 10 mil millones).  
+ 
+Por otra parte, en julio, el BCRA y el Banco Central de la República Popular de China (PBOC) renovaron la 
+totalidad del tramo activado del swap de monedas  por RMB35 mil millones ( equivalente a USD5.000 millones 
+por un plazo de 12 meses ). A partir de ese momento, el BCRA reducirá gradualmente el monto activado del 
+swap durante los siguientes 12 meses.  
+ 
+Las Reservas Internacionales del BCRA finalizaron diciembre con un saldo de USD 29.612 millones, con un a 
+disminución  de USD 603 millones en comparación a fines de noviembre. Esta disminución  se vio explicada 
+principalmente por  movimientos en los últimos días del año relacionados con la cuenta corriente de las enti-
+dades en el BCRA . Sin embargo, su impacto se vio atenuado por  las compras netas de divisas que durante 
+este mes finalizaron en USD 700 millones y por ingresos netos de fondos de Organismos Internacionales . Como 
+se observa en el grafico (ver gráfico 4.2) desde diciembre 2023 y en respuesta a las políticas implementadas 
+por esta administración, se produjo un aumento de las reservas internacionales , que se encontraban en ni-
+veles relativamente bajos. El crecimiento a lo largo de 2024 fue  impulsad o principalmente por la compra de 
+divisas al sector privado por USD2 1.573 millones , parcialmente compensada  por los  pagos de capital e interés 
+a Organismos Internacionales  por USD4. 195 millones . 
+  
+Informe Monetario  Mensual  | Diciembre  de 202 4 | BCRA | 9  
+Gráfico 4.1| Depósitos  y Préstamos  en moneda ex-
+tranjera del sector privado  
+ 
+ 
+ Gráfico 4.2| Evolución  de las reservas brutas  
+ 
+ 
+ 
+ 
+  
+En lo que respecta al Tipo de Cambio, al inicio de esta gestión el TCN se encontraba en 364,40  $/USD . Lo 
+que se llevó a cabo días posteriores fue sincerar el precio del Tipo de Cambio, pasando así a 799,97 $/USD 
+el día 13 de diciembre de 2023. Desde allí, se decidió implementar  una pauta de devaluación  (crawling peg ) 
+de 2% mensual del tipo de cambio nominal (TCN) bilateral respecto del dólar estadounidense.  Esta medida 
+fue pensada para ser ancla complementaria del superávit fiscal del Tesoro, contribuyendo a la fijación de ex-
+pectativas para poder reducir la inflación.  Al día de la publicación de este info rme, el tipo de cambio nominal 
+(TCN) bilateral respecto del dólar estadounidense se encuentra en 1.03 2,50 $/USD , manteniendo así el cra-
+wling peg  al 2% mensual.  
+ 
+
+Informe Monetario  Mensual  | Diciembre de 2024  | BCRA | 10 5. Resumen  normativo
+Fecha  
+de emisión  Norma  Descripción  
+12-dic-24 Com. “A” 8153 Se ext endió  de USD 24.000 a USD 36.000 el monto que puede ser cobrado (por año calendario) 
+en cuentas locales en USD por exportación de servicios.  
+12-dic-24 Com. “A” 8154 Se estableció que las entidades financieras deb an computar las operaciones de cambio con-
+certadas a un día de plazo (t+1) para la determinación de la “Posición de contado diaria de 
+moneda extranjera” prevista en el punto 2.2.2. del T.O. sobre Posición Global Neta de Moneda 
+Extranjera.  
+19-dic-24 Com. “A” 8159 Se dispuso la reducción a la mitad de la deducción (sobre el total de los conceptos incluidos en 
+pesos) para la disminución de la exigencia de efectivo mínimo en pesos previstos en el punto 
+1.5.1. (Crédito MiPyME/Crédito Privado) del T.O. sobre Efectivo Mí nimo, con vigencia a partir del 
+01/04/25. Asimismo, se dejó sin efecto, para las financiaciones acordadas desde el 01/01/25 
+la deducción de la exigencia de efectivo mínimo prevista en los puntos 1.5.2. (Proyectos de in-
+versión) y 1.5.3. (Clientes no informa dos en la Central de Deudores del Sistema Financiero) del 
+T.O. sobre Efectivo Mínimo. Sin embargo, las entidades financieras podrán continuar compu-
+tando esa disminución de la exigencia por los saldos residuales de las financiaciones compren-
+didas en los cit ados puntos, acordadas hasta el 31/12/24.  
+19-dic-24 Com. “A” 8160 Se incorpor ó dentro de los puntos 2.5 y 3.6.1 del T.O de Exterior y Cambios la posibilidad de 
+acceder al Mercado de Cambios para el repago de valores de deuda fiduciaria de fideicomisos 
+financieros con oferta pública bajo las condiciones de que estén denominados y sus criptos en 
+moneda extranjera , que sus servicios se paguen en moneda extranjera en el país y que los fon-
+dos obtenidos por su emisión sean liquidados en el Mercado de Cambios.  
+19-dic-24 Com. “A” 8161 Se dejó sin efecto el requisito de conformidad previa previsto en el punto 3.5.6 del T.O. de Exte-
+rior y Cambios para el acceso al Mercado de Cambios con motivo del pago al vencimiento de 
+intereses compensatorios que se devenguen a partir del 01/01/25 sobre el valor original rema-
+nente de deudas financieras con contrapartes vinculadas del exterior. No aplica a intereses 
+adeudados al 31/12/24 o a intereses punitorios u equivalentes que se devenguen a partir del 
+01/01/25. El resto de las disposiciones previstas en los puntos 3.3.3. y 3.5.6, en materia de ac-
+ceso al Mercado de Cambios para pago de servicios de deudas comerciales y financieras con 
+acre edores contrapartes vinculadas al deudor residente, seguirán vigentes a partir del 01/01/25.  
+Informe Monetario  Mensual  | Diciembre  de 202 4 | BCRA | 11 6. Indicadores monetarios y financieros   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+Informe Monetario  Mensual  | Diciembre  de 202 4 | BCRA | 12  
+
+ 
+Informe Monetario Mensual |  Diciembre  de 20 24 | BCRA | 13  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+Informe Monetario Mensual |  Diciembre  de 20 24 | BCRA | 14 Glosario  
+ 
+ANSES : Administración Nacional de Seguridad Social.  
+AFIP : Administración Federal de Ingresos Públicos . 
+BADLAR : Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35 
+días de plazo.  
+BCRA : Banco Central de la República Argentina.  
+BIS: Banco internacional de pagos, por sus siglas en inglés.  
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en el BCRA.  
+BOPREAL : Bonos para la Reconstrucción de una Argentina Libre.  
+CC BCRA : Depósitos en cuenta corriente en el BCRA.  
+CER : Coeficiente de Estabilización de Referencia.  
+CNV : Comisión Nacional de Valores.  
+DEG : Derechos Especiales de Giro.  
+EFNB : Entidades Financieras No Bancarias.  
+EM: Efectivo Mínimo.  
+FCI: Fondo Común de Inversión.  
+FMI:  Fondo Monetario Internacional . 
+i.a.: interanual.  
+IAMC : Instituto Argentino de Mercado de Capitales . 
+IPC: Índice de Precios al Consumidor.  
+ITCNM : Índice de Tipo de Cambio Nominal Multilateral . 
+ITCRM : Índice de Tipo de Cambio Real Multilateral . 
+LECAP : Letras del Tesoro Nacional Capitalizables en Pesos  
+LFIP : Línea  de Financiamiento a la Inversión Productiva.  
+M2 Total : Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos 
+y los depósitos a la vista en pesos del sector público y privado no financiero.  
+M2 privado : Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en 
+pesos y los depósitos a la vista en pesos del sector privado no financiero.  
+M2 privado transaccional : Medios de pago, comprende el circulante en poder del público, los cheques 
+cancelatorios en pesos y los depósitos a la vista no remunerados en pesos del sector privado no financiero.  
+M3 Total : Agregado amplio en pesos, comprende el circulante en poder del público, los cheques 
+cancelatorios en pesos y el total de depósitos en pesos del sector público y privado no financiero.  
+M3 privado : Agregado amplio en pesos, comprende el circulante en poder del público, los cheques  
+MiPyMEs:  Micro, Pequeñas y Medianas Empresas.  
+cancelatorios en pesos y el total de depósitos en pesos del sector privado no financiero.  
+MERVAL : Mercado de Valores de Buenos Aires.  
+MM:  Money Market . 
+MLC:  Mercado Libre de Cambios.  
+n.a.: nominal annual.  
+e.a.: efectiva anual . 
+NOCOM : Notas de Compensación de efectivo.  
+ON: Obligación Negociable.  
+PIB: Producto Interno Bruto.  
+P.B. : Puntos Básicos.  
+PSP : Proveedor de Servicios de Pago . 
+p.p.: Puntos porcentuales.  
+ 
+Informe Monetario Mensual |  Diciembre  de 20 24 | BCRA | 15 ROFEX : Mercado a término de Rosario.  
+s.e.: sin estacionalidad . 
+SISCEN : Sistema Centralizado de Requerimientos Informativos del BCRA.  
+SIMPES : Sistema Integral de Monitoreo de Pagos al Exterior de Servicios . 
+TCN : Tipo de Cambio Nominal . 
+TIR: Tasa Interna de Retorno.  
+TM20 : Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35 
+días de plazo.  
+TNA : Tasa Nominal Anual.  
+UVA : Unidad de Valor Adquisitivo . 
+ 
+ 
+ 

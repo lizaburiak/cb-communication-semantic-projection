@@ -1,0 +1,2439 @@
+Informe Monetario
+Mensual
+Junio de 2020
+
+Informe Monetario Mensual
+Junio 2020
+
+1. Síntesis
+
+
+En junio, el agregado monetario amplio M3 privado, ajustado por estacionalidad, presentó un aumento promedio mensual de 6,1% en términos nominales, lo que equivale a un crecimiento real de 4%. De este modo,
+continuó moderando su ritmo de expansión, luego del fuerte crecimiento observado en abril.
+
+
+
+Entre sus componentes, se destacaron los depósitos a plazo. Las medidas adoptadas por el BCRA, estableciendo tasas mínimas de interés, se plasmaron en un sostenido crecimiento de los depósitos a plazo,
+que resultó más marcado desde mediados de mayo, cuando la retribución mínima comenzó a regir también para las personas jurídicas. De este modo, los depósitos a plazo completaron un aumento nominal
+promedio mensual de 11,9%, (9,7% en términos reales), uno de los más elevados de los últimos años.
+
+
+
+El BCRA decidió elevar, a partir de junio, el piso de la tasa de interés que deben pagar las entidades financieras por los depósitos a plazo en pesos del sector privado, desde el 70% al 79% de la tasa de política
+monetaria, procurando garantizar a los hogares y empresas un rendimiento positivo en términos reales.
+Así, la tasa de mínima de interés se ubicó en 30,02% n.a., equivalente a 34,52% e.a.
+
+
+
+Los préstamos en pesos al sector privado, si bien moderaron su tasa de crecimiento respecto a la observada en abril y mayo, continuaron expandiéndose a un ritmo históricamente alto. En términos nominales
+y sin estacionalidad, la expansión registrada en junio fue de 4% mensual (1,9% a precios constantes). El
+financiamiento comercial continuó siendo el principal factor de explicación del crecimiento de los préstamos, seguido por las financiaciones con tarjetas de crédito, que recibieron el impulso de los créditos otorgados a tasa cero a monotributistas y autónomos.
+
+
+
+El BCRA continuó adoptando medidas para favorecer el crédito a MiPyMEs. Es así que extendió la deducción de la exigencia de efectivo mínimo para aquellas entidades que otorguen financiamiento a la tasa
+subsidiada de 24% a empresas no MiPyMEs en la medida que esos fondos se destinen a la adquisición de
+máquinas y equipos producidos por MiPyMEs locales. Por su parte, la línea principal, a MiPyMEs y Prestadores de Servicios acumuló, al cierre de junio, desembolsos por $282.909 millones, de los cuales $7.000
+millones correspondieron a prestadoras de servicios de salud. A su vez, el monto otorgado a través de la
+línea MiPyME Plus, destinada a pequeñas y medianas empresas sin financiamiento bancario, fue de alrededor de $930 millones.
+
+
+
+En cuanto a los créditos a tasa cero, destinados a monotributistas y autónomos, en junio se otorgaron
+413.548 préstamos por un monto total de $49.923 millones. Debido a que esta línea prevé que la acreditación de los fondos se haga en tres meses consecutivos, recién se acreditaron $27.145 millones de pesos. Por su parte, se emitieron 131.515 nuevas tarjetas para la acreditación de estos fondos, ya que la
+norma contempla la emisión de una nueva tarjeta en caso de que el cliente no posea una con la entidad.
+Cabe señalar que la fecha para la solicitud de dichos créditos se extendió hasta el 31 de julio.
+
+El cierre estadístico de este informe fue el 2 de julio de 2020.
+Todas las cifras son provisorias y están sujetas a revisión.
+Consultas, comentarios o suscripción electrónica: analisis.monetario@bcra.gob.ar
+El contenido de este informe puede citarse libremente siempre que se aclare la fuente: Informe Monetario – BCRA
+
+Informe Monetario | junio de 2020 | BCRA | 1
+
+2. Agregados monetarios
+Gráfico 2.1
+
+En junio, el agregado amplio M3 privado1, ajustado por estacionalidad, presentó un aumento
+promedio mensual de 6,1% en términos nominales, lo que equivale a un crecimiento real de
+4%2. De este modo, continuó moderando su
+ritmo de expansión, luego del fuerte crecimiento observado en abril. Entre sus componentes, se destacaron los depósitos a plazo,
+que luego de varios meses de presentar variaciones acotadas, explicaron la mayor parte del
+aumento del mes (ver Gráficos 2.1).
+
+%, p.p.
+10
+
+M3 Privado - Real Sin Estacionalidad
+(variación mensual y contribución por componente al crecimiento)
+Plazo Fijo y Otros (p.p.)
+Depósitos a la Vista (p.p.)
+Circulante en poder del público (p.p.)
+M3 privado (variación mensual)
+
+8
+6
+4
+
+2
+0
+
+-2
+-4
+-6
+jun-18
+oct-18
+Fuente: BCRA
+
+feb-19
+
+jun-19
+
+oct-19
+
+feb-20
+
+jun-20
+
+Las medidas adoptadas por el BCRA para incentivar el ahorro en pesos, estableciendo tasas mínimas de interés, se plasmaron en un sostenido crecimiento de los depósitos a plazo, que resultó más
+marcado desde mediados de mayo, cuando la retribución mínima comenzó a regir también para las
+personas jurídicas. Al descomponer el saldo por estrato de monto, se comprueba que el impulso
+provino, principalmente, de las colocaciones de más de $1 millón (ver Gráfico 2.2). Por otra parte,
+vale señalar que los depósitos en UVA mostraron en junio una tendencia descendente, explicada
+tanto por las imposiciones tradicionales como por las precancelables. De este modo, los depósitos
+a plazo completaron un aumento nominal promedio mensual de 11,9%, (9,7% en términos reales),
+uno de los más elevados de los últimos años. En términos del PIB3, estas colocaciones representaron 6,7%, acumulando un aumento de 1,9 p.p. en el primer semestre del año. Dicho ratio se encontró
+entre los más altos de la serie, cercano a los máximos observados a principios de 2016 y de 2019
+(ver Gráfico 2.3).
+Gráfico 2.2
+
+1.200
+
+miles de
+millones $
+1.000
+
+$1 millón y más
+
+10
+
+miles de
+millones $
+2.000
+
+Como % del PIB
+9
+
+Saldo a precios de Jun-20 (eje der.)
+
+1.800
+
+Millares
+
+Plazo Fijo en Pesos del Sector Privado - Sin Estacionalidad
+
+% del PIB
+
+Millares
+
+miles de
+millones $
+1.300
+
+Gráfico 2.3
+Depósitos a plazo en pesos del sector privado
+Saldo diario
+
+900
+8
+
+1.100
+
+Menos de $1 millón (eje der.)
+
+1.600
+
+800
+7
+
+1.000
+
+700
+
+900
+
+600
+
+800
+
+500
+
+700
+01-ene
+31-ene
+Fuente: BCRA
+
+01-mar
+
+31-mar
+
+30-abr
+
+30-may
+
+400
+29-jun
+
+1.400
+6
+
+1.200
+
+5
+
+4
+dic-05
+dic-07
+Fuente: BCRA
+
+1.000
+dic-09
+
+dic-11
+
+dic-13
+
+dic-15
+
+dic-17
+
+dic-19
+
+Desde mediados de junio comenzó a registrarse un crecimiento en las colocaciones a plazo vinculadas al valor del dólar, luego que el BCRA implementara cambios en relación a los depósitos a plazo
+1
+
+Incluye el circulante en poder del público y depósitos en pesos del sector privado no financiero.
+Todas las variables reales fueron deflactadas por las expectativas de inflación Núcleo del REM para junio, correspondientes al relevamiento de ese mes. El IPC será publicado por el INDEC el 15 de julio.
+3
+Para el cálculo del ratio depósitos a plazo/ PIB se utilizó el PIB promedio móvil de 3 meses.
+2
+
+Informe Monetario | junio de 2020 | BCRA | 2
+
+con retribución variable4. Por un lado, el BCRA decidió que no se requerirá cobertura del riesgo de
+tipo de cambio en las inversiones a plazo con retribución variable en función del dólar estadounidense. Por otro lado, determinó que las inversiones a plazo con retribución variable con rendimiento
+determinado en función del valor de los cereales, oleaginosas y de la cotización del dólar estadounidense, estará circunscripta a personas –humanas o jurídicas– con actividad agrícola y por un
+importe de hasta 2 veces el valor total de sus ventas de cereales y/u oleaginosas registradas a partir
+del 1 de noviembre de 2019.
+En cuanto a los medios de pago, el circulante en poder del público presentó una tendencia creciente
+a lo largo de todo el mes, reflejando la persistente demanda precautoria de dinero en el contexto de
+incertidumbre que genera la pandemia. No obstante, creció a un ritmo menor que en abril y mayo, al
+registrar un incremento promedio mensual de 5,2% en términos nominales y sin estacionalidad (3,1%
+ajustado por la inflación esperada). Por su parte, los depósitos a la vista se mantuvieron relativamente estables las primeras tres semanas del mes; período en que se efectuó el pago del segundo
+tramo del Ingreso Familiar de Emergencia (IFE)5, junto con otras asistencias sociales, atenuando la
+caída habitual de la primera parte del mes. En tanto, estas colocaciones se incrementaron hacia el
+final del mes, durante el período de cobro de haberes y aguinaldo. Considerando los valores ajustados por estacionalidad, el crecimiento promedio del mes de los depósitos a la vista fue de 2,7%
+nominal, en tanto, se estima que en términos reales crecieron apenas 0,7% después de variaciones
+más significativas durante los primeros meses del año y con una variación máxima histórica en
+abril. De este modo, considerando la serie sin estacionalidad, el M2 privado moderó su ritmo de
+expansión, presentando un aumento promedio mensual de 3,9% en términos nominales y 1,8% a
+precios constantes (ver Gráficos 2.5 y 2.6).
+Gráfico 2.5
+
+Gráfico 2.6
+M2 Privado y Componentes
+
+19-mar=1
+1,6
+Depósitos a la Vista
+
+1,5
+
+M2 privado
+Circulante
+Depósitos a la vista sec. privado
+
+16
+
+M2 Privado
+
+Circulante en poder del público
+
+M2 privado y componentes
+
+Variación mensual - Real sin estacionalidad
+
+%
+20
+
+Evolución diaria Indice 19-mar=1
+
+12
+
+1,4
+
+8
+1,3
+
+4
+
+1,2
+
+0
+-4
+
+1,1
+
+-8
+1,0
+19-mar
+02-abr
+Fuente: BCRA
+
+jun-18
+16-abr
+
+30-abr
+
+14-may
+
+28-may
+
+11-jun
+
+25-jun
+
+sep-18
+
+dic-18
+
+mar-19
+
+jun-19
+
+sep-19
+
+dic-19
+
+mar-20
+
+jun-20
+
+Fuente: BCRA
+
+Comunicaciones “A” 7018 y “A” 7029.
+Destinado a personas desocupadas, trabajadores informales, monotributistas de las categorías más bajas y trabajadoras de casas particulares (Decreto 310/2020).
+4
+5
+
+Informe Monetario | junio de 2020 | BCRA | 3
+
+Por su parte, la Base Monetaria exhibió una conGráfico 2.7
+tracción promedio mensual de 1,5% ($32.140 miFactores de Variación de la Base Monetaria
+miles de
+Prom. Jun-20/ Prom. May-20
+llones). El aumento en el stock de Pases y LELIQ, millones de $
+400
+junto con algunas operaciones del sector público,
+contrarrestaron el efecto monetario expansivo 300
+200
+asociado, fundamentalmente, a los Adelantos 100
+Transitorios y la Transferencia de Utilidades al 0
+Tesoro Nacional (ver Gráfico 2.7). Cabe mencio- -100
+nar que el traspaso de fondos desde las cuentas -200
+corrientes de las entidades financieras en el -300
+BCRA hacia LELIQ estuvo motivado por ciertos -400 Compras AT y Otras Pases Otros BM Circ. en CC Efecde US$
+Util.
+Op.
+y LELIQ
+Púb.
+BCRA
+tivo
+al S. Priv.
+S Pub
+cambios normativos; como la posibilidad de amFuente: BCRA
+pliar la posición excedente admitida de LELIQ
+para aquellas entidades que paguen la tasa pasiva mínima de 30,02% n.a. y la opción de integrar
+con LELIQ la totalidad de la exigencia de efectivo mínimo en pesos de los depósitos e inversiones a
+plazo (“ver Sección Liquidez”).
+Por último, en el segmento en moneda extranjera, el saldo de los depósitos del sector privado se
+ubicó en US$16.780 millones al término del mes. Así, detuvieron la caída observada desde mediados
+de abril, permaneciendo relativamente estables durante junio.
+
+3. Préstamos al sector privado
+En junio, los préstamos en pesos al sector privado continuaron expandiéndose a un ritmo históricamente alto, aunque moderaron su tasa de
+crecimiento respecto a abril y mayo (ver Gráfico
+3.1). Así, en términos nominales y sin estacionalidad, la expansión fue de 4% mensual (1,9% a
+precios constantes). De esta manera, los préstamos en pesos al sector privado acumularon
+desde marzo un crecimiento de 20,4% nominal
+s.e. (10,8% real) y de 44,5% (-0,4% real) respecto
+a igual período del año previo.
+
+Gráfico 3.1 Préstamos al Sector Privado en Pesos
+
+var. % mens. s.e.
+8
+6
+
+4
+2
+0
+-2
+
+-4
+-6
+-8
+jun-02
+jun-04
+Fuente: BCRA
+
+jun-06
+
+jun-08
+
+jun-10
+
+jun-12
+
+jun-14
+
+jun-16
+
+jun-18
+
+jun-20
+
+El financiamiento comercial continuó siendo el principal factor de explicación del crecimiento de los
+préstamos, seguido por las financiaciones con tarjetas de crédito, que a diferencia de lo ocurrido
+los meses previos, contribuyeron positivamente a la expansión(ver Gráfico 3.2). La demanda de
+crédito por parte de las empresas siguió estando vinculada a las necesidades de fondos para poder
+afrontar el pago de sueldos y aguinaldos, así como también para mantener el stock de capital de
+trabajo. En conjunto, las líneas comerciales registraron una expansión mensual de 5,3% sin estacionalidad, con una variación interanual de 120% (51,8% a precios constantes). Dentro de las mismas,
+
+Informe Monetario | junio de 2020 | BCRA | 4
+
+los documentos a sola firma continuaron siendo el principal vehículo a través de los cuales se canalizó el crédito, al tiempo que continuó observándose un crecimiento gradual en el saldo de documentos descontados. En tanto, los adelantos en cuenta corriente mostraron una tendencia decreciente a lo largo del mes (ver Gráfico 3.3).
+Gráfico 3.2
+10
+
+%
+
+Gráfico 3.3
+
+Var. Promedio Mensual de Préstamos Pesos al Sec. Priv.
+Real Sin Estacionalidad
+
+Miles de
+millones de $
+420
+
+8
+
+Principales Líneas Comerciales en Pesos al S. Privado
+Adelantos
+Documentos a sola firma
+Documentos descontados (eje der.)
+
+Miles de
+millones de $
+120
+394,9
+100
+
+370
+
+6
+4
+
+78,6
+
+80
+
+320
+
+2
+
+60
+
+0
+270
+
+-2
+
+231,8
+
+40
+
+-4
+Documentos
+Adelantos
+Garantía Real
+
+-6
+-8
+jun-18
+sep-18
+Fuente: BCRA
+
+dic-18
+
+mar-19
+
+jun-19
+
+sep-19
+
+dic-19
+
+Personales
+Tarjetas
+Otros préstamos
+mar-20
+
+jun-20
+
+220
+
+170
+
+20
+
+0
+
+Esto se dio en un contexto en el que algunas zonas del país se encontraban bajo el sistema de
+“Distanciamiento, Social, Preventivo y Obligatorio” (DISPO) y otras regiones continuaban con el “Aislamiento Social, Preventivo y Obligatorio” (ASPO)6. En la zona DISPO una mayor cantidad de sectores pudieron retomar el desarrollo de su actividad comercial, en tanto, en la zona ASPO hacia fines
+de mes se dispuso una reducción en las actividades habilitadas7.
+El BCRA continuó llevando adelante una política crediticia activa tendiente a morigerar el impacto
+económico de la crisis generada por la emergencia sanitaria. Así, decidió extender, con vigencia
+desde julio, la baja de encajes para las entidades financieras que otorguen financiamiento a la tasa
+subsidiada de 24% a empresas no MiPyMEs en la medida que esos fondos se destinen a la adquisición de máquinas y equipos producidos por MiPyMEs locales8 (ver “Sección Liquidez”).
+
+Comprende al AMBA, departamento de Gral. Roca de la Provincia de Río Negro y las Provincias de Chaco y Neuquén.
+Decreto 476/2020 y Decreto 520/20.
+8
+Comunicación “A” 7054. La línea de MiPyMEs a tasas hasta 24% originalmente tenía como destino al menos 50%
+para capital de trabajo o para Prestadoras de Servicios de Salud para compra de insumos y/o equipamiento médico.
+6
+7
+
+Informe Monetario | junio de 2020 | BCRA | 5
+
+En particular, la línea a MiPyMEs9 y Prestadores
+Gráfico 3.4
+de Servicios de Salud acumuló, al término del
+Financiaciones MiPyMEs y Servicios de Salud a Tasas Menores al 24%
+montos desembolsados – acumulado al 30-jun
+mes, desembolsos por $282.909 millones, de
+Otros capital de trabajo
+133,0
+los cuales $7.000 millones correspondieron a
+prestadoras de servicios de salud. El resto, que
+Cobertura cheques diferidos
+71,1
+corresponde a financiaciones a MiPyMES, se
+Pago sueldos
+60,4
+distribuyó de la siguiente forma: el 48% a capital de trabajo (excluyendo sueldos), el 26% a
+Otras*
+11,4
+pago de sueldos y el 26% restante a otros desServicio Salud
+7,0
+tinos (ver Gráfico 3.4). Adicionalmente, se
+Miles de millones de $
+0
+20
+40
+60
+80
+100
+120
+140
+aprobaron $11.600 millones, que aún no fueron
+*A MiPyMEs no incluidas en líneas con al menos 50% de capital de trabajo.
+Fuente: BCRA
+desembolsados, mientras que se registraron
+solicitudes por $9.600 millones que se encuentran en proceso de aprobación.
+Por otro lado, la línea MiPyME Plus, destinada a empresas pequeñas y medianas sin financiamiento
+bancario, atendió al cierre del mes a 1.622 empresas, de las cuales 1.045 lo hicieron con garantías
+del FOGAR. El monto total otorgado fue de $928 millones. Adicionalmente, $340 millones fueron
+aprobados pero aún no fueron desembolsados.
+En cuanto a los créditos a tasa cero, destinados a monotributistas y autónomos, en junio, se otorgaron 413.548 préstamos por un monto total de $49.923 millones. Debido a que esta línea prevé
+que la acreditación de los fondos se haga en tres cuotas mensuales consecutivas, recién se acreditaron $27.145 millones de pesos. En igual período se emitieron 131.515 nuevas tarjetas para la
+acreditación de estos fondos, ya que la norma contempla la emisión de una nueva tarjeta en caso
+de que el cliente no posea una con la entidad. Cabe señalar que la fecha para la solicitud de dichos
+créditos se extendió hasta el 31 de julio.
+Por otra parte, continuando con la política de alivio de la carga financiera al sector privado en el
+actual contexto, el BCRA extendió al 30 de septiembre la medida que establecía que el saldo impago
+de las financiaciones de entidades financieras sea incorporado al final de la vida del crédito. Por
+esta operación las entidades solo podrán cobrar el interés compensatorio contractual. Esta medida
+es transversal al mercado de crédito, con excepción de las financiaciones en tarjetas10.
+
+9
+
+Con el objetivo de ampliar el acceso a las líneas de financiamiento, beneficios y programas de asistencia se elevó
+los límites de facturación anual de todos los segmentos de MiPyMEs. Resolución 69/2020.
+10
+Comunicación “A” 7044.
+
+Informe Monetario | junio de 2020 | BCRA | 6
+
+En cuanto a los préstamos más asociados al Gráfico 3.5
+miles de
+consumo, el comportamiento no fue homogé- millones
+Saldo de Tarjeta de Crédito
+de $
+660
+neo. Por un lado, las tarjetas de crédito crecieron 6,6% s.e. en términos nominales, equiva- 640
+Saldo de Tarjetas de Crédito
+Saldo de Tarjetas de Crédito (excluyendo Tasa 0)
+620
+lente a un aumento de 4,5% real. Parte de la
+suba se explica por el aumento de las acredita- 600
+ciones de los préstamos a tasa cero (ver Grá- 580
+fico 3.5). También podrían haber influido en su 560
+desempeño diversas medidas que se tomaron 540
+previamente, como la ampliación de los rubros 520
+alcanzados por el programa “Ahora 12” y el es- 500
+19-mar
+19-abr
+19-may
+19-jun
+tablecimiento de una tasa máxima para estas
+financiaciones en 43% n.a. Por otro lado, los créditos personales mostraron una leve caída en el
+mes (0,3% s.e. nominal).
+En cuanto a las líneas con garantía real, los prendarios presentaron una suba mensual de 1,3% en
+Prendarios en Pesos Sin Estacionalidad
+%
+%
+8
+80
+términos nominales y sin estacionalidad, luego de
+21 meses consecutivos sin variaciones positivas
+6
+60
+(-16,4% i.a.; ver Gráfico 3.6). Esta reversión en la
+4
+40
+tendencia está vinculada a la evolución de la
+2
+20
+venta de automotores. Según el informe de la
+0
+0
+Asociación de Concesionarios de Automotores
+-2
+-20
+Var. Mensual
+de la República Argentina (ACARA), en junio se
+Var. i.a. (eje der.)
+-4
+-40
+observó un marcado repunte de la venta de
+-6
+-60
+vehículos (en unidades) que se ubicó 74,3% por
+jun-17
+dic-17
+jun-18
+dic-18
+jun-19
+dic-19
+jun-20
+Fuente: BCRA
+encima del dato previo y 2,3% por encima del dato
+de igual período del año anterior. Por otra parte, las financiaciones hipotecarias mantuvieron un
+crecimiento nulo, tanto en términos mensuales como interanuales. A diferencia de lo ocurrido con
+los automotores, este mercado permanece con muy poca cantidad de operaciones.
+Gráfico 3.6
+
+Finalmente, los préstamos en moneda extranjera al sector privado continuaron disminuyendo. La
+caída mensual fue de 6,5% (US$522 millones), acumulando una contracción de 53% respecto de julio
+pasado (último máximo de la serie). Esta contracción de los préstamos en dólares continuó respondiendo casi en su totalidad al comportamiento de los documentos a sola firma.
+
+4. Liquidez de las entidades financieras
+Durante el mes de junio, el crecimiento de los depósitos superó al de los préstamos. Como consecuencia, la liquidez bancaria amplia en moneda local (que incluye las cuentas corrientes en el BCRA,
+el efectivo en bancos, los saldos de pases concertados con el BCRA, las tenencias de LELIQ, los
+
+Informe Monetario | junio de 2020 | BCRA | 7
+
+bonos elegibles para integrar encajes y las NOCOM) registró un incremento de 0,7 p.p. y promedió 64,5% de los depósitos (ver Gráfico 4.1). Al
+igual que los meses previos, los movimientos en
+la composición de la liquidez respondieron a
+cambios normativos dispuestos por el BCRA.
+
+Gráfico 4.1
+Liquidez en Pesos de las Entidades Financieras
+
+% de los
+depósitos
+
+70
+63,1
+
+60
+50
+
+3,6
+4,2
+
+16,9
+
+64,6
+3,7
+4,2
+
+16,0
+
+40
+
+Pases Netos
+Leliq - Exigencia Encajes
+BOTES para Integración
+NOCOM
+63,7
+3,5
+4,2
+
+60,8
+3,5
+
+4,2
+
+59,3
+
+3,7
+4,2
+
+13,3
+13,9
+
+Leliq - Resto
+CC BCRA $
+Efectivo en Bancos $
+Liquidez
+
+62,2
+57,2
+3,6
+4,3
+
+58,8
+4,0
+
+3,8
+3,6
+
+64,0
+
+64,8
+
+63,9
+
+63,8
+
+64,5
+
+3,5
+3,5
+
+3,7
+3,7
+
+4,4
+
+4,0
+3,4
+
+3,7
+3,6
+
+19,1
+
+18,9
+
+3,9
+15,6
+
+14,7
+20,6
+
+10,4
+
+3,5
+
+19,4
+
+16,2
+
+12,6
+
+8,0
+
+20,5
+
+5,7
+
+6,2
+
+La composición de los pasivos remunerados del 30
+BCRA se volcó a favor de las LELIQ en detrimento 20
+de los pases pasivos. Esto se debió a que, por un 10
+lado, con vigencia desde junio las entidades fi0
+jun-19 jul-19 ago-19 sep-19 oct-19 nov-19 dic-19 ene-20 feb-20 mar-20 abr-20 may-20 jun-20
+nancieras que capten depósitos a la tasa mínima
+Fuente: BCRA
+del 79% de la tasa de LELIQ pueden ampliar la posición excedente en LELIQ en 18% del saldo promedio diario del mes previo de las colocaciones a
+plazo del sector privado no financiero en pesos y aquellos constituidos por los gobiernos Nacional,
+provinciales, de la Ciudad Autónoma de Buenos Aires y/o municipales11 . Por otra parte, desde mediados de mayo las entidades pueden integrar con LELIQ la totalidad de la exigencia de efectivo
+mínimo en pesos de los depósitos e inversiones a plazo (con excepción de lo integrable con Bonos
+del Tesoro Nacional)12. Esto se reflejó en una caída de las cuentas corrientes, teniendo como contrapartida el incremento de las LELIQ para integración, dado que en el mes de mayo únicamente fue
+de aplicación durante 14 días mientras que en junio el efecto fue pleno.
+9,4
+
+10,7
+
+10,8
+
+5,6
+
+5,9
+
+31,8
+
+32,2
+
+11,3
+
+6,4
+
+5,5
+
+6,2
+
+21,9
+
+28,7
+
+30,0
+
+30,7
+
+1,6
+
+21,0
+
+24,9
+
+13,1
+
+11,6
+
+22,9
+
+25,4
+
+3,1
+
+22,3
+
+3,1
+
+16,4
+
+20,0
+
+2,4
+
+7,7
+
+11,6
+
+8,2
+
+Adicionalmente, se permitió la integración de efectivo mínimo con “Bonos del Tesoro Nacional en
+pesos a tasa fija vencimiento mayo 202213”, los cuales fueron licitados a fin de mayo. Esto generó
+en junio un leve incremento de este componente en términos de los depósitos.
+Por su parte, el efectivo en bancos registró un descenso de 0,3 p.p. en término de los depósitos.
+Así, luego del fuerte incremento observado en abril, continuó con el proceso de normalización comenzado en mayo y retornó a niveles cercanos a su promedio histórico.
+Por último, cabe mencionar otros cambios en el régimen de efectivo mínimo que entrarán en vigencia a partir del próximo mes. En primer lugar, se dejó sin efecto el cómputo unificado de las posiciones de efectivo mínimo en pesos para los períodos julio/agosto y diciembre de un año/enero del
+año siguiente14. Además, como fuera mencionado en la Sección de “Préstamos”, con el fin de continuar impulsado el crédito al sector productivo, se amplió la deducción de efectivo mínimo en pesos
+correspondiente a financiaciones otorgadas a una tasa de interés de hasta un 24%, incluyendo un
+tramo especial para las grandes empresas que inviertan en bienes de capital producidos por MiPyMEs nacionales15.
+
+Comunicación “A” 7027 y Comunicación “A” 7034.
+Comunicación “A” 7018.
+13
+Comunicación “A” 7016.
+14
+Comunicación “A” 7046.
+15
+Comunicación “A” 7054.
+11
+12
+
+Informe Monetario | junio de 2020 | BCRA | 8
+
+Gráfico 4.2
+% de los
+depósitos
+
+Liquidez en Dólares de las Entidades Financieras
+
+Efectivo en Bancos USD
+
+CC BCRA USD
+
+70
+61,6
+
+60
+
+56,7
+
+55,0
+
+54,7
+
+54,2
+
+63,5
+
+65,3
+
+67,7
+
+69,3
+
+69,8
+
+56,3
+
+55,0
+
+13,0
+
+14,8
+
+58,1
+
+50,5
+
+50
+40
+30
+
+56,4
+
+Liquidez USD
+
+46,6
+
+44,7
+
+42,8
+
+10,1
+
+10,3
+
+11,9
+
+33,1
+
+38,3
+
+17,4
+
+15,9
+
+37,2
+
+40,4
+
+19,2
+
+17,6
+
+43,6
+
+48,4
+
+49,8
+
+15,1
+
+15,5
+
+50,2
+
+En un contexto de caída de los préstamos en dólares y depósitos estables, la liquidez bancaria
+en moneda extranjera continuó aumentando y
+promedió 69,8% de los depósitos. El aumento se
+concentró en el efectivo en bancos, mientras que
+las cuentas corrientes en el BCRA, en término de
+los depósitos, presentaron un descenso (ver gráfico 4.2).
+
+20
+10
+
+18,1
+
+17,5
+
+0
+jun-19 jul-19 ago-19 sep-19 oct-19 nov-19 dic-19 ene-20 feb-20 mar-20 abr-20 may-20 jun-20
+Fuente: BCRA
+
+5. Tasas de interés
+El BCRA decidió elevar, a partir de junio, el piso de la tasa de interés que deben pagar las entidades
+financieras por los depósitos a plazo en pesos del sector privado, desde el 70% al 79% de la tasa de
+política monetaria, procurando garantizar a los hogares y empresas un rendimiento positivo en términos reales16. Esta disposición es obligatoria para las entidades financieras del Grupo A y las sucursales de bancos del exterior calificados como sistemáticamente importantes (G-SIB), mientras
+que para las restantes entidades es de carácter optativo. Asimismo, se dispuso que las entidades
+financieras que capten depósitos a la tasa de interés mínima puedan ampliar su posición neta excedente de LELIQ (ver Sección “Liquidez”).
+Así, la tasa de interés mínima para los depósitos en pesos del sector privado pasó de 26,6% n.a. a
+30,02% n.a., y en términos efectivos, se incrementó desde 31,1% a 34,52%. Las tasas pasivas reflejaron estos cambios, ubicándose a lo largo del mes en torno a dichos valores, tanto en el caso de la
+tasa pagada a los ahorristas minoristas como en el de las correspondientes al segmento mayorista
+(ver Gráfico 5.1). Cabe aclarar que el beneficio de la tasa mínima no alcanza a las empresas que
+hayan accedido a las líneas de financiación a la tasa subsidiada del 24%. Por su parte, las tasas de
+interés activas presentaron comportamientos heterogéneos. Entre las aplicadas a las financiaciones comerciales, tanto la aplicada al descuento de documentos como la de los documentos a sola
+firma registraron subas de alrededor de 1,5 p.p. y 1.3 p.p. en promedio, ubicándose en 26,7% y 30%,
+respectivamente. En cambio, la tasa de adelantos totales promedió en junio 34,6%, casi 1 p.p. menos
+que en mayo. Por último, la tasa de interés cobrada por los préstamos personales se mantuvo relativamente estable, promediando 50,2% (ver Gráfico 5.2).
+
+16
+
+Ver Comunicación “A” 7027 y 7034.
+
+Informe Monetario | junio de 2020 | BCRA | 9
+
+Gráfico 5.1
+
+Gráfico 5.2
+Tasas pasivas y de política monetaria
+
+TNA; %
+
+90
+80
+70
+
+PF de Personas Físicas hasta $100 mil
+(hasta 35 días)
+Tasa de política monetaria
+
+TNA; %
+90
+
+TM20 Bcos. Priv
+
+80
+
+Tasas de interés Activas
+Documentos Descontados
+Préstamos Personales
+Documentos a Sola Firma
+Total Adelantos
+
+BADLAR Bcos. Privados
+
+70
+60
+
+60
+50
+
+50
+
+40
+30
+
+40
+
+20
+
+30
+
+10
+jun-19
+
+ago-19
+
+oct-19
+
+dic-19
+
+feb-20
+
+abr-20
+
+jun-20
+
+Fuente BCRA
+
+20
+jun-19
+
+ago-19
+
+oct-19
+
+dic-19
+
+feb-20
+
+abr-20
+
+jun-20
+
+Fuente: BCRA
+
+De esta manera, el spread de las tasas activas de corto plazo, que son las que responden rápidamente a cambios en las condiciones del mercado, respecto de la BADLAR bancos privados- tasa de
+interés por depósitos a plazo fijo de $1 millón y más, de 30 a 35 días – se redujo significativamente
+desde fines de abril, tras la imposición de tasas mínimas a los depósitos, para mantenerse relativamente estable a lo largo de junio.
+
+6. Reservas internacionales
+A fin de junio, el saldo de reservas internacionales del Banco Central se situó en US$43.241 millones,
+lo que implicó un incremento de US$653 millones respecto al cierre del mes previo (ver Gráfico 6.1).
+Dicho aumento se explicó por las compras netas de divisas del BCRA y los desembolsos netos con
+Organismos Internacionales, mientras que las cuentas de efectivo mínimo registraron una
+disminución.
+El tipo de cambio nominal peso/dólar estadounidense se incrementó un 2,8% entre fin de mayo y fin
+de junio, concluyendo el mes en 70,46. El tipo de cambio real multilateral, por su parte, experimentó
+una leve depreciación hasta cerrar el mes en un valor de 115,8, manteniéndose relativamente estable
+desde mediados de marzo (ver Gráfico 6.2).
+Gráfico 6.2 Índice de Tipo de Cambio Real Multilateral
+
+Gráfico 6.1
+
+17-dic-15=100
+150
+
+Reservas Internacionales
+
+miles de
+millones de u$s
+
+datos diarios
+
+90
+
+140
+
+80
+
+130
+
+70
+60
+
+120
+
+50
+
+110
+40
+
+100
+
+30
+20
+
+90
+
+10
+0
+ene-03
+F
+
+ene-05
+
+ene-07
+
+ene-09
+
+ene-11
+
+ene-13
+
+ene-15
+
+ene-17
+
+ene-19
+
+80
+ene-18
+
+may-18
+
+sep-18
+
+ene-19
+
+may-19
+
+sep-19
+
+ene-20
+
+may-20
+
+Fuente: BCRA en base a datos de INDEC, DPECSL, DEGCBA y Datastream.
+
+Informe Monetario | junio de 2020 | BCRA | 10
+
+7. Indicadores Monetarios y Financieros
+Cifras en millones, expresadas en la moneda de origen.
+Variaciones porcentuales
+promedio
+
+Promedios mensuales
+Principales variables monetarias y del sistema financiero
+jun-20
+
+may-20
+
+abr-20
+
+jun-19
+
+Mensual
+
+Ultimos 12
+meses
+
+Base monetaria
+Circulación monetaria
+Billetes y Monedas en poder del público
+Billetes y Monedas en entidades financieras
+Cheques Cancelatorios
+Cuenta corriente en el BCRA
+
+2.149.123
+1.517.798
+1.329.848
+187.950
+0,3
+631.324
+
+2.181.264
+1.430.270
+1.245.186
+185.084
+0,3
+750.994
+
+2.168.039
+1.330.994
+1.139.091
+191.903
+0,3
+837.046
+
+1.341.940
+850.446
+745.645
+104.801
+0,3
+491.494
+
+-1,5%
+6,1%
+6,8%
+1,5%
+0,0%
+-15,9%
+
+60,2%
+78,5%
+78,3%
+79,3%
+-4,7%
+28,5%
+
+Stock de Pases del BCRA
+Pasivos
+Activos
+
+588.672
+0
+
+609.530
+0
+
+359.478
+0
+
+8.037
+0
+
+-3,4%
+0,0%
+
+7224,3%
+0,0%
+
+Stock de LELIQ (en valor nominal)
+
+1.660.363
+
+1.261.107
+
+1.229.920
+
+1.109.456
+
+31,7%
+
+49,7%
+
+Reservas internacionales del BCRA
+
+43.051
+
+43.084
+
+43.735
+
+64.401
+
+-0,1%
+
+-33,2%
+
+Depósitos del sector privado y del sector público en pesos (1)
+Depósitos del sector privado
+
+4.984.962
+
+4.603.306
+
+4.280.130
+
+2.878.960
+
+8,3%
+
+73,2%
+
+Cuenta corriente (2)
+Caja de ahorro
+Plazo fijo no ajustable por CER / UVA
+Plazo fijo ajustable por CER / UVA
+Otros depósitos (3)
+
+4.079.393
+1.052.597
+1.158.315
+1.719.401
+48.865
+100.216
+
+3.812.011
+986.727
+1.130.136
+1.526.815
+52.981
+115.354
+
+3.565.570
+897.920
+1.054.786
+1.403.670
+57.348
+151.846
+
+2.287.215
+440.065
+564.674
+1.188.936
+23.238
+70.301
+
+7,0%
+6,7%
+2,5%
+12,6%
+-7,8%
+-13,1%
+
+78,4%
+139,2%
+105,1%
+44,6%
+110,3%
+42,6%
+
+Depósitos del sector público
+
+905.569
+
+791.295
+
+714.560
+
+591.745
+
+14,4%
+
+53,0%
+
+Depósitos del sector privado y del sector público en dólares (1)
+
+19.191
+
+19.614
+
+20.512
+
+34.671
+
+-2,2%
+
+-44,6%
+
+Préstamos al sector privado y al sector público en pesos (1)
+
+2.230.383
+
+2.159.141
+
+2.077.152
+
+1.541.795
+
+3,3%
+
+44,7%
+
+2.193.465
+285.204
+491.327
+211.782
+72.905
+399.633
+590.291
+142.323
+
+2.116.915
+309.444
+444.514
+212.327
+71.690
+400.237
+550.574
+128.129
+
+2.019.744
+305.497
+352.502
+212.931
+73.039
+405.355
+561.637
+108.784
+
+1.517.219
+150.373
+220.705
+212.395
+87.215
+419.953
+381.226
+45.352
+
+3,6%
+-7,8%
+10,5%
+-0,3%
+1,7%
+-0,2%
+7,2%
+11,1%
+
+44,6%
+89,7%
+122,6%
+-0,3%
+-16,4%
+-4,8%
+54,8%
+213,8%
+
+36.919
+
+42.226
+
+57.408
+
+24.576
+
+-12,6%
+
+50,2%
+
+7.668
+
+8.190
+
+8.838
+
+15.667
+
+-6,4%
+
+-51,1%
+
+M1 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos + cta.cte.en pesos)
+
+2.699.728
+
+2.505.781
+
+2.285.299
+
+1.377.686
+
+7,7%
+
+96,0%
+
+M2 (M1 + caja de ahorro en pesos)
+
+3.909.873
+
+3.682.539
+
+3.399.630
+
+1.979.370
+
+6,2%
+
+97,5%
+
+6.314.810
+
+5.848.492
+
+5.419.221
+
+3.624.605
+
+8,0%
+
+74,2%
+
+Préstamos al sector privado
+Adelantos
+Documentos
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+Otros
+Préstamos al sector público
+Préstamos al sector privado y al sector público en dólares
+Agregados monetarios totales
+
+(1)
+
+(1)
+
+M3 (Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales en
+pesos)
+M3* (M3 + depósitos totales en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+7.651.987
+
+7.178.746
+
+6.768.634
+
+5.145.448
+
+6,6%
+
+48,7%
+
+Agregados monetarios privados
+M1 ((Billetes y Monedas en poder del público+ cheques cancelatorios en pesos+ cta. cte. priv. en
+pesos)
+M2 (M1 + caja de ahorro privada en pesos)
+
+2.382.445
+
+2.231.913
+
+2.037.011
+
+1.185.710
+
+6,7%
+
+100,9%
+
+3.540.760
+
+3.362.048
+
+3.091.797
+
+1.750.385
+
+5,3%
+
+102,3%
+
+M3 ((Billetes y Monedas en poder del público + cheques cancelatorios en pesos+ depósitos totales
+priv. en pesos)
+
+5.409.242
+
+5.057.197
+
+4.704.661
+
+3.032.860
+
+7,0%
+
+78,4%
+
+M3* (M3 + depósitos totales privados en dólares + cheques cancelatorios en moneda ext.+ CEDIN)
+
+6.582.745
+
+6.223.997
+
+5.893.974
+
+4.379.259
+
+5,8%
+
+50,3%
+
+Informe Monetario | junio de 2020 | BCRA | 11
+
+Variaciones promedio
+Factores de variación
+
+Base monetaria
+Compra de divisas al sector privado y otros
+Compra de divisas al Tesoro Nacional
+Adelantos Transitorios y Transferencia de Utilidades
+Otras operaciones de sector público
+Esterilización (Pases y LELIQ)
+Otros
+Reservas Internacionales del BCRA
+Intervención en el mercado cambiario
+Pago a organismos internacionales
+Otras operaciones del sector público
+Efectivo mínimo
+Resto (incl. valuación tipo de cambio)
+
+Mensual
+
+Trimestral
+
+Nominal
+
+Contribución
+
+-32.141
+11.864
+-9.497
+303.705
+-21.271
+-318.728
+1.785
+-33
+165
+-156
+13
+-489
+434
+
+(4)
+
+Acumulado 2020
+
+Nominal
+
+Contribución
+
+-1,5%
+0,5%
+-0,4%
+13,9%
+-1,0%
+-14,6%
+0,1%
+
+208.075
+-42.219
+-9.497
+935.280
+-108.136
+-569.029
+1.676
+
+-0,1%
+0,4%
+-0,4%
+0,0%
+-1,1%
+1,0%
+
+-1.212
+-638
+-774
+593
+226
+-619
+
+(4)
+
+Nominal
+
+Contribución
+
+10,7%
+-2,2%
+-0,5%
+48,2%
+-5,6%
+-29,3%
+0,1%
+
+415.049
+25.301
+-18.920
+1.274.215
+-116.122
+-749.642
+218
+
+-2,7%
+-1,4%
+-1,7%
+1,3%
+0,5%
+-1,4%
+
+-1.302
+492
+-1.505
+1.070
+2.168
+-3.526
+
+Ultimos 12 meses
+(4)
+
+Nominal
+
+Contribución
+
+23,9%
+1,5%
+-1,1%
+73,5%
+-6,7%
+-43,2%
+0,0%
+
+807.182
+-242.109
+-35.110
+1.627.667
+-143.311
+-410.175
+10.221
+
+60,2%
+-18,0%
+-2,6%
+121,3%
+-10,7%
+-30,6%
+0,8%
+
+-2,9%
+1,1%
+-3,4%
+2,4%
+4,9%
+-8,0%
+
+-21.350
+-4.191
+2.261
+-11.817
+-5.599
+-2.004
+
+-33,2%
+-6,5%
+3,5%
+-18,3%
+-8,7%
+-3,1%
+
+(4)
+
+1 No incluye sector financiero ni residentes en el exterior. Las cifras de préstamos corresponden a información estadística, sin ajustar por fideicomisos financieros. Cifras provisorias, sujetas a revisión.
+2 Neto de la utilización de fondos unificados.
+3 Neto de BODEN contabilizado.
+4 El campo "Contribución" se refiere al porcentaje de la variación de cada factor sobre la variable principal correspondiente al mes respecto al cual se está realizando la variación.
+Fuentes: Contabilidad del Banco Central de la República Argentina y Régimen Informativo SISCEN.
+
+Requerimiento e Integración de Efectivo Mínimo
+
+Moneda Nacional
+Exigencia
+Integración en cuentas corrientes
+Integración Leliq
+Integración BOTE
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizado para el cálculo de la exigencia (1)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+más de 180 días
+Moneda Extranjera
+Exigencia
+Integración (incluye defecto de aplicación de recursos)
+Estructura de plazo residual de los depósitos a plazo fijo
+utilizada para el cálculo de la exigencia (1)
+Hasta 29 días
+30 a 59 días
+60 a 89 días
+90 a 179 días
+180 a 365 días
+más de 365 días
+
+jun-20
+
+may-20
+
+abr-20
+
+24,0
+12,6
+17,3
+3,6
+
+% de depósitos totales en pesos
+26,1
+16,2
+18,6
+3,4
+
+26,8
+19,4
+19,1
+3,5
+
+73,6
+18,5
+4,7
+2,5
+0,8
+
+73,6
+18,5
+4,7
+2,5
+0,8
+
+%
+73,6
+18,5
+4,7
+2,5
+0,8
+
+% de depósitos totales en moneda extranjera
+24,0
+55,0
+
+24,0
+56,3
+
+60,1
+20,0
+9,1
+7,7
+3,1
+0,0
+
+60,1
+20,0
+9,1
+7,7
+3,1
+0,0
+
+24,0
+50,2
+
+%
+60,1
+20,0
+9,1
+7,7
+3,1
+0,0
+
+(1) Excluye depósitos a plazo fijo judiciales.
+* Los datos son provisorios.
+Fuente: BCRA
+
+Informe Monetario | junio de 2020 | BCRA | 12
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés de Referencia
+
+jun-20
+
+may-20
+
+abr-20
+
+dic-19
+
+jun-19
+
+19,00
+
+17,00
+
+12,35
+
+53,70
+
+59,54
+
+Tasas de pases entre terceros rueda REPO
+1 día
+
+12,82
+
+10,77
+
+8,15
+
+39,91
+
+62,28
+
+Monto operado de pases entre terceros rueda REPO (promedio diario)
+
+6.633
+
+4.343
+
+8.322
+
+3.792
+
+16.116
+
+Tasa LELIQ
+
+38,00
+
+38,00
+
+38,00
+
+61,37
+
+66,78
+
+jun-20
+
+may-20
+
+abr-20
+
+dic-19
+
+jun-19
+
+Mayorista
+
+69,54
+
+67,73
+
+65,76
+
+59,87
+
+43,74
+
+Minorista
+
+70,08
+
+67,62
+
+65,45
+
+60,53
+
+43,83
+
+Dólar Futuro
+NDF 1 mes
+ROFEX 1 mes
+Monto operado (total de plazos, millones de pesos)
+
+72,81
+71,60
+26.857
+
+71,72
+69,73
+35.789
+
+68,88
+68,34
+28.941
+
+64,26
+63,75
+15.870
+
+45,75
+47,02
+75.816
+
+Real (Pesos x Real)
+
+13,42
+
+12,00
+
+12,32
+
+14,57
+
+11,33
+
+Euro (Pesos x Euro)
+
+78,27
+
+73,85
+
+71,43
+
+66,51
+
+49,43
+
+jun-20
+
+may-20
+
+abr-20
+
+dic-19
+
+jun-19
+
+MERVAL
+Indice
+
+42.299
+
+38.234
+
+29.555
+
+37.141
+
+38.672
+
+Bonos del Gobierno (en paridad)
+DISCOUNT (US$ - Leg. NY)
+BONAR 24 (US$)
+DISCOUNT ($)
+
+47,1
+40,7
+74,2
+
+42,5
+31,4
+68,5
+
+38,7
+27,6
+54,8
+
+70,2
+52,1
+52,0
+
+80,7
+84,9
+63,8
+
+Riesgo País (puntos básicos)
+EMBI+ Argentina
+EMBI+ Latinoamérica
+
+2.535
+547
+
+2.976
+624
+
+3.803
+711
+
+2.073
+431
+
+888
+562
+
+Tasas de pases BCRA
+Pasivos 1 día
+
+Mercado Cambiario
+Dólar Spot
+
+Mercado de Capitales
+
+(1) Corresponden a promedios de los resultados de las licitaciones de cada mes.
+
+Informe Monetario | junio de 2020 | BCRA | 13
+
+Tasas en porcentaje nominal anual y montos en millones. Promedios mensuales.
+Tasas de Interés Pasivas
+
+jun-20
+
+may-20
+
+abr-20
+
+dic-19
+
+jun-19
+
+Call en pesos (a 15 días)
+Tasa
+Monto operado
+
+16,20
+7.654
+
+14,07
+8.172
+
+8,03
+6.914
+
+50,09
+7.385
+
+66,53
+7.302
+
+Plazo Fijo
+En pesos
+30-44 días
+60 días o más
+TM20 Total (más de $20 millones, 30-35 días)
+TM20 Bancos Privados (más de $20 millones, 30-35 días)
+BADLAR Total (más de $1 millón, 30-35 días)
+BADLAR Bancos Privados (más de $1 millón, 30-35 días)
+
+28,43
+29,00
+28,38
+29,32
+28,47
+29,52
+
+23,45
+24,04
+21,85
+22,36
+22,82
+23,57
+
+21,34
+21,95
+18,93
+19,03
+20,40
+20,84
+
+40,89
+41,26
+41,82
+42,70
+41,10
+41,75
+
+49,78
+50,77
+53,23
+52,85
+51,66
+51,05
+
+0,77
+1,03
+
+0,77
+0,91
+
+0,80
+1,01
+
+1,56
+2,34
+
+1,23
+1,78
+
+0,85
+1,01
+
+0,86
+1,11
+
+0,94
+1,14
+
+1,89
+1,42
+
+1,27
+1,38
+
+jun-20
+
+may-20
+
+abr-20
+
+dic-19
+
+jun-19
+
+Cauciones en pesos
+Tasa de interés bruta a 30 días
+Monto operado (total de plazos)
+
+24,81
+39.610
+
+21,28
+35.897
+
+17,52
+44.371
+
+41,10
+18.780
+
+53,94
+5.792
+
+Préstamos al sector privado en pesos (1)
+Adelantos en cuenta corriente
+Documentos a sola firma
+Hipotecarios
+Prendarios
+Personales
+Tarjetas de crédito
+
+34,22
+30,02
+30,26
+23,32
+50,24
+41,48
+
+35,11
+28,70
+25,30
+22,91
+51,10
+42,53
+
+38,63
+27,94
+28,69
+23,54
+53,06
+45,83
+
+66,45
+56,99
+47,51
+30,54
+71,63
+81,77
+
+72,45
+60,20
+45,50
+23,20
+67,09
+70,90
+
+Adelantos en cuenta corriente -1 a 7 días- con acuerdo a empresas - más de $10 millones
+
+22,73
+
+20,89
+
+21,63
+
+58,80
+
+70,20
+
+Tasas de Interés Internacionales
+
+jun-20
+
+may-20
+
+abr-20
+
+dic-19
+
+jun-19
+
+LIBOR
+1 mes
+6 meses
+
+0,18
+0,43
+
+0,19
+0,63
+
+0,68
+1,07
+
+1,75
+1,90
+
+2,40
+2,31
+
+US Treasury Bond
+2 años
+10 años
+
+0,19
+0,73
+
+0,17
+0,67
+
+0,22
+0,65
+
+1,61
+1,85
+
+1,82
+2,07
+
+FED Funds Rate
+
+0,25
+
+0,25
+
+0,25
+
+1,75
+
+2,50
+
+SELIC (a 1 año)
+
+2,64
+
+3,08
+
+3,75
+
+4,68
+
+6,50
+
+En dólares
+30-44 días
+60 días o más
+BADLAR Total (más de US$1 millón, 30-35 días)
+BADLAR Bancos privados (más de US$1 millón, 30-35 días)
+Tasas de Interés Activas
+
+(1) Los datos hasta junio 2010 corresponden al requerimiento informativo mensual SISCEN 08, en tanto que a partir de julio 2010 corresponden al
+requerimiento informativo diario SISCEN 18.
+
+Informe Monetario | junio de 2020 | BCRA | 14
+
+8. Glosario
+ANSES: Administración Nacional de Seguridad Social.
+BADLAR: Tasa de interés de depósitos a plazo fijo por montos superiores a un millón de pesos y de 30 a 35
+días de plazo.
+BCRA: Banco Central de la República Argentina.
+BM: Base Monetaria, comprende circulación monetaria más depósitos en pesos en cuenta corriente en
+el BCRA.
+CER: Coeficiente de Estabilización de Referencia.
+CNV: Comisión Nacional de Valores.
+DEG: Derechos Especiales de Giro.
+EFNB: Entidades Financieras No Bancarias.
+EM: Efectivo Mínimo.
+FCI: Fondo Común de Inversión.
+i.a.: interanual.
+IAMC: Instituto Argentino de Mercado de Capitales
+IPC: Índice de Precios al Consumidor.
+LEBAC: Letras del Banco Central.
+LELIQ: Letras de Liquidez del BCRA.
+M2: Medios de pago, comprende el circulante en poder del público, los cheques cancelatorios en pesos
+y los depósitos a la vista en pesos del sector público y privado no financiero.
+M3: Agregado amplio en pesos, comprende el circulante en poder del público, los cheques cancelatorios
+en pesos y el total de depósitos en pesos del sector público y privado no financiero.
+M3*: Agregado bimonetario amplio, comprende el circulante en poder del público, los cheques cancelatorios y el total de depósitos en pesos y en moneda extranjera del sector público y privado no financiero.
+MERVAL: Mercado de Valores de Buenos Aires.
+n.a.: nominal anual
+e.a.: efectiva anual
+NDF: Non deliverable forward.
+NOCOM: Notas de Compensación de efectivo.
+ON: Obligación Negociable.
+PIB: Producto Interno Bruto.
+P.B.: Puntos Básicos.
+p.p.: Puntos porcentuales.
+PyMEs: Pequeñas y Medianas Empresas.
+ROFEX: Mercado a término de Rosario.
+s.e.: sin estacionalidad
+SISCEN: Sistema Centralizado de Requerimientos Informativos del BCRA.
+TIR: Tasa Interna de Retorno.
+TM20: Tasa de interés de depósitos a plazo fijo por montos superiores a 20 millones de pesos y de 30 a 35
+días de plazo.
+TNA: Tasa Nominal Anual.
+UVA: Unidad de Valor Adquisitivo
+
+Informe Monetario | junio de 2020 | BCRA | 15
+
+
