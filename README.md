@@ -83,5 +83,5 @@ Code: MIT (see `LICENSE`). Paper text and figures: © 2026 Elizaveta Buriak; ple
 
 ```
 Buriak, E. (2026). When Trust Is Gone, Do Words Still Matter? Central Bank Communication
-in Argentina, 2016–2025. Master's thesis, Vienna University of Economics and Business.
+in Argentina, 2016–2025. Bachelor's thesis, Vienna University of Economics and Business.
 ```
