@@ -44,29 +44,31 @@ os.makedirs(OUT_DIR, exist_ok=True)
 df = pd.read_csv(DATA_PATH, parse_dates=['date'])
 df = df.sort_values('date').reset_index(drop=True)
 
+# Re-time sentiment to publication month: the BCRA report covering month t-1
+# is published in early month t, so it represents information that becomes
+# available IN month t. Shift the series by +1 so each row's sentiment is the
+# report PUBLISHED that month (its content is the previous month). The first
+# row loses sentiment (no t-1 report exists for the very first month).
+df['semantic_projection'] = df['semantic_projection'].shift(1)
+df = df.dropna(subset=['semantic_projection']).reset_index(drop=True)
+
 p = 2  # lags
 
-# Cholesky ordering: e first, then π, then Sentiment last.
-# The BCRA report for month t is published in early month t+1 (verified from
-# statistical closure dates), so it CANNOT affect month-t expectations or prices
-# contemporaneously. Placing Sentiment last is the conservative choice: all of
-# communication's influence operates through lagged coefficients, not through
-# the contemporaneous Cholesky structure.
+# Cholesky ordering: Sentiment first, then e, then π.
+# Under the publication-month timing above, sentiment at month t precedes
+# month-t expectations and inflation in real time, so it can move them
+# contemporaneously. Ordering Sentiment first lets the BVAR attribute that
+# contemporaneous variation to communication.
 specs = {
     'simple': {
-        'vars': ['rem_12', 'cpi_yoy', 'semantic_projection'],
-        'labels': [r'$e_t$', r'$\pi_t$', 'Sentiment'],
+        'vars': ['semantic_projection', 'rem_12', 'cpi_yoy'],
+        'labels': ['Sentiment', r'$e_t$', r'$\pi_t$'],
         'prior': 'diffuse',
     },
     'baseline': {
-        'vars': ['rem_12', 'cpi_yoy', 'policy_rate', 'blue_gap', 'd_monetary_base', 'd_fx', 'fiscal_balance_z', 'semantic_projection'],
-       'labels': [r'$e_t$', r'$\pi_t$', 'Rate', 'Blue Gap', r'$\Delta mb$', r'$\Delta fx$', 'Fiscal', 'Sentiment'],
+        'vars': ['semantic_projection', 'rem_12', 'cpi_yoy', 'policy_rate', 'blue_gap', 'd_monetary_base', 'd_fx', 'fiscal_balance_z'],
+        'labels': ['Sentiment', r'$e_t$', r'$\pi_t$', 'Rate', 'Blue Gap', r'$\Delta mb$', r'$\Delta fx$', 'Fiscal'],
         'prior': 'minnesota',
-    },
-    'robustness': {
-        'vars': ['cpi_yoy', 'rem_12', 'semantic_projection'],
-        'labels': [r'$\pi_t$', r'$e_t$', 'Sentiment'],
-        'prior': 'diffuse',
     },
 }
 
@@ -242,11 +244,11 @@ hi90 = np.percentile(irfs_s, 95, axis=0)
 fig, axes = plt.subplots(K_s, K_s, figsize=(12, 10))
 h = np.arange(horizon)
 
-# Transmission-chain panels (simple ordering e_t=0, pi_t=1, Sentiment=2):
-#   (resp=0, shock=2)  Sentiment -> e            first link
-#   (resp=1, shock=0)  e         -> pi           second link
-#   (resp=1, shock=2)  Sentiment -> pi           indirect (chain composition)
-TRANSMISSION_PANELS = {(0, 2), (1, 0), (1, 2)}
+# Transmission-chain panels (simple ordering Sent=0, e=1, π=2):
+#   (resp=1, shock=0)  Sentiment -> e            first link
+#   (resp=2, shock=1)  e         -> pi           second link
+#   (resp=2, shock=0)  Sentiment -> pi           indirect (chain composition)
+TRANSMISSION_PANELS = {(1, 0), (2, 1), (2, 0)}
 
 for resp in range(K_s):
     for shock in range(K_s):
@@ -287,19 +289,19 @@ plt.savefig(os.path.join(OUT_DIR, 'bvar_irfs_simple.png'), dpi=300, bbox_inches=
 plt.close()
 print("Saved bvar_irfs_simple.")
 
-# Baseline: 4 key IRFs (2x2 layout, as before the Figure-7 change)
-# Baseline ordering: 0=e_t, 1=π_t, 2=Sentiment (simple) or 7=Sentiment (controls)
+# Baseline: 4 key IRFs (2x2 layout)
+# Ordering: 0=Sentiment, 1=e_t, 2=π_t (simple) or 0=Sent, 1=e, 2=π, 3-7=controls (baseline)
 shock_resp_simple = [
-    (2, 0, 'Sentiment → Expectations'),
-    (0, 1, 'Expectations → Inflation'),
-    (2, 1, 'Sentiment → Inflation'),
-    (1, 0, 'Inflation → Expectations'),
+    (0, 1, 'Sentiment → Expectations'),
+    (1, 2, 'Expectations → Inflation'),
+    (0, 2, 'Sentiment → Inflation'),
+    (2, 1, 'Inflation → Expectations'),
 ]
 shock_resp_controls = [
-    (7, 0, 'Sentiment → Expectations'),
-    (0, 1, 'Expectations → Inflation'),
-    (7, 1, 'Sentiment → Inflation'),
-    (1, 0, 'Inflation → Expectations'),
+    (0, 1, 'Sentiment → Expectations'),
+    (1, 2, 'Expectations → Inflation'),
+    (0, 2, 'Sentiment → Inflation'),
+    (2, 1, 'Inflation → Expectations'),
 ]
 
 irfs_b = results['baseline']['irfs']
@@ -352,59 +354,8 @@ plt.savefig(os.path.join(OUT_DIR, 'bvar_irfs_baseline.png'), dpi=300, bbox_inche
 plt.close()
 print("Saved bvar_irfs_baseline.")
 
-# Robustness: 3x3 grid (ordering: π, e, Sentiment)  --- matches Figure 3 styling
-# Transmission-chain panels (ordering: 0=π, 1=e, 2=Sentiment):
-#   (resp=1, shock=2)  Sentiment -> e            first link
-#   (resp=0, shock=1)  e         -> pi           second link
-#   (resp=0, shock=2)  Sentiment -> pi           indirect (chain composition)
-TRANSMISSION_PANELS_R = {(1, 2), (0, 1), (0, 2)}
-
-if 'robustness' in results:
-    irfs_r = results['robustness']['irfs']
-    labels_r = results['robustness']['labels']
-    K_r = len(labels_r)
-
-    med_r = np.median(irfs_r, axis=0)
-    lo68_r = np.percentile(irfs_r, 16, axis=0)
-    hi68_r = np.percentile(irfs_r, 84, axis=0)
-    lo90_r = np.percentile(irfs_r, 5, axis=0)
-    hi90_r = np.percentile(irfs_r, 95, axis=0)
-
-    fig, axes = plt.subplots(K_r, K_r, figsize=(12, 10))
-    for resp in range(K_r):
-        for shock in range(K_r):
-            ax = axes[resp, shock]
-            is_main = (resp, shock) in TRANSMISSION_PANELS_R
-            band_alpha_90, band_alpha_68 = (0.15, 0.3) if is_main else (0.08, 0.15)
-            line_color = '#0b2545' if is_main else '#7f8c8d'
-            line_width = 2.0 if is_main else 1.2
-            ax.fill_between(h, lo90_r[resp, shock], hi90_r[resp, shock],
-                            alpha=band_alpha_90, color='#2471a3')
-            ax.fill_between(h, lo68_r[resp, shock], hi68_r[resp, shock],
-                            alpha=band_alpha_68, color='#2471a3')
-            ax.plot(h, med_r[resp, shock], color=line_color, linewidth=line_width)
-            ax.axhline(0, color='gray', linestyle='--', linewidth=0.7)
-            ax.grid(alpha=0.3)
-            if resp == 0:
-                ax.set_title(f'Shock: {labels_r[shock]}', fontsize=10, fontweight='bold')
-            if shock == 0:
-                ax.set_ylabel(f'Resp: {labels_r[resp]}', fontsize=9)
-            if resp == K_r - 1:
-                ax.set_xlabel('Months', fontsize=9)
-            if is_main:
-                for spine in ax.spines.values():
-                    spine.set_edgecolor('#c0392b')
-                    spine.set_linewidth(2.2)
-            else:
-                ax.set_facecolor('#f4f4f4')
-
-    plt.suptitle(f'Robustness: BVAR({p}) — Alternative Cholesky ordering ($\\pi_t$, $e_t$, Sentiment)\n'
-                 f'Diffuse prior, median + 68%/90% credible intervals', fontsize=11)
-    plt.tight_layout()
-    plt.savefig(os.path.join(OUT_DIR, 'bvar_irfs_robustness.pdf'), dpi=300, bbox_inches='tight')
-    plt.savefig(os.path.join(OUT_DIR, 'bvar_irfs_robustness.png'), dpi=300, bbox_inches='tight')
-    plt.close()
-    print("Saved bvar_irfs_robustness.")
+# (Alt-Cholesky robustness figure removed — see thesis §4.3 for the Granger-based
+# justification of the chosen ordering.)
 
 # ═══════════════════════════════════════════════════════════════════════
 # PLOTS: FEVD
@@ -417,12 +368,11 @@ h_idx = [0, 5, 11, 23]
 
 # FEVD target indices per spec: {spec_name: (inflation_idx, expectations_idx)}
 fevd_targets = {
-    'simple': (1, 0),       # 0=e, 1=π, 2=Sent
-    'baseline': (1, 0),     # 0=e, 1=π, 2-6=controls, 7=Sent
-    'robustness': (0, 1),   # 0=π, 1=e, 2=Sent
+    'simple': (2, 1),       # 0=Sent, 1=e, 2=π
+    'baseline': (2, 1),     # 0=Sent, 1=e, 2=π, 3-7=controls
 }
 
-color_map = {'simple': colors_3, 'baseline': colors_8, 'robustness': colors_3}
+color_map = {'simple': colors_3, 'baseline': colors_8}
 for spec_name, colors in color_map.items():
     if spec_name not in results:
         continue

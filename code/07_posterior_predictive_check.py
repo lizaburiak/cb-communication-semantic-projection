@@ -55,8 +55,11 @@ run_bvar = exec_globals['run_bvar']
 # ── Load real data ──
 df = pd.read_csv(os.path.join(ROOT, 'data', 'combined_dataset.csv'), parse_dates=['date'])
 df = df.sort_values('date').reset_index(drop=True)
-var_names = ['rem_12', 'cpi_yoy', 'semantic_projection']
-var_labels = [r'$e_t$', r'$\pi_t$', 'Sentiment']
+# Re-time sentiment to publication month (see 05_run_both_bvars.py for rationale).
+df['semantic_projection'] = df['semantic_projection'].shift(1)
+df = df.dropna(subset=['semantic_projection']).reset_index(drop=True)
+var_names = ['semantic_projection', 'rem_12', 'cpi_yoy']
+var_labels = ['Sentiment', r'$e_t$', r'$\pi_t$']
 bvar_df = df[['date'] + var_names].dropna().reset_index(drop=True)
 Y_real = bvar_df[var_names].values
 T, K = Y_real.shape
