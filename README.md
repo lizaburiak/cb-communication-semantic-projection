@@ -18,7 +18,7 @@ This repository contains the full thesis (`paper.pdf`), the defence presentation
 
 ## Headline result
 
-A Bayesian VAR confirms that hawkish BCRA communication lowers professional inflation expectations, and expectations explain 57–59% of inflation variance at the 12-month horizon. Communication contributes 1–5% of inflation variance at the same horizon, with effects building further at longer horizons through the indirect channel via expectations. The parallel exchange-rate premium dominates every central-bank variable as a driver of forecaster behaviour.
+A Bayesian VAR confirms that hawkish BCRA communication lowers professional inflation expectations, and expectations explain 57–59% of inflation variance at the 12-month horizon. Communication contributes 3–7% of inflation variance at the same horizon, with effects building further at longer horizons through the indirect channel via expectations. The parallel exchange-rate premium dominates every central-bank variable as a driver of forecaster behaviour.
 
 ## Reproducing the empirical results
 
